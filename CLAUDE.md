@@ -7,6 +7,7 @@ Akademické dokumenty k firemnímu projektu (NPRG071, MFF UK, program SDE): mode
 - `project-proposal.tex` — schválený záměr. Zdroj hlasu i obsahu pro navazující dokumenty; nic z něj nesmí v pozdějších dokumentech chybět.
 - `project-specification.tex` — specifikace (šablona fakulty, vyplňuje se).
 - `notes-for-specification.md` — body záměrně vyňaté ze záměru, které patří do specifikace.
+- `plneni-specifikace.md`: stav plnění specifikace v repu EDISON2. Při změně stavu aktualizovat i datum kontroly.
 
 ## Pravidla pro text
 
