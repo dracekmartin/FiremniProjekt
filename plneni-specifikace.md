@@ -51,6 +51,9 @@ Co chybí:
 
 ## Mini-apps
 
+Hodnoceno na zmrazené verzi (viz [Zmrazená verze miniaplikací](#zmrazená-verze-miniaplikací)).
+V `origin/main` hostování miniaplikací od 4. 11. 2026 nahradila domovská stránka kolegy.
+
 | ID | Požadavek | Stav |
 | --- | --- | --- |
 | M1 | Hostující plocha, uspořádání a velikost | splněno |
@@ -232,3 +235,41 @@ Co chybí:
   Chybí souvislý dokument s přehledem architektury, průvodcem toolkitem a nastavením vývoje.
 - **Dokumentace AI**: CLAUDE.md, hooky a skilly existují. Chybí text pro čtenáře s vzory, pravidly a pozorováními.
 - **Export git logu**: při filtrování brát všechny identity autora.
+
+## Zmrazená verze miniaplikací
+
+David Zeman 3. a 4. 11. 2026 nahradil dock s miniaplikacemi domovskou stránkou (větev `domu-stranka`,
+v `main` od commitu `989c97ed`). Smazal hostování (`AvalonDockHost`), okno výběru miniaplikací a plochu.
+Rozhraní (`IMiniAppProvider`, `MiniAppCatalog`), legacy přehledy a MHD Dispečink zůstaly.
+Do odevzdání jde poslední verze, ve které je kód miniaplikací celý autorův:
+
+- repo `https://github.com/mlinecz/EDISON2.git`
+- commit `8f7b18fd482dd14bc895dbbfac71d5f510e0a9d8` (4. 11. 2026, `origin/main` těsně před sloučením
+  `domu-stranka`, všech 95 commitů v kódu miniaplikací je autorových)
+- zdrojáky k tomuto commitu: `odevzdani/EDISON2-8f7b18fd.zip`
+
+Zip nezávisí na EDISON2. Sestavit se ale dá jen s legacy DLL v `C:\Edison` a spustit proti serveru,
+jehož Caché třídy odpovídají (kolega po 4. 11. upravil `DesktopShortcuts.cls`).
+
+### Návrat k verzi
+
+Samostatný klon, EDISON2 ani jeho hlavní pracovní kopie se nemění:
+
+```
+git clone https://github.com/mlinecz/EDISON2.git c:\MLineRepos\EDISON2-odevzdani
+cd c:\MLineRepos\EDISON2-odevzdani
+git checkout -b odevzdani 8f7b18fd
+```
+
+Když commit z GitHubu zmizí (přepis historie `main`), stačí rozbalit zip a založit v něm nové repo.
+
+### M4 jako patche
+
+M4 se píše na `main` v EDISON2, protože chybí i v produkci. Do zmrazené verze se přenese patchi,
+které leží v `odevzdani/m4/`:
+
+1. V klonu z předchozího kroku: `git cherry-pick <commity M4 z main>`. Konflikty (okno výběru v `main`
+   už není) se vyřeší tady.
+2. Patche, které jdou na zmrazenou verzi:
+   `git format-patch 8f7b18fd..odevzdani -o c:\MLineRepos\FiremniProjekt\odevzdani\m4`
+3. Obnova kdykoli později: klon na `8f7b18fd` a `git am c:\MLineRepos\FiremniProjekt\odevzdani\m4\*.patch`.
