@@ -1,0 +1,464 @@
+6f6abd3c85 2026-12-04 11:57:04 +0100 Martin Hubata
+    EDLOADER: staré verze privátního runtime se smažou, jakmile je nedrží žádný proces
+
+ EDLOADER/clsStartup.vb | 91 +++++++++++++++++++++++++++++++++++++++++++++++++-
+ 1 file changed, 90 insertions(+), 1 deletion(-)
+89f2c43784 2026-12-04 11:56:57 +0100 Martin Hubata
+    EDLOADER: privátní runtime se rozbalí i vedle globálního .NET 10, aktualizace .NET ve Windows pak nesmaže runtime běžícímu shellu
+
+ EDLOADER/clsStartup.vb | 51 +++++++++++++++++++++++++++++++++++++++++---------
+ 1 file changed, 42 insertions(+), 9 deletions(-)
+9e976c63bd 2026-12-02 11:10:00 +0100 Martin Hubata
+    EDISONMAIN: chyba kontroly aktualizace už neodhaduje výpadek spojení se zdrojovým serverem, příčinu nechá v podrobnostech hlášení
+
+ EDISONMAIN/Rozhrani (mainform)/frmNoMDI.vb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+9339dad214 2026-12-02 11:08:33 +0100 Martin Hubata
+    USERS: tisky práv uvádějí Kmenovou evidenci názvem firmy a vynechají AURIS
+
+ .../CACHE/ALVA/USERS/formUSERSUsersPrintPrehledPravAgend.cls |  3 ++-
+ .../ALVA/USERS/formUSERSUsersPrintPrehledPravUzivatelu.cls   |  3 ++-
+ USERS/Users-v4/CRights.vb                                    | 12 ++++++++++++
+ USERS/Users-v4/formUSERSMain.vb                              |  3 ++-
+ USERS/Users-v4/formUSERSUsersPrintPrehledPravAgend.vb        |  1 +
+ USERS/Users-v4/formUSERSUsersPrintPrehledPravUzivatelu.vb    |  2 +-
+ 6 files changed, 20 insertions(+), 4 deletions(-)
+3cd37b752b 2026-12-02 11:08:30 +0100 Martin Hubata
+    EDISONAPI, EDISONMAIN: strom přístupových práv má Telmax v Hlavní nabídce jako nový shell, z Partnerských řešení vynechá jen AURIS
+
+ EDISONMAIN/formEDISONMAINAccessTree.vb | 4 ++--
+ EDISONMAIN/frmMain.vb                  | 9 ++++-----
+ 2 files changed, 6 insertions(+), 7 deletions(-)
+e3d6061ba2 2026-12-02 10:29:42 +0100 Martin Hubata
+    EDISONMAIN, TREES, USERS: hlášky o právech uvádějí EDISON místo Společná evidence, Správce stromů bez chybné cesty
+
+ EDISONMAIN/formEDISONMAINSettingsShow.vb | 2 +-
+ USERS/CACHE/ALVA/USERS/formUSERSMain.cls | 2 +-
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+3cf70b01ab 2026-12-02 10:27:43 +0100 Martin Hubata
+    EDISONMAIN: strom přístupových práv nezobrazuje panel Partnerská řešení
+
+ EDISONMAIN/formEDISONMAINAccessTree.vb | 3 ++-
+ EDISONMAIN/frmMain.vb                  | 7 +++++--
+ 2 files changed, 7 insertions(+), 3 deletions(-)
+4a2d2ace12 2026-12-02 10:23:26 +0100 Martin Hubata
+    EDISONMAIN: strom přístupových práv pojmenuje kořeny EDISON a název firmy jako navigace
+
+ EDISONMAIN/frmMain.vb | 4 ++++
+ 1 file changed, 4 insertions(+)
+49a49cbf83 2026-12-02 10:09:45 +0100 Martin Hubata
+    EDISONMAIN: kontrola aktualizace serveru nenabídne staženou verzi vyšší než verze na zdroji, stažená TEST se při kontrole FULL nenainstaluje místo FULL
+
+ EDISONMAIN/clsUpdate.vb | 12 ++++++++----
+ 1 file changed, 8 insertions(+), 4 deletions(-)
+8b4768cbde 2026-11-23 13:13:06 +0100 Martin Hubata
+    EDISONMAIN: hlášení nezavřeného spojení se starší EDLibrary.dll nezastaví nové připojení
+
+ EDISONMAIN/Rozhrani (mainform)/frmNoMDI.vb | 11 ++++++++++-
+ 1 file changed, 10 insertions(+), 1 deletion(-)
+6bdb649d95 2026-11-23 13:06:59 +0100 Martin Hubata
+    EDLIBRARY, EDISONMAIN: nezavřené předchozí spojení před novým připojením jde tiše do telemetrie, odeslání na pozadí
+
+ EDISONMAIN/Rozhrani (mainform)/frmNoMDI.vb | 13 ++++++++-----
+ EDLIBRARY/clsSystem.vb                     | 29 +++++++++++++++++++++++++++++
+ 2 files changed, 37 insertions(+), 5 deletions(-)
+d4c15580a3 2026-11-19 12:53:18 +0100 Martin Hubata
+    EDISONMAIN, VOZIDLA2: přehledy nového spouštěče s parametrem fo~1 uplatní funkční omezení vždy bez nastavení, okno EDISON Nastavení bez záložky Miniaplikace, uloženou hodnotu vrátí beze změny
+
+ EDISONMAIN/CACHE/ALVA/EDISON/MiniAplikaceAPI.cls  | 36 ++++++++++++++---------
+ EDISONMAIN/formEDISONMAINSettingsShow.designer.vb | 31 -------------------
+ EDISONMAIN/formEDISONMAINSettingsShow.vb          |  8 +++--
+ 3 files changed, 27 insertions(+), 48 deletions(-)
+740f6b1106 2026-11-19 09:52:55 +0100 Martin Hubata
+    EDISONMAIN: runner kontroly aktualizace serveru umí Auto=1, kontrolu po přihlášení jako starý shell (autoUpdate), bez hlášek, když není co nabídnout, a bez viditelného okna i tlačítka na liště
+
+ EDISONMAIN/formEDISONMAINServerUpdate.vb | 28 ++++++++++++++++++++++++----
+ 1 file changed, 24 insertions(+), 4 deletions(-)
+aa7792ca25 2026-11-18 13:11:45 +0100 Martin Hubata
+    EDISONMAIN2API, EDISONMAIN2API.Tests: soubor zablokovaný řízením aplikací Windows ukáže hlášku podle stavu Inteligentního řízení aplikací i za běhu agendy a u zástupce sestavy
+
+ EDISONMAIN2API/AppControlBlock.cs     | 103 ++++++++++++++++++++++++++++++++++
+ EDISONMAIN2API/EDISONMAIN2API.csproj  |   1 +
+ EDISONMAIN2API/FormToRunGetter.cs     |  32 ++---------
+ EDISONMAIN2API/HostedErrorReporter.cs |  40 ++++++++++++-
+ EDISONMAIN2API/ShortcutRunner.cs      |  16 +++++-
+ 5 files changed, 164 insertions(+), 28 deletions(-)
+b0db56b032 2026-11-11 13:25:04 +0100 Martin Hubata
+    EDISONMAIN2API - legacy forms get the company colour scheme, and the host checks the shell session lock first and exits with code 4 and a message when the server does not find it
+
+ EDISONMAIN2API/FormToRunGetter.cs     | 69 +++++++++++++++++++++++++++++++----
+ EDISONMAIN2API/HostedErrorReporter.cs |  2 +
+ 2 files changed, 64 insertions(+), 7 deletions(-)
+b7766e6878 2026-11-11 11:33:33 +0100 Martin Hubata
+    EDLOADER, EDISONMAIN - the new shell starts on 64-bit Windows 10 1607+ (Windows 10 on ARM keeps the old shell with the Windows 11 notice), the old shell shows a Windows 10 notice for the new code and keeps the Windows 11 one
+
+ EDISONMAIN/Rozhrani (mainform)/frmNoMDI.vb |  3 +++
+ EDLOADER/clsStartup.vb                     | 23 ++++++++++++++---------
+ 2 files changed, 17 insertions(+), 9 deletions(-)
+1ae0a779c7 2026-11-05 11:33:32 +0100 Martin Hubata
+    EDLIBRARY: samostatný proces spuštěný z formuláře převezme značku převzatého uživatele
+
+ EDLIBRARY/clsForm.vb | 12 ++++++++++++
+ 1 file changed, 12 insertions(+)
+96733cec6d 2026-11-05 11:33:26 +0100 Martin Hubata
+    MLRest: dispatcher u session převzatého uživatele přeskočí zápisy jeho nastavení (ALWA.SYS.ReadOnlySession)
+
+ MLRest/MLRest/CACHE/ALWA/SYS/ReadOnlySession.cls | 101 +++++++++++++++++++++++
+ MLRest/MLRest/CACHE/ALWA/SYS/Rest.cls            |  24 ++++--
+ 2 files changed, 119 insertions(+), 6 deletions(-)
+8b26264190 2026-11-04 14:21:12 +0100 Martin Hubata
+    EDLIBRARY: místo chybového dialogu přijde při 503 nebo výpadku spojení se serverem srozumitelná hláška, že nejde o chybu programu, nejvýš jednou za minutu, a varování jde do telemetrie samo
+
+ EDLIBRARY/clsSystem.vb    | 128 ++++++++++++++++++++++++++++++++++++++++++++++
+ EDLIBRARY/frmMLErrorEx.vb |  59 +++++++++++++++++----
+ 2 files changed, 177 insertions(+), 10 deletions(-)
+3ff886e07e 2026-11-04 13:46:15 +0100 Martin Hubata
+    EDLIBRARY: telemetrie chybového dialogu posílá 503 a výpadek spojení se serverem jako varování, nejde o chybu programu
+
+ EDLIBRARY/EDLIBRARY.vbproj        |  1 +
+ EDLIBRARY/clsServerUnavailable.vb | 62 +++++++++++++++++++++++++++++++++++++++
+ EDLIBRARY/frmMLErrorEx.vb         |  3 +-
+ 3 files changed, 65 insertions(+), 1 deletion(-)
+ff9b2dfa47 2026-10-29 12:50:07 +0100 Martin Hubata
+    EDISONMAIN - formEDISONMAINServerUpdate hosts the unchanged frmNoMDI.CheckForUpdate for the new shell's Tools menu and exits only after the shell, the Settings hint under the new shell points to Tools
+
+ EDISONMAIN/EDISONMAIN.vbproj               |   3 +
+ EDISONMAIN/Rozhrani (mainform)/frmNoMDI.vb |   2 +-
+ EDISONMAIN/formEDISONMAINServerUpdate.vb   | 129 +++++++++++++++++++++++++++++
+ EDISONMAIN/formEDISONMAINSettingsShow.vb   |  10 ++-
+ 4 files changed, 139 insertions(+), 5 deletions(-)
+a596828e92 2026-10-27 10:24:43 +0100 Martin Hubata
+    EDLIBRARY, EDPROCESS, EDISONMAIN2API, TiskJR, ISYJR2, MHD2Linky - a window without a stored position opens on the EDISON2 shell's monitor from launch field 21 (EDPROCESS gets it as screen=), not on the primary monitor or under the cursor
+
+ EDISONMAIN2API/FormToRunGetter.cs      | 23 +++++++++---
+ EDISONMAIN2API/Program.cs              |  6 ++-
+ EDISONMAIN2API/ShortcutRunner.cs       |  3 +-
+ EDISONMAIN2API/launch-args.fixture.txt |  4 +-
+ EDLIBRARY/clsForm.vb                   | 67 +++++++++++++++++++++++++++++++---
+ EDPROCESS/modProcess.vb                |  2 +
+ 6 files changed, 89 insertions(+), 16 deletions(-)
+e082d24832 2026-10-27 10:05:25 +0100 Martin Hubata
+    UPDATERCL - the updater stops an http transfer after 60 s without data, detects a cut-off file and restores the station configuration from the backup when its download fails
+
+ UPDATERCL/clsAPI.vb | 116 ++++++++++++++++++++++++++++++++++++++++++----------
+ 1 file changed, 94 insertions(+), 22 deletions(-)
+d8c15d4bc3 2026-10-27 08:49:55 +0100 Martin Hubata
+    EDISONMAIN2API - the module host reports exceptions from the WPF part of an agenda in the error dialog instead of crashing with 0xC000041D
+
+ EDISONMAIN2API/HostedErrorReporter.cs | 102 +++++++++++++++++++++++++++++++++-
+ 1 file changed, 100 insertions(+), 2 deletions(-)
+bb91a37993 2026-10-27 08:48:18 +0100 Martin Hubata
+    UPDATERCL - the station updater shows one message with the failure reason instead of two empty ones, always closes its window and ends the log with the exit code
+
+ UPDATERCL/clsAPI.vb          | 157 ++++++++++++++++++++++++++++++++++++++++---
+ UPDATERCL/frmClientUpdate.vb |  45 +++++++------
+ 2 files changed, 173 insertions(+), 29 deletions(-)
+042b0f6ae1 2026-10-22 11:03:46 +0200 Martin Hubata
+    EDISONMAIN2API - the host stays DPI-unaware like EDISONMAIN and EDPROCESS, so a module that touches WPF (Keyboard.IsKeyDown in the DZ, SJ and turnus editors) no longer shrinks its window at display scaling above 100 %
+
+ EDISONMAIN2API/EDISONMAIN2API.csproj | 2 ++
+ EDISONMAIN2API/Program.cs            | 4 ++++
+ 2 files changed, 6 insertions(+)
+46a06a136b 2026-10-13 10:55:40 +0200 Martin Hubata
+    EDISONMAIN2API - the host ends its process with its own exit code once the form closes, as EDPROCESS did, so a windowless process no longer stays in the shell's running modules
+
+ EDISONMAIN2API/FormToRunGetter.cs     |  6 +++---
+ EDISONMAIN2API/HostedErrorReporter.cs | 12 ++++++++++--
+ EDISONMAIN2API/Program.cs             | 14 ++++++++++++++
+ 3 files changed, 27 insertions(+), 5 deletions(-)
+21913aaa61 2026-10-09 13:40:39 +0200 Martin Hubata
+    EDISONMAIN2API - a fatal or launch error writes the exception to a crash file in TEMP so the EDISON2 shell attaches it to its crash report
+
+ EDISONMAIN2API/FormToRunGetter.cs     |  3 ++-
+ EDISONMAIN2API/HostedErrorReporter.cs | 26 ++++++++++++++++++++++++++
+ 2 files changed, 28 insertions(+), 1 deletion(-)
+a9e6b9a11d 2026-10-09 09:49:22 +0200 Martin Hubata
+    EDISONMAIN2API - a module that fails to start shows the standard EDISON error dialog with report sending instead of a raw stack trace, and the error window stays focusable from the shell
+
+ EDISONMAIN2API/FormToRunGetter.cs | 144 ++++++++++++++++++++++++++++++++------
+ 1 file changed, 123 insertions(+), 21 deletions(-)
+f9accd51b0 2026-10-09 09:49:12 +0200 Martin Hubata
+    EDISONMAIN2API - hosted modules load from files marked as downloaded from the internet or from a network location (loadFromRemoteSources in the host config)
+
+ EDISONMAIN2API/App.config | 2 ++
+ 1 file changed, 2 insertions(+)
+ed22f10417 2026-10-05 12:42:56 +0200 Martin Hubata
+    EDISONMAIN2API - the launch contract gets the shared sample argv launch-args.fixture.txt mirrored from EDISON2 EdisonLaunchArgs, and comments point to it and to LegacyModuleHost instead of WindowNavigator
+
+ EDISONMAIN2API/FormToRunGetter.cs      | 1 +
+ EDISONMAIN2API/HostedErrorReporter.cs  | 2 +-
+ EDISONMAIN2API/launch-args.fixture.txt | 5 +++++
+ 3 files changed, 7 insertions(+), 1 deletion(-)
+201f968cae 2026-09-29 12:51:01 +0200 Martin Hubata
+    EDISONMAIN2API - hosted modules take the licence from the shell fields 18-20 while it is OK and still valid and call GetActiveLic only otherwise or behind an older shell, so a module start no longer loads every company licence (I02)
+
+ EDISONMAIN2API/FormToRunGetter.cs | 42 ++++++++++++++++++++++++++++++++-------
+ EDISONMAIN2API/Program.cs         |  5 +++--
+ 2 files changed, 38 insertions(+), 9 deletions(-)
+c62c12ed28 2026-09-29 11:23:12 +0200 Martin Hubata
+    EDLOADER - starts the new shell with reason=2 so a directly started shell redirects through it, unpacks the runtime under a lock file in dotnet.lock shared by all stations and sessions instead of a per-machine mutex, and patches an existing dotnet folder even next to a global .NET 10, keeping the current runtime when the patch fails or another station holds the lock (I03, I11, I16)
+
+ EDLOADER/clsStartup.vb | 71 ++++++++++++++++++++++++++++----------------------
+ 1 file changed, 40 insertions(+), 31 deletions(-)
+96e8fba660 2026-09-29 11:02:39 +0200 Martin Hubata
+    EDISONMAIN - the old shell starts the client EDUPDATE with WaitProcess=EDISONMAIN2, so the update waits for a running new shell (I25)
+
+ EDISONMAIN/clsUpdate.vb | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+240df31a16 2026-09-29 11:02:38 +0200 Martin Hubata
+    EDISONMAIN - changing the version number under the new shell no longer logs out the shared shell session (I18)
+
+ EDISONMAIN/formEDISONMAINInit.vb | 5 ++++-
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+a06bedf953 2026-09-29 11:02:38 +0200 Martin Hubata
+    EDISONMAIN - the language dialog no longer fails on OK when the new shell hosts it without an owner form (I07)
+
+ EDISONMAIN/formEDISONMAINLanguageList.vb | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+e468ada4f1 2026-09-29 11:02:31 +0200 Martin Hubata
+    EDISONMAIN2API - hosted modules load the active licence like EDPROCESS, because without its Version the rights editor inverts the licensed-rights filter and drops licensed rights on OK; plus read-only mode with its licence message, full user name, company name, version gate and activity form id (I02, I08, I17, I19)
+
+ EDISONMAIN2API/FormToRunGetter.cs | 150 ++++++++++++++++++++++++++++++++------
+ 1 file changed, 126 insertions(+), 24 deletions(-)
+2e91c08ce0 2026-09-28 13:30:13 +0200 Martin Hubata
+    EDLOADER - unpacks EDISONRUNTIME.zip into the dotnet folder next to it when the station has no global .NET 10 runtime, atomically and under a cross-session lock, so the new shell starts without an admin install
+
+ EDLOADER/EDLOADER.vbproj |   2 +
+ EDLOADER/clsStartup.vb   | 188 ++++++++++++++++++++++++++++++++++++++++++++++-
+ 2 files changed, 186 insertions(+), 4 deletions(-)
+b52d0ec2cd 2026-09-28 13:25:25 +0200 Martin Hubata
+    EDISONMAIN - the update check in Settings shows a hint to use the old shell instead of crashing when the form runs under the new shell
+
+ EDISONMAIN/formEDISONMAINSettingsShow.vb | 9 ++++++++-
+ 1 file changed, 8 insertions(+), 1 deletion(-)
+d64a020f1e 2026-09-23 13:53:00 +0200 Martin Hubata
+    EDLOADER, EDISONINS: LoadSettings vrací řádek newShell z ^EDISON("System","NewShell") a EDISON.exe podle něj spustí EDISONMAIN2, když ho stanice umí spustit, jinak starý shell
+
+ EDLOADER/clsStartup.vb | 64 +++++++++++++++++++++++++++++++++++++++++++++++---
+ 1 file changed, 61 insertions(+), 3 deletions(-)
+14c62e1234 2026-09-16 18:35:28 +0200 Martin Hubata
+    EDLIBRARY+REPORTGENERATOR: uložený stav okna už nepřepíše FormClosing
+
+ EDLIBRARY/clsForm.vb | 42 ++++++++++++++++++++++++++++++++++--------
+ 1 file changed, 34 insertions(+), 8 deletions(-)
+4722907d8c 2026-09-13 10:14:08 +0200 Martin Hubata
+    EDISONMAIN2API - set EDFormID on hosted forms so right-gated controls unlock
+
+ EDISONMAIN2API/FormToRunGetter.cs | 3 +++
+ 1 file changed, 3 insertions(+)
+b47065f6b2 2026-09-11 17:43:25 +0200 Martin Hubata
+    EDISONMAIN2API - set MLProps.UserDirectory and UserEmail from launch args 16/17
+
+ EDISONMAIN2API/FormToRunGetter.cs | 11 +++++++++--
+ 1 file changed, 9 insertions(+), 2 deletions(-)
+d36bf0c9cb 2026-09-01 10:43:08 +0200 Martin Hubata
+    EDLIBRARY - Maximized window postition saving fix
+
+ EDLIBRARY/clsForm.vb | 38 ++++++++++++++++++++++++++++++++------
+ 1 file changed, 32 insertions(+), 6 deletions(-)
+e12c9f3c63 2026-08-31 14:44:08 +0200 Martin Hubata
+    EDISONMAIN - codeBase pins EDISONMAIN2API.exe so a stale orphan EDISONMAIN2API.dll cannot shadow it
+
+ EDISONMAIN/app.config | 7 +++++++
+ 1 file changed, 7 insertions(+)
+6ddb2b43f9 2026-08-31 14:33:15 +0200 Martin Hubata
+    EDLIBRARY - skip MLDataSent raise when form has no EDCaller (NRE under new shell standalone hosting)
+
+ EDLIBRARY/clsForm.vb | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+b98ab3cb8b 2026-08-31 13:37:34 +0200 Martin Hubata
+    EDLIBRARY - document ShortcutSink used by agendas as new-shell detection
+
+ EDLIBRARY/clsForm.vb | 2 ++
+ 1 file changed, 2 insertions(+)
+39bf68bbd0 2026-08-31 10:04:07 +0200 Martin Hubata
+    EDISONMAIN2API - UserMayUpdate from launch arg [15]
+
+ EDISONMAIN2API/FormToRunGetter.cs | 7 +++++--
+ EDISONMAIN2API/Program.cs         | 5 +++--
+ 2 files changed, 8 insertions(+), 4 deletions(-)
+22f5c4b9e4 2026-08-28 13:04:49 +0200 Martin Hubata
+    EDISONMAIN2API - UserIsAdmin from launch arg [14] instead of hardcoded true
+
+ EDISONMAIN2API/FormToRunGetter.cs | 9 ++++++---
+ 1 file changed, 6 insertions(+), 3 deletions(-)
+e80542a580 2026-08-28 12:38:40 +0200 Martin Hubata
+    EDISONMAIN2API, EDISONMAIN - legacy error dialog for unhandled hosted-form exceptions
+
+ EDISONMAIN/ApplicationEvents.vb       |  23 +++++-
+ EDISONMAIN2API/EDISONMAIN2API.csproj  |   1 +
+ EDISONMAIN2API/FormToRunGetter.cs     |  15 +++-
+ EDISONMAIN2API/HostedErrorReporter.cs | 132 ++++++++++++++++++++++++++++++++++
+ EDISONMAIN2API/Program.cs             |  12 +++-
+ 5 files changed, 178 insertions(+), 5 deletions(-)
+3364f503c4 2026-08-26 13:47:28 +0200 Martin Hubata
+    EDLIBRARY - keep saved window position on secondary monitors
+
+ EDLIBRARY/clsForm.vb | 127 ++++++++++++++++++++++++++++-----------------------
+ 1 file changed, 69 insertions(+), 58 deletions(-)
+1f03319ce9 2026-08-24 12:36:29 +0200 Martin Hubata
+    EDISONMAIN2API - ShowDialog instead of Application.Run for the hosted form
+
+ EDISONMAIN2API/Program.cs | 6 +++++-
+ 1 file changed, 5 insertions(+), 1 deletion(-)
+6e2e7de1e2 2026-08-19 10:57:42 +0200 Martin Hubata
+    Licence - MLINE_ALL v migraci, lhůta na aktivaci ve storu, dávkový zápis
+
+ Licence/CACHE/ALWA/LICENCE/API/Import.cls  | 14 ++++++++------
+ Licence/CACHE/ALWA/LICENCE/API/Lics.cls    | 10 ++++++++--
+ Licence/CACHE/ALWA/LICENCE/API/Migrate.cls | 26 +++++++++++++++++++++++++-
+ 3 files changed, 41 insertions(+), 9 deletions(-)
+52937ae922 2026-08-18 10:30:04 +0200 Martin Hubata
+    EDLIBRARY, EDISONMAIN2API - shortcut sink writing desktop shortcuts to Cache
+
+ EDISONMAIN2API/CacheShortcutSink.cs  | 135 +++++++++++++++++++++++++++++++++++
+ EDISONMAIN2API/EDISONMAIN2API.csproj |   1 +
+ EDISONMAIN2API/FormToRunGetter.cs    |   7 ++
+ EDLIBRARY/clsForm.vb                 |  32 +++++++++
+ 4 files changed, 175 insertions(+)
+63fca1b748 2026-08-17 14:30:19 +0200 Martin Hubata
+    Licence - hlášené aktivní klíče z FEEDBACKu pro stav Aktuální
+
+ Licence/CACHE/ALWA/LICENCE/API/Lics.cls | 29 +++++++++++++++++++++++++++++
+ 1 file changed, 29 insertions(+)
+c892db32e1 2026-08-17 13:56:04 +0200 Martin Hubata
+    Licence - archiv doplňuje datum nahrání a platnost, dávkový zápis poznámek
+
+ Licence/CACHE/ALWA/LICENCE/API/Import.cls  | 31 ++++++++++++++++++++++++++++++
+ Licence/CACHE/ALWA/LICENCE/API/Lics.cls    |  9 +++++++--
+ Licence/CACHE/ALWA/LICENCE/API/Migrate.cls |  9 ++++++---
+ 3 files changed, 44 insertions(+), 5 deletions(-)
+886d01c6a6 2026-08-17 11:11:34 +0200 Martin Hubata
+    EDISONMAIN2API - run desktop shortcut as agenda procedure from 14th arg
+
+ EDISONMAIN2API/EDISONMAIN2API.csproj |   3 +
+ EDISONMAIN2API/FormToRunGetter.cs    |   9 ++
+ EDISONMAIN2API/Program.cs            |   8 ++
+ EDISONMAIN2API/ShortcutRunner.cs     | 162 +++++++++++++++++++++++++++++++++++
+ 4 files changed, 182 insertions(+)
+8896933716 2026-08-12 10:02:33 +0200 Martin Hubata
+    Licence - karta drží identitu v id, hierarchie v parent (CRUD po kartě)
+
+ Licence/CACHE/ALWA/LICENCE/API/Cards.cls   | 179 ++++++++++++++++++++++++-----
+ Licence/CACHE/ALWA/LICENCE/API/Import.cls  |   2 +-
+ Licence/CACHE/ALWA/LICENCE/API/Lics.cls    |  12 +-
+ Licence/CACHE/ALWA/LICENCE/API/Migrate.cls |  46 ++++++--
+ 4 files changed, 194 insertions(+), 45 deletions(-)
+1ea2ffc054 2026-08-06 11:09:27 +0200 Martin Hubata
+    Licence - dávkové doplnění karet k migrovaným licencím (import)
+
+ Licence/CACHE/ALWA/LICENCE/API/Import.cls | 37 +++++++++++++++++++++++++++++++
+ 1 file changed, 37 insertions(+)
+bbb667610c 2026-08-06 11:02:38 +0200 Martin Hubata
+    Licence - ukládání karet k vystavené licenci
+
+ Licence/CACHE/ALWA/LICENCE/API/Lics.cls | 14 +++++++++++++-
+ 1 file changed, 13 insertions(+), 1 deletion(-)
+228dbffa8f 2026-07-28 14:49:32 +0200 Martin Hubata
+    Licence - ALWA.LICENCE.API.Catalog: licensed flag elementů (FAMILY/EXE)
+
+ Licence/CACHE/ALWA/LICENCE/API/Catalog.cls | 14 +++++++++-----
+ 1 file changed, 9 insertions(+), 5 deletions(-)
+0323d5eb47 2026-07-28 14:38:26 +0200 Martin Hubata
+    Licence - Catalog: všechny 3 stromy + složky jako elementy + skrytá sekce Systém; Import: nahrání produkčních legacy dat na sandbox
+
+ Licence/CACHE/ALWA/LICENCE/API/Catalog.cls | 114 ++++++++++++++++++++++-------
+ Licence/CACHE/ALWA/LICENCE/API/Import.cls  |  92 +++++++++++++++++++++++
+ 2 files changed, 181 insertions(+), 25 deletions(-)
+7b87139394 2026-07-28 13:14:28 +0200 Martin Hubata
+    Licence - ALWA.LICENCE.API.Migrate: převzetí legacy smluv členů na skupinu + diagnostika počtů
+
+ Licence/CACHE/ALWA/LICENCE/API/Migrate.cls | 36 ++++++++++++++++++++++--------
+ 1 file changed, 27 insertions(+), 9 deletions(-)
+c5a6d27d05 2026-07-28 12:25:30 +0200 Martin Hubata
+    Licence - ALWA.LICENCE.API.Migrate: doplnit prázdné vizitky členům skupin bez záznamu firmy
+
+ Licence/CACHE/ALWA/LICENCE/API/Migrate.cls | 32 ++++++++++++++++++++++++++++++
+ 1 file changed, 32 insertions(+)
+7646eec95b 2026-07-28 10:28:08 +0200 Martin Hubata
+    Licence - ALWA.LICENCE.API.Migrate: přeskakovat záporná id (legacy koš smazaných skupin)
+
+ Licence/CACHE/ALWA/LICENCE/API/Migrate.cls | 3 +++
+ 1 file changed, 3 insertions(+)
+5bce60bbec 2026-07-17 10:27:52 +0200 Martin Hubata
+    Licence - ALWA.LICENCE.API.Migrate: jednorázová migrace legacy (LICCARD/LICARCHIV) → nový store ^ALWA.LICENCE.* (default dry-run)
+
+ Licence/CACHE/ALWA/LICENCE/API/Migrate.cls | 135 +++++++++++++++++++++++++++++
+ 1 file changed, 135 insertions(+)
+83d05a1a63 2026-07-16 10:33:44 +0200 Martin Hubata
+    EDISONMAIN2API - propagate License/LicenseTable/EDUser to host-launched forms (fix ISYJR2 shared JRMAIN rights)
+
+ EDISONMAIN2API/FormToRunGetter.cs | 18 ++++++++++++++++--
+ 1 file changed, 16 insertions(+), 2 deletions(-)
+161395771b 2026-07-15 12:31:53 +0200 Martin Hubata
+    EDISONMAIN2API - enable MinimizeBox on host-launched legacy forms
+
+ EDISONMAIN2API/FormToRunGetter.cs | 4 ++++
+ 1 file changed, 4 insertions(+)
+c4c69f4d25 2026-07-14 10:43:45 +0200 Martin Hubata
+    EDISONMAIN2API - populate MLProps.AccessTable from licensed elements (fix module access rights)
+
+ EDISONMAIN2API/EDISONMAIN2API.csproj | 12 ++++++++++++
+ EDISONMAIN2API/FormToRunGetter.cs    | 32 ++++++++++++++++++++++++++++++--
+ 2 files changed, 42 insertions(+), 2 deletions(-)
+cff6dff742 2026-07-14 10:12:57 +0200 Martin Hubata
+    Licence - ALWA.LICENCE.API.Lics: vystavené licence (nový store ^ALWA.LICENCE.Lic) — Save + List
+
+ Licence/CACHE/ALWA/LICENCE/API/Lics.cls | 107 ++++++++++++++++++++++++++++++++
+ 1 file changed, 107 insertions(+)
+574f8ba698 2026-07-14 09:44:10 +0200 Martin Hubata
+    Licence - ALWA.LICENCE.API.Groups: SaveContract (uložení smlouvy skupiny)
+
+ Licence/CACHE/ALWA/LICENCE/API/Groups.cls | 28 ++++++++++++++++++++++++++++
+ 1 file changed, 28 insertions(+)
+610916eb47 2026-07-13 11:19:41 +0200 Martin Hubata
+    Licence - ALWA.LICENCE.API.Groups: firma smí být jen v jedné skupině (Save odebere z ostatních)
+
+ Licence/CACHE/ALWA/LICENCE/API/Groups.cls | 11 +++++++++++
+ 1 file changed, 11 insertions(+)
+c6c907167a 2026-07-02 13:18:28 +0200 Martin Hubata
+    EDISONMAIN2API - host binding redirects for launched agendas (SkiaSharp/C1/OpenXml union)
+
+ EDISONMAIN2API/App.config | 64 ++++++++++++++++++++++++++++++++++++++++++++---
+ EDISONMAIN2API/Program.cs |  4 +++
+ 2 files changed, 65 insertions(+), 3 deletions(-)
+7976ee56f3 2026-06-30 14:55:32 +0200 Martin Hubata
+    Licence - ALWA.LICENCE.API.Groups + Customers: skupiny a firmy (nový store ^ALWA.LICENCE.Group/Customer, model B)
+
+ Licence/CACHE/ALWA/LICENCE/API/Customers.cls | 92 ++++++++++++++++++++++++++++
+ Licence/CACHE/ALWA/LICENCE/API/Groups.cls    | 92 ++++++++++++++++++++++++++++
+ 2 files changed, 184 insertions(+)
+f52e2ebbb1 2026-06-30 13:42:29 +0200 Martin Hubata
+    Licence - ALWA.LICENCE.API.Catalog: module catalog (Tree→JSON) for card/licence pickers
+
+ Licence/CACHE/ALWA/LICENCE/API/Catalog.cls | 47 ++++++++++++++++++++++++++++++
+ 1 file changed, 47 insertions(+)
+ca0ef50eaa 2026-06-29 12:35:44 +0200 Martin Hubata
+    Licence - ALWA.LICENCE.API.Cards: JSON API pro definice karet (nový store ^ALWA.LICENCE.Card)
+
+ Licence/CACHE/ALWA/LICENCE/API/Cards.cls | 71 ++++++++++++++++++++++++++++++++
+ 1 file changed, 71 insertions(+)
+1321669f54 2026-06-17 15:00:39 +0200 Martin Hubata
+    EDISON - point EDISONMAIN EDISONMAIN2API HintPath to .exe (kept: EDISONMAIN launched directly via its OnRun retrofit)
+
+ EDISONMAIN/EDISONMAIN.vbproj | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+b7ae91b5c0 2026-06-17 14:41:27 +0200 Martin Hubata
+    EDISON - remove now-unused EDISONMAIN2API retrofit from agendas (USERS, Utilities, MHD2*); generic host launches them
+
+ USERS/Users-v4/Program.vb      | 13 ++-----------
+ USERS/Users-v4/Users-v4.vbproj |  4 ----
+ 2 files changed, 2 insertions(+), 15 deletions(-)
+0412e796a2 2026-06-17 12:34:48 +0200 Martin Hubata
+    EDISONMAIN2API - refactored and extracted a launcher that will make it so that old agendas don't need to directly reference this project
+
+ EDISONMAIN2API/EDISONMAIN2API.csproj |   7 +-
+ EDISONMAIN2API/FormToRunGetter.cs    | 162 ++++++++++++++++++++---------------
+ EDISONMAIN2API/Program.cs            |  30 +++++++
+ 3 files changed, 129 insertions(+), 70 deletions(-)
+49d19295d9 2026-06-17 10:26:13 +0200 Martin Hubata
+    UPDATERCL - EDUPDATE: WaitProcess + RunExe args for EDISONMAIN2 restart
+
+ UPDATERCL/clsAPI.vb          | 18 ++++++++++++++++++
+ UPDATERCL/frmClientUpdate.vb | 13 ++++++++++++-
+ 2 files changed, 30 insertions(+), 1 deletion(-)

@@ -1,0 +1,923 @@
+soubor,trida,radky,autor,autor_pred_projektem,generovano,ostatni,podil_autora,testy,ostatni_autori
+CLAUDE.md,sdílený,126,119,4,0,7,0.944,0,Jan Miesbauer 4; David Zeman 3
+EDControls.Tests/AccessTableTests.cs,sdílený,50,33,0,0,17,0.660,6,David Zeman 17
+EDControls.Tests/ActionInProgressWindowTests.cs,autorův,61,61,0,0,0,1.000,2,
+EDControls.Tests/AppIdentityTests.cs,autorův,58,58,0,0,0,1.000,5,
+EDControls.Tests/AsyncRelayCommandTests.cs,autorův,216,216,117,0,0,1.000,16,
+EDControls.Tests/BackgroundWritesTests.cs,autorův,171,164,0,0,7,0.959,7,David Zeman 7
+EDControls.Tests/BulkObservableCollectionTests.cs,sdílený,63,34,0,0,29,0.540,5,Jan Miesbauer 29
+EDControls.Tests/CacheWindowStateStoreTests.cs,autorův,194,194,0,0,0,1.000,16,
+EDControls.Tests/ColorValueTests.cs,autorův,45,45,0,0,0,1.000,3,
+EDControls.Tests/ColumnLayoutTests.cs,sdílený,119,14,0,0,105,0.118,9,Jan Miesbauer 105
+EDControls.Tests/Conventions/MachineLocalStateGuardTests.cs,sdílený,160,8,0,0,152,0.050,5,Jan Miesbauer 152
+EDControls.Tests/Conventions/PreskoceniTestuCacheTests.cs,sdílený,45,11,0,0,34,0.244,1,Jan Miesbauer 34
+EDControls.Tests/Conventions/TypographyGuardTests.cs,autorův,44,44,0,0,0,1.000,1,
+EDControls.Tests/CubeAssemblyTests.cs,cizí,174,0,0,0,174,0.000,15,David Zeman 174
+EDControls.Tests/DebouncedUserPrefsWriterTests.cs,autorův,194,194,0,0,0,1.000,9,
+EDControls.Tests/EDActionTests.cs,autorův,38,38,0,0,0,1.000,4,
+EDControls.Tests/EDComponentToolbarTests.cs,sdílený,200,85,2,0,115,0.425,7,Jan Miesbauer 100; David Zeman 15
+EDControls.Tests/EDControls.Tests.csproj,autorův,35,35,27,0,0,1.000,0,
+EDControls.Tests/EDErrorPopupTests.cs,autorův,34,34,0,0,0,1.000,4,
+EDControls.Tests/EDFilterComboBoxCommitTests.cs,sdílený,267,249,0,0,18,0.933,16,Jan Miesbauer 18
+EDControls.Tests/EDFilterComboBoxLogicTests.cs,autorův,91,91,0,0,0,1.000,10,
+EDControls.Tests/EDFilterComboBoxRestingTextTests.cs,autorův,102,102,2,0,0,1.000,7,
+EDControls.Tests/EDFilterTests.cs,sdílený,558,308,1,0,250,0.552,30,David Zeman 196; Stanislav Kaška 50; Jan Miesbauer 4
+EDControls.Tests/EDFooterTests.cs,sdílený,301,272,0,0,29,0.904,11,Jan Miesbauer 29
+EDControls.Tests/EDInputFormControllerTests.cs,autorův,454,454,376,0,0,1.000,33,
+EDControls.Tests/EDInputFormConverterTests.cs,autorův,82,82,0,0,0,1.000,8,
+EDControls.Tests/EDInputFormFileFieldTests.cs,cizí,24,0,0,0,24,0.000,2,Jan Miesbauer 24
+EDControls.Tests/EDInputFormHeaderTests.cs,autorův,129,129,2,0,0,1.000,5,
+EDControls.Tests/EDInputFormNarrowLayoutTests.cs,autorův,126,126,2,0,0,1.000,4,
+EDControls.Tests/EDInputFormParsingTests.cs,sdílený,960,856,540,0,104,0.892,83,Jan Miesbauer 104
+EDControls.Tests/EDInputFormSearchMemoryTests.cs,autorův,107,107,3,0,0,1.000,4,
+EDControls.Tests/EDInputFormSearchSynonymsTests.cs,cizí,129,5,5,0,124,0.039,7,Jan Miesbauer 124
+EDControls.Tests/EDInputFormViewTests.cs,sdílený,345,323,0,0,22,0.936,14,Jan Miesbauer 13; David Zeman 9
+EDControls.Tests/EDListCheckTests.cs,autorův,75,73,0,0,2,0.973,2,Jan Miesbauer 2
+EDControls.Tests/EDListControllerTests.cs,sdílený,216,205,0,0,11,0.949,17,Jan Miesbauer 11
+EDControls.Tests/EDListFilterTests.cs,sdílený,79,9,0,0,70,0.114,9,Jan Miesbauer 70
+EDControls.Tests/EDListFormattingTests.cs,autorův,122,116,88,0,6,0.951,15,Jan Miesbauer 6
+EDControls.Tests/EDListHeaderTests.cs,autorův,64,64,0,0,0,1.000,3,
+EDControls.Tests/EDListImageColumnTests.cs,sdílený,99,11,2,0,88,0.111,6,Jan Miesbauer 88
+EDControls.Tests/EDListLoadTests.cs,autorův,231,231,0,0,0,1.000,6,
+EDControls.Tests/EDListParsingTests.cs,sdílený,236,218,2,0,18,0.924,21,Jan Miesbauer 18
+EDControls.Tests/EDListRowTests.cs,sdílený,52,12,0,0,40,0.231,6,Jan Miesbauer 40
+EDControls.Tests/EDListSetDataTests.cs,sdílený,309,274,0,0,35,0.887,16,Jan Miesbauer 35
+EDControls.Tests/EDListSortTests.cs,autorův,146,146,0,0,0,1.000,16,
+EDControls.Tests/EDLogoTests.cs,sdílený,101,13,0,0,88,0.129,5,David Zeman 88
+EDControls.Tests/EDNumericInputTests.cs,autorův,88,88,2,0,0,1.000,4,
+EDControls.Tests/EDPopupMessageTests.cs,cizí,31,0,0,0,31,0.000,3,Stanislav Kaška 31
+EDControls.Tests/EDSearchTextBoxTemplateTests.cs,autorův,50,50,2,0,0,1.000,2,
+EDControls.Tests/EDThemeDataGridRowColorTests.cs,sdílený,192,154,0,0,38,0.802,7,Stanislav Kaška 36; Jan Miesbauer 2
+EDControls.Tests/EDThemeFocusVisualTests.cs,autorův,167,167,0,0,0,1.000,7,
+EDControls.Tests/EDThemeParityTests.cs,sdílený,103,90,0,0,13,0.874,3,David Zeman 13
+EDControls.Tests/EDThemePrimaryButtonTests.cs,sdílený,55,14,1,0,41,0.255,2,David Zeman 41
+EDControls.Tests/EDThemeProgressBarTests.cs,autorův,83,81,0,0,2,0.976,4,Jan Miesbauer 2
+EDControls.Tests/EDUsageTelemetryHookTests.cs,sdílený,397,92,3,0,305,0.232,23,David Zeman 305
+EDControls.Tests/EDUsageTelemetryTests.cs,sdílený,597,307,0,0,290,0.514,38,David Zeman 290
+EDControls.Tests/EDViewModelTests.cs,autorův,305,302,165,0,3,0.990,26,Jan Miesbauer 3
+EDControls.Tests/EdisonLaunchArgsTests.cs,sdílený,271,249,2,0,22,0.919,23,David Zeman 22
+EDControls.Tests/ErrorReportTests.cs,sdílený,246,232,0,0,14,0.943,26,David Zeman 14
+EDControls.Tests/ErrorReporterTests.cs,autorův,167,167,0,0,0,1.000,13,
+EDControls.Tests/ErrorReportsTests.cs,sdílený,553,510,0,0,43,0.922,45,David Zeman 29; Stanislav Kaška 14
+EDControls.Tests/ErrorThrottleTests.cs,autorův,106,101,0,0,5,0.953,11,David Zeman 5
+EDControls.Tests/FakeDockWindow.cs,autorův,8,8,0,0,0,1.000,0,
+EDControls.Tests/FieldValidationTests.cs,sdílený,167,75,2,0,92,0.449,19,Jan Miesbauer 92
+EDControls.Tests/FontCatalogTests.cs,autorův,82,82,2,0,0,1.000,11,
+EDControls.Tests/FontServiceTests.cs,autorův,99,99,39,0,0,1.000,12,
+EDControls.Tests/GatedMLRest.cs,autorův,62,62,0,0,0,1.000,0,
+EDControls.Tests/GlyphIconTests.cs,cizí,135,1,0,0,134,0.007,8,David Zeman 134
+EDControls.Tests/GlyphResourceTests.cs,cizí,127,2,0,0,125,0.016,5,David Zeman 125
+EDControls.Tests/HexToBrushConverterTests.cs,autorův,38,38,0,0,0,1.000,3,
+EDControls.Tests/IconCatalogUsageTests.cs,cizí,89,2,0,0,87,0.022,4,David Zeman 87
+EDControls.Tests/KillOnExitTests.cs,autorův,34,34,0,0,0,1.000,1,
+EDControls.Tests/LegacyCrashDetailTests.cs,sdílený,64,54,0,0,10,0.844,5,Stanislav Kaška 10
+EDControls.Tests/LegacyExitCodesTests.cs,sdílený,111,57,0,0,54,0.514,11,Stanislav Kaška 52; David Zeman 2
+EDControls.Tests/LegacyModuleHostTests.cs,sdílený,1177,1014,16,0,163,0.862,86,David Zeman 85; Stanislav Kaška 78
+EDControls.Tests/LegacyOutputTests.cs,autorův,41,41,0,0,0,1.000,5,
+EDControls.Tests/LegacyProxyRouteTests.cs,autorův,96,96,0,0,0,1.000,8,
+EDControls.Tests/ListItemsSerializationTests.cs,autorův,75,75,2,0,0,1.000,9,
+EDControls.Tests/MLRestAdapterWithTests.cs,sdílený,243,191,0,0,52,0.786,12,David Zeman 52
+EDControls.Tests/MLRestExceptionFactory.cs,sdílený,29,19,0,0,10,0.655,0,David Zeman 10
+EDControls.Tests/MLRestFailureTests.cs,autorův,82,82,0,0,0,1.000,6,
+EDControls.Tests/MlineCommonPathsTests.cs,autorův,36,36,0,0,0,1.000,3,
+EDControls.Tests/MlineEnvironmentTests.cs,sdílený,52,37,0,0,15,0.712,5,David Zeman 15
+EDControls.Tests/MlineLogoResourceTests.cs,sdílený,154,126,1,0,28,0.818,8,David Zeman 28
+EDControls.Tests/MonitorPlacementTests.cs,autorův,100,100,0,0,0,1.000,12,
+EDControls.Tests/OwnerWindowCenteringTests.cs,autorův,30,30,0,0,0,1.000,3,
+EDControls.Tests/PopupDisplayerRuntimeChangedTests.cs,autorův,43,43,0,0,0,1.000,3,
+EDControls.Tests/PopupDisplayerSessionEndTests.cs,cizí,28,0,0,0,28,0.000,2,David Zeman 28
+EDControls.Tests/PopupGuardTests.cs,autorův,33,33,0,0,0,1.000,2,
+EDControls.Tests/ProcessWindowsTests.cs,sdílený,119,92,2,0,27,0.773,5,David Zeman 27
+EDControls.Tests/RelayCommandTests.cs,autorův,133,133,112,0,0,1.000,12,
+EDControls.Tests/RestCallRunnerTests.cs,autorův,159,159,0,0,0,1.000,11,
+EDControls.Tests/RuntimeIntegrityTests.cs,autorův,73,73,0,0,0,1.000,11,
+EDControls.Tests/ScrollWheelBubblingTests.cs,autorův,56,56,0,0,0,1.000,3,
+EDControls.Tests/SearchNormalizationTests.cs,autorův,17,17,0,0,0,1.000,2,
+EDControls.Tests/SessionStateTests.cs,autorův,35,35,0,0,0,1.000,4,
+EDControls.Tests/SharedJsonPreferenceTests.cs,autorův,37,37,0,0,0,1.000,1,
+EDControls.Tests/SleepGuardTests.cs,autorův,29,29,0,0,0,1.000,3,
+EDControls.Tests/StartRefusedDiagnosticsTests.cs,autorův,90,90,0,0,0,1.000,8,
+EDControls.Tests/SupportPanelTests.cs,sdílený,425,291,0,0,134,0.685,42,David Zeman 134
+EDControls.Tests/SystemLegacyProcessTests.cs,autorův,48,48,0,0,0,1.000,4,
+EDControls.Tests/TabStripPanelTests.cs,cizí,113,0,0,0,113,0.000,6,David Zeman 113
+EDControls.Tests/TaskbarIconTests.cs,autorův,54,54,0,0,0,1.000,6,
+EDControls.Tests/ToolTipStyleTests.cs,cizí,36,0,0,0,36,0.000,1,Jan Miesbauer 36
+EDControls.Tests/TrimmedTextToolTipTests.cs,cizí,33,0,0,0,33,0.000,2,Jan Miesbauer 33
+EDControls.Tests/UserFontPreferenceTests.cs,autorův,83,83,21,0,0,1.000,6,
+EDControls.Tests/UserPrefsTests.cs,sdílený,231,72,0,0,159,0.312,19,Jan Miesbauer 159
+EDControls.Tests/UserThemePreferenceTests.cs,autorův,77,77,0,0,0,1.000,6,
+EDControls.Tests/WaitTests.cs,autorův,82,82,0,0,0,1.000,9,
+EDControls.Tests/WindowDimmerTests.cs,autorův,112,112,0,0,0,1.000,12,
+EDControls.Tests/WindowNavigatorTests.cs,autorův,103,102,29,0,1,0.990,9,Stanislav Kaška 1
+EDControls.Tests/WindowOwnershipTests.cs,autorův,77,77,0,0,0,1.000,10,
+EDControls.Tests/WindowScopedPopupDisplayerTests.cs,sdílený,83,73,0,0,10,0.880,3,David Zeman 10
+EDControls.Tests/WindowSnapshotTests.cs,autorův,55,55,0,0,0,1.000,4,
+EDControls.Tests/WindowStatePersistenceAttachTests.cs,autorův,204,204,0,0,0,1.000,8,
+EDControls.Tests/WindowStatePersistenceTests.cs,autorův,157,157,0,0,0,1.000,12,
+EDControls.Tests/WindowsCrashEventsTests.cs,cizí,57,2,0,0,55,0.035,6,Stanislav Kaška 55
+EDControls/CACHE/ALVA/EDControls/DesktopShortcuts.cls,sdílený,189,159,0,0,30,0.841,0,David Zeman 30
+EDControls/CACHE/ALVA/EDControls/EDInputForm/EDIFExample.cls,sdílený,247,233,222,0,14,0.943,0,Jan Miesbauer 14
+EDControls/CACHE/ALVA/EDControls/EDInputForm/Field.cls,sdílený,51,43,34,0,8,0.843,0,Jan Miesbauer 8
+EDControls/CACHE/ALVA/EDControls/EDInputForm/Form.cls,sdílený,242,189,159,0,53,0.781,0,Jan Miesbauer 53
+EDControls/CACHE/ALVA/EDControls/EDInputForm/Group.cls,autorův,10,10,9,0,0,1.000,0,
+EDControls/CACHE/ALVA/EDControls/EDInputForm/Item.cls,autorův,15,15,10,0,0,1.000,0,
+EDControls/CACHE/ALVA/EDControls/EDList/Column.cls,sdílený,25,4,0,0,21,0.160,0,Jan Miesbauer 21
+EDControls/CACHE/ALVA/EDControls/EDList/List.cls,sdílený,82,21,0,0,61,0.256,0,Jan Miesbauer 61
+EDControls/CACHE/ALVA/EDControls/EDList/MockList.cls,sdílený,71,16,0,0,55,0.225,0,Jan Miesbauer 55
+EDControls/CACHE/ALVA/EDControls/Tests/DesktopShortcutsTest.cls,sdílený,269,231,0,0,38,0.859,21,David Zeman 38
+EDControls/CACHE/ALVA/EDControls/Tests/EDIFExampleTest.cls,autorův,30,30,0,0,0,1.000,1,
+EDControls/CACHE/ALVA/EDControls/Tests/FormTest.cls,autorův,336,335,0,0,1,0.997,19,Jan Miesbauer 1
+EDControls/CACHE/ALVA/EDControls/Tests/ListTest.cls,autorův,142,142,0,0,0,1.000,11,
+EDControls/CACHE/ALVA/EDControls/Tests/UserDataTest.cls,autorův,174,174,0,0,0,1.000,10,
+EDControls/CACHE/ALVA/EDControls/Tests/WindowStateTest.cls,autorův,91,91,0,0,0,1.000,4,
+EDControls/CACHE/ALVA/EDControls/UserData.cls,sdílený,69,17,0,0,52,0.246,0,Jan Miesbauer 52
+EDControls/CACHE/ALVA/EDControls/WindowState.cls,autorův,62,62,0,0,0,1.000,0,
+EDControls/CACHE/EDInputForm.inc,sdílený,22,18,18,0,4,0.818,0,Jan Miesbauer 4
+EDControls/CACHE/EDList.inc,autorův,15,15,0,0,0,1.000,0,
+EDControls/CLAUDE.md,sdílený,121,96,0,0,25,0.793,0,David Zeman 23; Jan Miesbauer 2
+EDControls/docs/wire-formaty.md,sdílený,225,141,0,0,84,0.627,0,Jan Miesbauer 84
+EDControls/dotnet/ColorValue.cs,autorův,40,40,0,0,0,1.000,0,
+EDControls/dotnet/EDActionInProgress/ActionInProgressWindow.xaml,autorův,384,379,64,0,5,0.987,0,David Zeman 5
+EDControls/dotnet/EDActionInProgress/ActionInProgressWindow.xaml.cs,autorův,233,226,0,0,7,0.970,0,David Zeman 7
+EDControls/dotnet/EDActionInProgress/CLAUDE.md,sdílený,47,41,0,0,6,0.872,0,David Zeman 6
+EDControls/dotnet/EDActionInProgress/EDActionInProgress.cs,autorův,113,113,30,0,0,1.000,0,
+EDControls/dotnet/EDAppearance.cs,autorův,35,35,0,0,0,1.000,0,
+EDControls/dotnet/EDComponentToolbar/Converters.cs,cizí,13,0,0,0,13,0.000,0,Jan Miesbauer 13
+EDControls/dotnet/EDComponentToolbar/EDComponentToolbar.xaml,sdílený,133,38,4,0,95,0.286,0,Jan Miesbauer 81; David Zeman 14
+EDControls/dotnet/EDComponentToolbar/EDComponentToolbar.xaml.cs,sdílený,153,8,3,0,145,0.052,0,Jan Miesbauer 145
+EDControls/dotnet/EDControlStyles/EDControlStyles.xaml,sdílený,1879,717,48,0,1162,0.382,0,Jan Miesbauer 1099; David Zeman 42; Stanislav Kaška 21
+EDControls/dotnet/EDControlStyles/LastColumnConverter.cs,cizí,14,0,0,0,14,0.000,0,Stanislav Kaška 14
+EDControls/dotnet/EDControlStyles/TabStripPanel.cs,cizí,62,0,0,0,62,0.000,0,David Zeman 62
+EDControls/dotnet/EDControlStyles/TrimmedTextToolTip.cs,cizí,44,1,0,0,43,0.023,0,Jan Miesbauer 43
+EDControls/dotnet/EDControls.csproj,autorův,36,35,20,0,1,0.972,0,Jan Miesbauer 1
+EDControls/dotnet/EDFilter/CLAUDE.md,sdílený,51,36,0,0,15,0.706,0,David Zeman 10; Stanislav Kaška 5
+EDControls/dotnet/EDFilter/EDFilter.xaml,sdílený,49,21,0,0,28,0.429,0,Stanislav Kaška 13; Jan Miesbauer 11; David Zeman 4
+EDControls/dotnet/EDFilter/EDFilter.xaml.cs,sdílený,235,114,0,0,121,0.485,0,Jan Miesbauer 89; Stanislav Kaška 19; David Zeman 13
+EDControls/dotnet/EDFilter/EDFilterCombo.xaml,sdílený,19,8,0,0,11,0.421,0,Jan Miesbauer 7; Stanislav Kaška 4
+EDControls/dotnet/EDFilter/EDFilterCombo.xaml.cs,sdílený,116,68,0,0,48,0.586,0,Jan Miesbauer 47; Stanislav Kaška 1
+EDControls/dotnet/EDFilter/EDFilterDate.xaml,cizí,16,0,0,0,16,0.000,0,David Zeman 8; Stanislav Kaška 6; Jan Miesbauer 2
+EDControls/dotnet/EDFilter/EDFilterDate.xaml.cs,cizí,32,0,0,0,32,0.000,0,David Zeman 31; Stanislav Kaška 1
+EDControls/dotnet/EDFilter/EDFilterFieldBase.cs,sdílený,90,11,0,0,79,0.122,0,Stanislav Kaška 43; Jan Miesbauer 31; David Zeman 5
+EDControls/dotnet/EDFilter/EDFilterMultiCombo.xaml,cizí,36,0,0,0,36,0.000,0,David Zeman 28; Stanislav Kaška 6; Jan Miesbauer 2
+EDControls/dotnet/EDFilter/EDFilterMultiCombo.xaml.cs,cizí,211,1,0,0,210,0.005,0,David Zeman 204; Jan Miesbauer 5; Stanislav Kaška 1
+EDControls/dotnet/EDFilter/EDFilterPeriod.xaml,cizí,34,1,1,0,33,0.029,0,David Zeman 28; Stanislav Kaška 5
+EDControls/dotnet/EDFilter/EDFilterPeriod.xaml.cs,cizí,124,0,0,0,124,0.000,0,David Zeman 123; Stanislav Kaška 1
+EDControls/dotnet/EDFilter/EDFilterPrefs.cs,autorův,53,51,0,0,2,0.962,0,Jan Miesbauer 2
+EDControls/dotnet/EDFilterComboBox/EDFilterComboBox.cs,sdílený,361,333,5,0,28,0.922,0,Jan Miesbauer 28
+EDControls/dotnet/EDFilterComboBox/EDFilterComboBoxLogic.cs,autorův,57,57,2,0,0,1.000,0,
+EDControls/dotnet/EDFooter/CLAUDE.md,autorův,26,26,0,0,0,1.000,0,
+EDControls/dotnet/EDFooter/EDFooter.xaml,sdílený,52,39,39,0,13,0.750,0,Jan Miesbauer 13
+EDControls/dotnet/EDFooter/EDFooter.xaml.cs,sdílený,128,119,82,0,9,0.930,0,Jan Miesbauer 9
+EDControls/dotnet/EDFooter/FooterMode.cs,autorův,8,8,5,0,0,1.000,0,
+EDControls/dotnet/EDIcons/EDIcons.xaml,sdílený,517,33,2,0,484,0.064,0,David Zeman 468; Jan Miesbauer 8; Stanislav Kaška 8
+EDControls/dotnet/EDIcons/GlyphIcon.cs,cizí,134,0,0,0,134,0.000,0,David Zeman 134
+EDControls/dotnet/EDIcons/GlyphImage.cs,cizí,62,0,0,0,62,0.000,0,David Zeman 62
+EDControls/dotnet/EDIcons/GlyphTone.cs,cizí,11,0,0,0,11,0.000,0,David Zeman 11
+EDControls/dotnet/EDInfoBar/EDInfoBar.cs,autorův,50,50,0,0,0,1.000,0,
+EDControls/dotnet/EDInputForm/Base64ToImageSourceConverter.cs,sdílený,33,2,0,0,31,0.061,0,Jan Miesbauer 31
+EDControls/dotnet/EDInputForm/CLAUDE.md,sdílený,57,53,0,0,4,0.930,0,Jan Miesbauer 4
+EDControls/dotnet/EDInputForm/ColorPreviewHexToBrushConverter.cs,sdílený,42,6,0,0,36,0.143,0,Jan Miesbauer 36
+EDControls/dotnet/EDInputForm/DesignTimeData/EDInputFormDesignTimeData.cs,autorův,42,42,21,0,0,1.000,0,
+EDControls/dotnet/EDInputForm/EDInputForm.xaml,sdílený,587,445,260,0,142,0.758,0,Jan Miesbauer 135; David Zeman 7
+EDControls/dotnet/EDInputForm/EDInputForm.xaml.cs,sdílený,695,403,253,0,292,0.580,0,Jan Miesbauer 292
+EDControls/dotnet/EDInputForm/EDInputFormController.cs,sdílený,108,87,61,0,21,0.806,0,Jan Miesbauer 21
+EDControls/dotnet/EDInputForm/EDInputFormWire.cs,sdílený,143,118,86,0,25,0.825,0,Jan Miesbauer 25
+EDControls/dotnet/EDInputForm/EDNumericInput.cs,autorův,69,69,66,0,0,1.000,0,
+EDControls/dotnet/EDInputForm/Field.cs,sdílený,285,140,108,0,145,0.491,0,Jan Miesbauer 145
+EDControls/dotnet/EDInputForm/FieldType.cs,sdílený,76,56,27,0,20,0.737,0,Jan Miesbauer 20
+EDControls/dotnet/EDInputForm/Group.cs,autorův,28,27,24,0,1,0.964,0,Jan Miesbauer 1
+EDControls/dotnet/EDInputForm/HelpTextMode.cs,autorův,23,23,3,0,0,1.000,0,
+EDControls/dotnet/EDInputForm/Item.cs,sdílený,67,55,51,0,12,0.821,0,Jan Miesbauer 12
+EDControls/dotnet/EDInputForm/ItemVisibility.cs,autorův,32,32,5,0,0,1.000,0,
+EDControls/dotnet/EDInputForm/PlaceholderPicker.cs,sdílený,62,10,0,0,52,0.161,0,Jan Miesbauer 52
+EDControls/dotnet/EDInputForm/SearchSynonyms.cs,cizí,46,1,0,0,45,0.022,0,Jan Miesbauer 45
+EDControls/dotnet/EDInputForm/ValidationTrigger.cs,autorův,12,12,11,0,0,1.000,0,
+EDControls/dotnet/EDList/BulkObservableCollection.cs,sdílený,26,4,0,0,22,0.154,0,Jan Miesbauer 22
+EDControls/dotnet/EDList/CLAUDE.md,sdílený,56,45,0,0,11,0.804,0,Jan Miesbauer 9; David Zeman 2
+EDControls/dotnet/EDList/ColumnLayout.cs,sdílený,71,8,0,0,63,0.113,0,Jan Miesbauer 63
+EDControls/dotnet/EDList/EDList.xaml,sdílený,35,4,0,0,31,0.114,0,Jan Miesbauer 26; David Zeman 5
+EDControls/dotnet/EDList/EDList.xaml.cs,sdílený,407,174,0,0,233,0.428,0,Jan Miesbauer 220; David Zeman 9; Stanislav Kaška 4
+EDControls/dotnet/EDList/EDListColumnFactory.cs,sdílený,163,37,0,0,126,0.227,0,Jan Miesbauer 126
+EDControls/dotnet/EDList/EDListController.cs,sdílený,214,198,0,0,16,0.925,0,Jan Miesbauer 16
+EDControls/dotnet/EDList/EDListFilter.cs,sdílený,24,6,0,0,18,0.250,0,Jan Miesbauer 18
+EDControls/dotnet/EDList/EDListParsing.cs,sdílený,176,91,3,0,85,0.517,0,Jan Miesbauer 85
+EDControls/dotnet/EDList/EDListRow.cs,sdílený,46,13,0,0,33,0.283,0,Jan Miesbauer 33
+EDControls/dotnet/EDList/EDListSort.cs,autorův,60,60,0,0,0,1.000,0,
+EDControls/dotnet/EDList/ListColorToBrushConverter.cs,sdílený,15,12,0,0,3,0.800,0,Jan Miesbauer 3
+EDControls/dotnet/EDList/ListColumn.cs,sdílený,24,2,0,0,22,0.083,0,Jan Miesbauer 22
+EDControls/dotnet/EDList/ListColumnAlign.cs,sdílený,10,1,0,0,9,0.100,0,Jan Miesbauer 9
+EDControls/dotnet/EDList/ListColumnType.cs,sdílený,17,2,0,0,15,0.118,0,Jan Miesbauer 15
+EDControls/dotnet/EDList/ListIconKeyToImageConverter.cs,cizí,15,0,0,0,15,0.000,0,Jan Miesbauer 15
+EDControls/dotnet/EDList/ListSelectionMode.cs,sdílený,9,1,0,0,8,0.111,0,Jan Miesbauer 8
+EDControls/dotnet/EDLogo/CubeAssembly.cs,cizí,242,3,0,0,239,0.012,0,David Zeman 239
+EDControls/dotnet/EDLogo/EDLogo.xaml,sdílený,24,2,2,0,22,0.083,0,David Zeman 22
+EDControls/dotnet/EDLogo/EDLogo.xaml.cs,cizí,189,6,0,0,183,0.032,0,David Zeman 183
+EDControls/dotnet/EDLogo/EDLogoAnimationMode.cs,cizí,11,0,0,0,11,0.000,0,David Zeman 11
+EDControls/dotnet/EDSearchTextBox/EDSearchTextBox.cs,autorův,47,47,2,0,0,1.000,0,
+EDControls/dotnet/EDStrings/EDStrings.xaml,sdílený,37,17,8,0,20,0.459,0,David Zeman 16; Jan Miesbauer 4
+EDControls/dotnet/EDSupportPanel/CLAUDE.md,sdílený,67,43,0,0,24,0.642,0,David Zeman 24
+EDControls/dotnet/EDSupportPanel/EDSupportPanel.cs,autorův,79,79,0,0,0,1.000,0,
+EDControls/dotnet/EDSupportPanel/SupportActions.cs,sdílený,187,74,0,0,113,0.396,0,David Zeman 113
+EDControls/dotnet/EDSupportPanel/SupportPanelGeometry.cs,autorův,37,37,0,0,0,1.000,0,
+EDControls/dotnet/EDSupportPanel/SupportPanelWindow.xaml,sdílený,156,75,0,0,81,0.481,0,David Zeman 78; Jan Miesbauer 3
+EDControls/dotnet/EDSupportPanel/SupportPanelWindow.xaml.cs,autorův,171,165,2,0,6,0.965,0,David Zeman 6
+EDControls/dotnet/EDTheme/CLAUDE.md,sdílený,42,39,0,0,3,0.929,0,David Zeman 2; Jan Miesbauer 1
+EDControls/dotnet/EDTheme/EDTheme.xaml,sdílený,351,143,2,0,208,0.407,0,David Zeman 127; Jan Miesbauer 81
+EDControls/dotnet/EDTheme/EDThemeDark.xaml,sdílený,182,71,0,0,111,0.390,0,David Zeman 80; Jan Miesbauer 31
+EDControls/dotnet/EDTheme/ThemeService.cs,autorův,81,81,0,0,0,1.000,0,
+EDControls/dotnet/EDTheme/UserThemePreference.cs,autorův,28,28,0,0,0,1.000,0,
+EDControls/dotnet/EDTheme/WindowTitleBar.cs,autorův,36,36,0,0,0,1.000,0,
+EDControls/dotnet/EDViewModel/AccessTable.cs,sdílený,42,22,20,0,20,0.524,0,David Zeman 20
+EDControls/dotnet/EDViewModel/AsyncRelayCommand.cs,sdílený,61,17,8,0,44,0.279,0,Jan Miesbauer 44
+EDControls/dotnet/EDViewModel/BindingProxy.cs,autorův,19,19,0,0,0,1.000,0,
+EDControls/dotnet/EDViewModel/CLAUDE.md,sdílený,63,43,0,0,20,0.683,0,David Zeman 15; Jan Miesbauer 5
+EDControls/dotnet/EDViewModel/EDAction.cs,sdílený,64,37,35,0,27,0.578,0,Jan Miesbauer 22; David Zeman 5
+EDControls/dotnet/EDViewModel/EDErrorPopup.xaml,autorův,99,99,30,0,0,1.000,0,
+EDControls/dotnet/EDViewModel/EDErrorPopup.xaml.cs,sdílený,81,74,12,0,7,0.914,0,Stanislav Kaška 7
+EDControls/dotnet/EDViewModel/EDPopup.xaml,sdílený,52,21,16,0,31,0.404,0,David Zeman 21; Jan Miesbauer 10
+EDControls/dotnet/EDViewModel/EDPopup.xaml.cs,sdílený,136,39,19,0,97,0.287,0,Stanislav Kaška 74; Jan Miesbauer 19; David Zeman 4
+EDControls/dotnet/EDViewModel/EDPopupButtons.cs,sdílený,7,6,6,0,1,0.857,0,Jan Miesbauer 1
+EDControls/dotnet/EDViewModel/EDServices.cs,sdílený,131,124,34,0,7,0.947,0,Jan Miesbauer 7
+EDControls/dotnet/EDViewModel/EDUsageFlow.cs,cizí,75,0,0,0,75,0.000,0,David Zeman 75
+EDControls/dotnet/EDViewModel/EDUsageTelemetry.cs,sdílený,456,107,0,0,349,0.235,0,David Zeman 349
+EDControls/dotnet/EDViewModel/EDUsageTelemetryHook.cs,sdílený,277,47,0,0,230,0.170,0,David Zeman 230
+EDControls/dotnet/EDViewModel/EDViewModel.cs,sdílený,273,233,177,0,40,0.853,0,David Zeman 24; Jan Miesbauer 16
+EDControls/dotnet/EDViewModel/HexToBrushConverter.cs,autorův,31,31,27,0,0,1.000,0,
+EDControls/dotnet/EDViewModel/IOverlayWindow.cs,autorův,8,8,0,0,0,1.000,0,
+EDControls/dotnet/EDViewModel/IPopupDisplayer.cs,sdílený,45,19,13,0,26,0.422,0,Jan Miesbauer 11; David Zeman 9; Stanislav Kaška 6
+EDControls/dotnet/EDViewModel/IWindowNavigator.cs,autorův,64,64,28,0,0,1.000,0,
+EDControls/dotnet/EDViewModel/KillOnExit.cs,autorův,99,99,80,0,0,1.000,0,
+EDControls/dotnet/EDViewModel/LegacyDialogRun.cs,autorův,7,7,0,0,0,1.000,0,
+EDControls/dotnet/EDViewModel/LegacyModuleHost.cs,sdílený,628,540,29,0,88,0.860,0,David Zeman 53; Stanislav Kaška 35
+EDControls/dotnet/EDViewModel/LegacyProcess.cs,sdílený,139,130,0,0,9,0.935,0,David Zeman 9
+EDControls/dotnet/EDViewModel/PopupDisplayer.cs,sdílený,85,68,19,0,17,0.800,0,David Zeman 13; Jan Miesbauer 2; Stanislav Kaška 2
+EDControls/dotnet/EDViewModel/PopupGuard.cs,autorův,19,19,0,0,0,1.000,0,
+EDControls/dotnet/EDViewModel/RelayCommand.cs,autorův,30,30,27,0,0,1.000,0,
+EDControls/dotnet/EDViewModel/RunningModuleInfo.cs,autorův,17,17,6,0,0,1.000,0,
+EDControls/dotnet/EDViewModel/WindowNavigator.cs,autorův,134,134,43,0,0,1.000,0,
+EDControls/dotnet/EDViewModel/WindowScopedPopupDisplayer.cs,sdílený,27,21,21,0,6,0.778,0,David Zeman 4; Jan Miesbauer 2
+EDControls/dotnet/EdisonLaunchArgs.cs,sdílený,155,140,0,0,15,0.903,0,David Zeman 15
+EDControls/dotnet/ErrorReporting/CLAUDE.md,sdílený,68,58,0,0,10,0.853,0,Stanislav Kaška 7; David Zeman 3
+EDControls/dotnet/ErrorReporting/ErrorFallbackLog.cs,autorův,54,54,0,0,0,1.000,0,
+EDControls/dotnet/ErrorReporting/ErrorReport.cs,autorův,68,68,0,0,0,1.000,0,
+EDControls/dotnet/ErrorReporting/ErrorReportBuilder.cs,sdílený,176,161,0,0,15,0.915,0,David Zeman 15
+EDControls/dotnet/ErrorReporting/ErrorReportType.cs,autorův,8,8,0,0,0,1.000,0,
+EDControls/dotnet/ErrorReporting/ErrorReporter.cs,autorův,18,18,0,0,0,1.000,0,
+EDControls/dotnet/ErrorReporting/ErrorReportingPipeline.cs,sdílený,293,274,0,0,19,0.935,0,Stanislav Kaška 11; David Zeman 8
+EDControls/dotnet/ErrorReporting/ErrorReports.cs,autorův,62,62,0,0,0,1.000,0,
+EDControls/dotnet/ErrorReporting/ErrorThrottle.cs,autorův,95,94,0,0,1,0.989,0,David Zeman 1
+EDControls/dotnet/ErrorReporting/LegacyCrashDetail.cs,sdílený,39,29,0,0,10,0.744,0,Stanislav Kaška 10
+EDControls/dotnet/ErrorReporting/LegacyExitCodes.cs,sdílený,113,64,0,0,49,0.566,0,Stanislav Kaška 35; David Zeman 14
+EDControls/dotnet/ErrorReporting/LegacyExitContext.cs,sdílený,6,2,0,0,4,0.333,0,Stanislav Kaška 4
+EDControls/dotnet/ErrorReporting/LegacyHostCrashedException.cs,autorův,16,16,0,0,0,1.000,0,
+EDControls/dotnet/ErrorReporting/MlineEnvironment.cs,sdílený,62,50,0,0,12,0.806,0,David Zeman 12
+EDControls/dotnet/ErrorReporting/RuntimeIntegrity.cs,autorův,82,82,0,0,0,1.000,0,
+EDControls/dotnet/ErrorReporting/StartRefusedDiagnostics.cs,autorův,124,124,0,0,0,1.000,0,
+EDControls/dotnet/ErrorReporting/WindowSnapshot.cs,autorův,83,83,0,0,0,1.000,0,
+EDControls/dotnet/ErrorReporting/WindowsCrashEvents.cs,cizí,102,0,0,0,102,0.000,0,Stanislav Kaška 102
+EDControls/dotnet/ErrorReporting/WindowsSessionEnd.cs,autorův,29,29,0,0,0,1.000,0,
+EDControls/dotnet/FrameworkWindows.cs,autorův,33,33,0,0,0,1.000,0,
+EDControls/dotnet/IEDFilterTarget.cs,autorův,14,14,0,0,0,1.000,0,
+EDControls/dotnet/IMLRest.cs,autorův,53,53,30,0,0,1.000,0,
+EDControls/dotnet/LegacyOutput.cs,autorův,21,21,0,0,0,1.000,0,
+EDControls/dotnet/LegacyProxyRoute.cs,autorův,178,178,0,0,0,1.000,0,
+EDControls/dotnet/ListItem.cs,autorův,6,6,0,0,0,1.000,0,
+EDControls/dotnet/MLRestAdapter.cs,sdílený,152,99,31,0,53,0.651,0,David Zeman 53
+EDControls/dotnet/MLRestExtensions.cs,autorův,14,14,5,0,0,1.000,0,
+EDControls/dotnet/MLRestFailure.cs,sdílený,55,48,0,0,7,0.873,0,David Zeman 7
+EDControls/dotnet/MlineCommonPaths.cs,autorův,39,39,0,0,0,1.000,0,
+EDControls/dotnet/MonitorPlacement.cs,autorův,135,135,0,0,0,1.000,0,
+EDControls/dotnet/OwnerWindowCentering.cs,autorův,44,44,0,0,0,1.000,0,
+EDControls/dotnet/RestCallRunner.cs,sdílený,160,133,0,0,27,0.831,0,David Zeman 27
+EDControls/dotnet/ScrollWheelBubbling.cs,autorův,58,58,0,0,0,1.000,0,
+EDControls/dotnet/SearchNormalization.cs,sdílený,18,14,0,0,4,0.778,0,Jan Miesbauer 4
+EDControls/dotnet/SessionState/ISessionState.cs,autorův,18,18,0,0,0,1.000,0,
+EDControls/dotnet/SessionState/InMemorySessionState.cs,autorův,18,18,0,0,0,1.000,0,
+EDControls/dotnet/SharedJsonPreference.cs,autorův,78,78,22,0,0,1.000,0,
+EDControls/dotnet/TaskbarIcon.cs,autorův,92,92,0,0,0,1.000,0,
+EDControls/dotnet/UserFonts/FontCatalog.cs,autorův,52,52,2,0,0,1.000,0,
+EDControls/dotnet/UserFonts/FontService.cs,autorův,125,125,62,0,0,1.000,0,
+EDControls/dotnet/UserFonts/FontSettingsWindow.xaml,autorův,81,81,7,0,0,1.000,0,
+EDControls/dotnet/UserFonts/FontSettingsWindow.xaml.cs,autorův,107,107,5,0,0,1.000,0,
+EDControls/dotnet/UserFonts/UserFontPreference.cs,autorův,69,69,22,0,0,1.000,0,
+EDControls/dotnet/UserPrefs/CacheUserPrefsService.cs,sdílený,118,65,0,0,53,0.551,0,Jan Miesbauer 53
+EDControls/dotnet/UserPrefs/DebouncedUserPrefsWriter.cs,autorův,64,64,0,0,0,1.000,0,
+EDControls/dotnet/UserPrefs/IUserPrefsService.cs,sdílený,30,11,0,0,19,0.367,0,Jan Miesbauer 19
+EDControls/dotnet/UserPrefs/NullUserPrefsService.cs,sdílený,14,3,0,0,11,0.214,0,Jan Miesbauer 11
+EDControls/dotnet/WindowDimmer.cs,autorův,119,119,0,0,0,1.000,0,
+EDControls/dotnet/WindowStatePersistence.cs,autorův,130,130,37,0,0,1.000,0,
+EDControls/dotnet/WindowStateStore.cs,autorův,133,133,32,0,0,1.000,0,
+EDISON2.E2ETests/AssemblyInfo.cs,autorův,3,3,0,0,0,1.000,0,
+EDISON2.E2ETests/CLAUDE.md,autorův,36,35,0,0,1,0.972,0,David Zeman 1
+EDISON2.E2ETests/E2EFactAttribute.cs,autorův,41,41,0,0,0,1.000,0,
+EDISON2.E2ETests/EDISON2.E2ETests.csproj,autorův,28,28,0,0,0,1.000,0,
+EDISON2.E2ETests/ShellLayoutTests.cs,autorův,20,20,0,0,0,1.000,1,
+EDISON2.E2ETests/ShellLoginTests.cs,sdílený,47,44,0,0,3,0.936,2,David Zeman 3
+EDISON2.E2ETests/ShellSession.cs,autorův,439,426,0,0,13,0.970,0,David Zeman 13
+EDISON2.E2ETests/ShellSessionEndTests.cs,sdílený,69,29,0,0,40,0.420,2,David Zeman 40
+EDISON2.E2ETests/ShellSmokeTests.cs,sdílený,60,50,0,0,10,0.833,3,David Zeman 10
+EDISON2.E2ETests/ShellStartupTests.cs,autorův,32,32,0,0,0,1.000,2,
+EDISON2.E2ETests/ShellSwitchUserTests.cs,autorův,69,67,0,0,2,0.971,2,David Zeman 2
+EDISON2.E2ETests/WindowCapture.cs,autorův,31,31,0,0,0,1.000,0,
+EDISON2.IntegrationTests/AssemblyInfo.cs,autorův,4,4,0,0,0,1.000,0,
+EDISON2.IntegrationTests/CLAUDE.md,sdílený,48,42,0,0,6,0.875,0,Miroslav Mráz 3; Jan Miesbauer 3
+EDISON2.IntegrationTests/ChangePasswordTests.cs,autorův,33,33,0,0,0,1.000,2,
+EDISON2.IntegrationTests/ClientUpdaterSwitchTests.cs,autorův,27,27,0,0,0,1.000,1,
+EDISON2.IntegrationTests/CompanyListTests.cs,autorův,27,27,0,0,0,1.000,1,
+EDISON2.IntegrationTests/DevServer.cs,autorův,34,34,0,0,0,1.000,0,
+EDISON2.IntegrationTests/DevServerAttributes.cs,autorův,45,45,0,0,0,1.000,0,
+EDISON2.IntegrationTests/DispecinkTests.cs,autorův,111,111,0,0,0,1.000,2,
+EDISON2.IntegrationTests/EDISON2.IntegrationTests.csproj,sdílený,45,34,0,0,11,0.756,0,Jan Miesbauer 11
+EDISON2.IntegrationTests/EDListTests.cs,autorův,64,64,0,0,0,1.000,2,
+EDISON2.IntegrationTests/ErrorPathTests.cs,autorův,34,34,0,0,0,1.000,2,
+EDISON2.IntegrationTests/ImpersonationTests.cs,autorův,28,28,0,0,0,1.000,2,
+EDISON2.IntegrationTests/InputFormTests.cs,autorův,140,140,0,0,0,1.000,4,
+EDISON2.IntegrationTests/KontraktDatAgendTests.cs,cizí,123,0,0,0,123,0.000,1,Jan Miesbauer 123
+EDISON2.IntegrationTests/LegacyDashboardTests.cs,autorův,121,121,0,0,0,1.000,1,
+EDISON2.IntegrationTests/LicenceCountTests.cs,autorův,25,25,0,0,0,1.000,1,
+EDISON2.IntegrationTests/LocalInstallTests.cs,autorův,21,21,0,0,0,1.000,1,
+EDISON2.IntegrationTests/LoginContractTests.cs,autorův,70,70,0,0,0,1.000,2,
+EDISON2.IntegrationTests/LoginLogTests.cs,autorův,16,16,0,0,0,1.000,1,
+EDISON2.IntegrationTests/LogoutWatcherTests.cs,sdílený,74,53,0,0,21,0.716,3,David Zeman 21
+EDISON2.IntegrationTests/ModuleTreeTests.cs,autorův,64,64,0,0,0,1.000,2,
+EDISON2.IntegrationTests/MzdyPrehledyTests.cs,cizí,135,3,0,0,132,0.022,6,Stanislav Kaška 132
+EDISON2.IntegrationTests/PreLoginTests.cs,autorův,97,97,0,0,0,1.000,5,
+EDISON2.IntegrationTests/ReadOnlySessionTests.cs,autorův,134,134,0,0,0,1.000,5,
+EDISON2.IntegrationTests/RestCallRunnerTests.cs,autorův,53,53,0,0,0,1.000,1,
+EDISON2.IntegrationTests/SablonaProTiskTests.cs,cizí,57,0,0,0,57,0.000,3,Jan Miesbauer 57
+EDISON2.IntegrationTests/SdileniSablonTests.cs,cizí,26,0,0,0,26,0.000,1,Jan Miesbauer 26
+EDISON2.IntegrationTests/SessionDataTests.cs,autorův,51,51,0,0,0,1.000,2,
+EDISON2.IntegrationTests/SessionIpMoveTests.cs,sdílený,86,30,0,0,56,0.349,3,David Zeman 56
+EDISON2.IntegrationTests/SessionLogoutTests.cs,autorův,49,49,0,0,0,1.000,2,
+EDISON2.IntegrationTests/StromSablonTests.cs,cizí,45,0,0,0,45,0.000,2,Jan Miesbauer 45
+EDISON2.IntegrationTests/TelemetryTests.cs,sdílený,73,55,0,0,18,0.753,2,David Zeman 18
+EDISON2.IntegrationTests/TestAccountTests.cs,autorův,85,85,0,0,0,1.000,9,
+EDISON2.IntegrationTests/UdrzbaStatistikaTests.cs,cizí,158,0,0,0,158,0.000,5,David Zeman 121; Miroslav Mráz 37
+EDISON2.IntegrationTests/UserAndLicenceEndpointTests.cs,autorův,115,115,0,0,0,1.000,5,
+EDISON2.IntegrationTests/UserPrefsTests.cs,sdílený,246,209,0,0,37,0.850,8,David Zeman 37
+EDISON2.IntegrationTests/UserProfileSaveTests.cs,autorův,35,35,0,0,0,1.000,1,
+EDISON2.IntegrationTests/VozidlaPrehledyTests.cs,cizí,149,3,0,0,146,0.020,7,Miroslav Mráz 143; Stanislav Kaška 3
+EDISON2.IntegrationTests/WindowStateTests.cs,autorův,56,56,0,0,0,1.000,2,
+EDISON2.IntegrationTests/WireRows.cs,autorův,15,15,0,0,0,1.000,0,
+EDISONMAIN2.LegacyMiniApps/CLAUDE.md,sdílený,64,12,0,0,52,0.188,0,David Zeman 21; Stanislav Kaška 18; Miroslav Mráz 13
+EDISONMAIN2.LegacyMiniApps/dotnet/DashboardData.cs,autorův,167,159,0,0,8,0.952,0,David Zeman 6; Miroslav Mráz 2
+EDISONMAIN2.LegacyMiniApps/dotnet/DashboardFilterSpec.cs,cizí,66,0,0,0,66,0.000,0,Stanislav Kaška 53; Miroslav Mráz 13
+EDISONMAIN2.LegacyMiniApps/dotnet/DashboardListMapper.cs,sdílený,48,42,0,0,6,0.875,0,David Zeman 6
+EDISONMAIN2.LegacyMiniApps/dotnet/DashboardListSource.cs,autorův,23,23,0,0,0,1.000,0,
+EDISONMAIN2.LegacyMiniApps/dotnet/DashboardTableWindow.cs,cizí,168,2,0,0,166,0.012,0,Stanislav Kaška 166
+EDISONMAIN2.LegacyMiniApps/dotnet/DashboardWire.cs,cizí,37,0,0,0,37,0.000,0,David Zeman 19; Stanislav Kaška 11; Miroslav Mráz 7
+EDISONMAIN2.LegacyMiniApps/dotnet/DispecinkMiniAppView.xaml,autorův,29,29,0,0,0,1.000,0,
+EDISONMAIN2.LegacyMiniApps/dotnet/DispecinkMiniAppView.xaml.cs,autorův,6,6,0,0,0,1.000,0,
+EDISONMAIN2.LegacyMiniApps/dotnet/DispecinkMiniAppViewModel.cs,autorův,81,81,0,0,0,1.000,0,
+EDISONMAIN2.LegacyMiniApps/dotnet/EDISONMAIN2.LegacyMiniApps.csproj,autorův,17,17,6,0,0,1.000,0,
+EDISONMAIN2.LegacyMiniApps/dotnet/FilteredDashboardMiniAppView.xaml,sdílený,67,5,1,0,62,0.075,0,Stanislav Kaška 62
+EDISONMAIN2.LegacyMiniApps/dotnet/FilteredDashboardMiniAppView.xaml.cs,cizí,31,0,0,0,31,0.000,0,Stanislav Kaška 31
+EDISONMAIN2.LegacyMiniApps/dotnet/FilteredDashboardMiniAppViewModel.cs,cizí,225,3,0,0,222,0.013,0,Stanislav Kaška 221; David Zeman 1
+EDISONMAIN2.LegacyMiniApps/dotnet/LegacyAgendas.cs,autorův,18,18,0,0,0,1.000,0,
+EDISONMAIN2.LegacyMiniApps/dotnet/LegacyDashboardLoader.cs,autorův,98,98,0,0,0,1.000,0,
+EDISONMAIN2.LegacyMiniApps/dotnet/LegacyDashboardMiniAppProvider.cs,sdílený,64,41,0,0,23,0.641,0,Stanislav Kaška 14; Miroslav Mráz 8; David Zeman 1
+EDISONMAIN2.LegacyMiniApps/dotnet/LegacyDashboardMiniAppView.xaml,sdílený,75,56,0,0,19,0.747,0,Stanislav Kaška 13; David Zeman 6
+EDISONMAIN2.LegacyMiniApps/dotnet/LegacyDashboardMiniAppView.xaml.cs,autorův,38,37,0,0,1,0.974,0,David Zeman 1
+EDISONMAIN2.LegacyMiniApps/dotnet/LegacyDashboardMiniAppViewModel.cs,sdílený,123,63,0,0,60,0.512,0,Stanislav Kaška 44; David Zeman 15; Miroslav Mráz 1
+EDISONMAIN2.LegacyMiniApps/dotnet/LegacyForeColorConverter.cs,autorův,117,114,0,0,3,0.974,0,Stanislav Kaška 3
+EDISONMAIN2.LegacyMiniApps/dotnet/LegacyMiniAppProvider.cs,autorův,23,23,0,0,0,1.000,0,
+EDISONMAIN2.LegacyMiniApps/dotnet/LegacyMiniAppTemplates.xaml,sdílený,19,13,1,0,6,0.684,0,David Zeman 3; Stanislav Kaška 3
+EDISONMAIN2.LegacyMiniApps/dotnet/LoadingBadge.xaml,sdílený,16,1,1,0,15,0.062,0,Stanislav Kaška 14; David Zeman 1
+EDISONMAIN2.LegacyMiniApps/dotnet/LoadingBadge.xaml.cs,cizí,15,0,0,0,15,0.000,0,Stanislav Kaška 13; Jan Miesbauer 2
+EDISONMAIN2.LegacyMiniApps/dotnet/MasonryPanel.cs,cizí,61,2,0,0,59,0.033,0,David Zeman 59
+EDISONMAIN2.LegacyMiniApps/dotnet/MhdSampleMiniAppView.xaml,autorův,5,5,1,0,0,1.000,0,
+EDISONMAIN2.LegacyMiniApps/dotnet/MhdSampleMiniAppView.xaml.cs,autorův,6,6,0,0,0,1.000,0,
+EDISONMAIN2.LegacyMiniApps/dotnet/MhdSampleMiniAppViewModel.cs,autorův,13,13,0,0,0,1.000,0,
+EDISONMAIN2.LegacyMiniApps/dotnet/UdrzbaStatistikaData.cs,cizí,116,0,0,0,116,0.000,0,David Zeman 80; Miroslav Mráz 32; Stanislav Kaška 4
+EDISONMAIN2.LegacyMiniApps/dotnet/UdrzbaStatistikaMiniAppView.xaml,cizí,211,1,1,0,210,0.005,0,David Zeman 194; Miroslav Mráz 14; Stanislav Kaška 2
+EDISONMAIN2.LegacyMiniApps/dotnet/UdrzbaStatistikaMiniAppView.xaml.cs,cizí,9,0,0,0,9,0.000,0,David Zeman 9
+EDISONMAIN2.LegacyMiniApps/dotnet/UdrzbaStatistikaMiniAppViewModel.cs,cizí,326,1,0,0,325,0.003,0,David Zeman 262; Miroslav Mráz 60; Stanislav Kaška 3
+EDISONMAIN2.MiniApps/dotnet/EDISONMAIN2.MiniApps.csproj,autorův,13,13,7,0,0,1.000,0,
+EDISONMAIN2.MiniApps/dotnet/EDMiniAppBar.xaml,autorův,51,51,1,0,0,1.000,0,
+EDISONMAIN2.MiniApps/dotnet/EDMiniAppBar.xaml.cs,autorův,86,84,0,0,2,0.977,0,Jan Miesbauer 2
+EDISONMAIN2.MiniApps/dotnet/EDMiniAppViewModel.cs,sdílený,27,18,0,0,9,0.667,0,David Zeman 9
+EDISONMAIN2.MiniApps/dotnet/IMiniAppHeader.cs,sdílený,20,4,0,0,16,0.200,0,David Zeman 11; Stanislav Kaška 5
+EDISONMAIN2.MiniApps/dotnet/IMiniAppProvider.cs,autorův,11,11,0,0,0,1.000,0,
+EDISONMAIN2.MiniApps/dotnet/IRefreshableMiniApp.cs,autorův,10,10,0,0,0,1.000,0,
+EDISONMAIN2.MiniApps/dotnet/ITableWindowMiniApp.cs,cizí,11,0,0,0,11,0.000,0,Stanislav Kaška 11
+EDISONMAIN2.MiniApps/dotnet/MiniAppCatalog.cs,autorův,38,38,0,0,0,1.000,0,
+EDISONMAIN2.MiniApps/dotnet/MiniAppDescriptor.cs,sdílený,35,33,0,0,2,0.943,0,David Zeman 2
+EDISONMAIN2.MiniApps/dotnet/MiniAppGroup.cs,autorův,3,3,0,0,0,1.000,0,
+EDISONMAIN2.MiniApps/dotnet/MiniAppLook.cs,sdílený,8,4,0,0,4,0.500,0,David Zeman 4
+EDISONMAIN2.MiniApps/dotnet/MiniApps.xaml,autorův,9,9,0,0,0,1.000,0,
+EDISONMAIN2.MiniApps/dotnet/SimpleMiniAppView.xaml,autorův,5,5,0,0,0,1.000,0,
+EDISONMAIN2.MiniApps/dotnet/SimpleMiniAppView.xaml.cs,autorův,24,24,0,0,0,1.000,0,
+EDISONMAIN2.MiniApps/dotnet/SimpleMiniAppViewModel.cs,autorův,36,36,0,0,0,1.000,0,
+EDISONMAIN2.Tests/AccessLoaderTests.cs,autorův,124,124,105,0,0,1.000,10,
+EDISONMAIN2.Tests/AgendaAccentsTests.cs,cizí,166,8,1,0,158,0.048,10,David Zeman 154; Stanislav Kaška 4
+EDISONMAIN2.Tests/AgendaSpritesTests.cs,autorův,42,42,1,0,0,1.000,5,
+EDISONMAIN2.Tests/AppBootstrapperConnectionTests.cs,autorův,20,20,0,0,0,1.000,2,
+EDISONMAIN2.Tests/AppBootstrapperTests.cs,autorův,1051,1006,200,0,45,0.957,83,David Zeman 45
+EDISONMAIN2.Tests/AppLoaderRedirectTests.cs,autorův,44,44,0,0,0,1.000,6,
+EDISONMAIN2.Tests/CardStatusLineTests.cs,cizí,69,1,0,0,68,0.014,2,Stanislav Kaška 67; David Zeman 1
+EDISONMAIN2.Tests/CloudLoginTests.cs,cizí,272,3,0,0,269,0.011,22,David Zeman 269
+EDISONMAIN2.Tests/CloudModuleTests.cs,cizí,212,8,4,0,204,0.038,13,David Zeman 204
+EDISONMAIN2.Tests/CompanySchemeTests.cs,autorův,92,92,0,0,0,1.000,9,
+EDISONMAIN2.Tests/CompanySwitcherTests.cs,autorův,625,621,208,0,4,0.994,40,David Zeman 4
+EDISONMAIN2.Tests/ConnectionOverrideTests.cs,autorův,36,36,0,0,0,1.000,4,
+EDISONMAIN2.Tests/ConnectionSecurityTests.cs,cizí,706,2,2,0,704,0.003,41,Jiří Krhánek 704
+EDISONMAIN2.Tests/ConnectionViewModelTests.cs,autorův,112,112,0,0,0,1.000,7,
+EDISONMAIN2.Tests/CoreMiniAppsTests.cs,autorův,17,17,0,0,0,1.000,1,
+EDISONMAIN2.Tests/CountdownStateTests.cs,autorův,31,31,0,0,0,1.000,3,
+EDISONMAIN2.Tests/CzechNamedaysTests.cs,autorův,69,69,47,0,0,1.000,6,
+EDISONMAIN2.Tests/DashboardDataTests.cs,sdílený,200,188,0,0,12,0.940,13,Miroslav Mráz 12
+EDISONMAIN2.Tests/DashboardListMapperTests.cs,autorův,64,64,0,0,0,1.000,5,
+EDISONMAIN2.Tests/DashboardTableWindowTests.cs,cizí,260,0,0,0,260,0.000,14,Stanislav Kaška 260
+EDISONMAIN2.Tests/DataSharingRegistrationTests.cs,cizí,25,0,0,0,25,0.000,2,David Zeman 25
+EDISONMAIN2.Tests/DefaultWindowServiceTests.cs,autorův,39,39,0,0,0,1.000,3,
+EDISONMAIN2.Tests/DesktopCoordinatorTests.cs,sdílený,407,347,1,0,60,0.853,29,David Zeman 60
+EDISONMAIN2.Tests/DesktopDragFormatsTests.cs,autorův,18,18,0,0,0,1.000,1,
+EDISONMAIN2.Tests/DesktopDragGestureTests.cs,autorův,124,124,0,0,0,1.000,14,
+EDISONMAIN2.Tests/DesktopTileMenuWindowTests.cs,sdílený,144,36,0,0,108,0.250,2,David Zeman 108
+EDISONMAIN2.Tests/DesktopViewModelTests.cs,sdílený,193,87,0,0,106,0.451,12,David Zeman 106
+EDISONMAIN2.Tests/DevCounterMiniAppViewModelTests.cs,autorův,25,25,0,0,0,1.000,2,
+EDISONMAIN2.Tests/DispecinkMiniAppViewModelTests.cs,autorův,85,85,0,0,0,1.000,5,
+EDISONMAIN2.Tests/EDISONMAIN2.Tests.csproj,autorův,52,52,33,0,0,1.000,0,
+EDISONMAIN2.Tests/EDMiniAppBarTests.cs,autorův,98,96,0,0,2,0.980,5,Jan Miesbauer 2
+EDISONMAIN2.Tests/EdisonMainViewModelCommandTests.cs,autorův,117,115,0,0,2,0.983,9,David Zeman 2
+EDISONMAIN2.Tests/EdisonMainViewModelDefaultWindowTests.cs,autorův,88,88,0,0,0,1.000,5,
+EDISONMAIN2.Tests/EdisonMainViewModelDialogTests.cs,sdílený,259,208,0,0,51,0.803,15,David Zeman 48; Stanislav Kaška 2; Jiří Krhánek 1
+EDISONMAIN2.Tests/EdisonMainViewModelHarness.cs,autorův,142,136,25,0,6,0.958,0,David Zeman 6
+EDISONMAIN2.Tests/EdisonMainViewModelImpersonationTests.cs,sdílený,225,212,3,0,13,0.942,14,Jiří Krhánek 13
+EDISONMAIN2.Tests/EdisonMainViewModelLicenceTests.cs,autorův,267,260,3,0,7,0.974,16,David Zeman 7
+EDISONMAIN2.Tests/EdisonMainViewModelLocalInstallTests.cs,autorův,207,207,0,0,0,1.000,14,
+EDISONMAIN2.Tests/EdisonMainViewModelMiniAppSwitchTests.cs,sdílený,246,211,2,0,35,0.858,12,David Zeman 35
+EDISONMAIN2.Tests/EdisonMainViewModelServerUpdateTests.cs,sdílený,444,350,2,0,94,0.788,25,David Zeman 94
+EDISONMAIN2.Tests/EdisonMainViewModelShellTests.cs,sdílený,227,188,0,0,39,0.828,17,Stanislav Kaška 34; David Zeman 5
+EDISONMAIN2.Tests/EdisonMainViewModelStaleRebuildTests.cs,autorův,128,128,2,0,0,1.000,4,
+EDISONMAIN2.Tests/EdisonMainViewModelStartTests.cs,sdílený,218,181,0,0,37,0.830,10,David Zeman 36; Jiří Krhánek 1
+EDISONMAIN2.Tests/EdisonMainViewModelTests.cs,sdílený,1134,1049,101,0,85,0.925,77,David Zeman 70; Stanislav Kaška 15
+EDISONMAIN2.Tests/EdisonMainWindowCloseTests.cs,cizí,130,0,0,0,130,0.000,4,David Zeman 130
+EDISONMAIN2.Tests/EdisonMainWindowConvertersTests.cs,autorův,36,36,0,0,0,1.000,3,
+EDISONMAIN2.Tests/EdisonMainWindowLayoutTests.cs,sdílený,53,33,0,0,20,0.623,7,David Zeman 20
+EDISONMAIN2.Tests/EdisonMainWindowSupportPanelTests.cs,cizí,102,2,0,0,100,0.020,4,David Zeman 100
+EDISONMAIN2.Tests/EdisonMainWindowTopBarTests.cs,sdílený,38,2,0,0,36,0.053,1,Stanislav Kaška 36
+EDISONMAIN2.Tests/EdisonMainWindowTreeSearchTests.cs,sdílený,133,97,0,0,36,0.729,2,Stanislav Kaška 35; David Zeman 1
+EDISONMAIN2.Tests/EdisonMainWindowTreeTabsTests.cs,sdílený,228,63,0,0,165,0.276,7,David Zeman 164; Stanislav Kaška 1
+EDISONMAIN2.Tests/Edisonmain2SleepGuardTests.cs,autorův,13,13,0,0,0,1.000,1,
+EDISONMAIN2.Tests/Edupdate2FailureReportTests.cs,autorův,269,269,0,0,0,1.000,21,
+EDISONMAIN2.Tests/ExecutableModuleTests.cs,autorův,43,43,0,0,0,1.000,3,
+EDISONMAIN2.Tests/FakeRecoveryServer.cs,cizí,54,0,0,0,54,0.000,0,David Zeman 54
+EDISONMAIN2.Tests/FakeStartupHost.cs,autorův,85,85,2,0,0,1.000,0,
+EDISONMAIN2.Tests/FavoritesAndUsageTests.cs,sdílený,343,324,4,0,19,0.945,26,David Zeman 19
+EDISONMAIN2.Tests/FavoritesCoordinatorTests.cs,sdílený,223,149,1,0,74,0.668,16,David Zeman 74
+EDISONMAIN2.Tests/FilteredDashboardMiniAppViewModelTests.cs,cizí,215,4,0,0,211,0.019,10,Stanislav Kaška 211
+EDISONMAIN2.Tests/FilteredDashboardMiniAppViewTests.cs,cizí,165,4,0,0,161,0.024,6,Stanislav Kaška 148; Miroslav Mráz 13
+EDISONMAIN2.Tests/FontZoomWebViewTests.cs,sdílený,133,126,0,0,7,0.947,9,David Zeman 7
+EDISONMAIN2.Tests/HomePageTests.cs,cizí,516,16,0,0,500,0.031,30,David Zeman 410; Stanislav Kaška 90
+EDISONMAIN2.Tests/ImpersonationKeysDriftTests.cs,autorův,33,33,0,0,0,1.000,1,
+EDISONMAIN2.Tests/ImpersonationTests.cs,autorův,72,72,0,0,0,1.000,5,
+EDISONMAIN2.Tests/InlineRestCallRunner.cs,autorův,16,16,0,0,0,1.000,0,
+EDISONMAIN2.Tests/ItemPickerViewModelTests.cs,autorův,43,43,2,0,0,1.000,3,
+EDISONMAIN2.Tests/ItemPickerWindowTests.cs,autorův,96,96,2,0,0,1.000,3,
+EDISONMAIN2.Tests/LaunchTelemetryTests.cs,cizí,101,4,1,0,97,0.040,6,David Zeman 97
+EDISONMAIN2.Tests/LegacyApiTests.cs,sdílený,67,39,0,0,28,0.582,4,David Zeman 28
+EDISONMAIN2.Tests/LegacyDashboardLoaderTests.cs,autorův,148,148,0,0,0,1.000,8,
+EDISONMAIN2.Tests/LegacyDashboardMiniAppProviderTests.cs,sdílený,103,58,2,0,45,0.563,6,Miroslav Mráz 25; Stanislav Kaška 20
+EDISONMAIN2.Tests/LegacyDashboardMiniAppViewModelTests.cs,sdílený,137,110,0,0,27,0.803,7,Stanislav Kaška 27
+EDISONMAIN2.Tests/LegacyDashboardMiniAppViewTests.cs,sdílený,188,166,0,0,22,0.883,8,Stanislav Kaška 22
+EDISONMAIN2.Tests/LegacyDerivedAccessTests.cs,autorův,116,116,0,0,0,1.000,4,
+EDISONMAIN2.Tests/LegacyForeColorTests.cs,autorův,58,58,0,0,0,1.000,6,
+EDISONMAIN2.Tests/LegacyLastCompanyTests.cs,autorův,43,43,0,0,0,1.000,6,
+EDISONMAIN2.Tests/LegacyMiniAppProviderTests.cs,autorův,27,27,0,0,0,1.000,3,
+EDISONMAIN2.Tests/LicenceNoticeTests.cs,autorův,281,281,0,0,0,1.000,33,
+EDISONMAIN2.Tests/LicenceServiceTests.cs,autorův,115,115,0,0,0,1.000,8,
+EDISONMAIN2.Tests/LicenceVerifierTests.cs,autorův,347,341,137,0,6,0.983,26,David Zeman 6
+EDISONMAIN2.Tests/LocalInstallTests.cs,autorův,417,417,2,0,0,1.000,26,
+EDISONMAIN2.Tests/LocalPrefsTests.cs,autorův,575,571,0,0,4,0.993,33,David Zeman 4
+EDISONMAIN2.Tests/LoginGateTests.cs,autorův,58,58,0,0,0,1.000,5,
+EDISONMAIN2.Tests/LoginViewModelTests.cs,autorův,411,395,2,0,16,0.961,32,David Zeman 16
+EDISONMAIN2.Tests/LoginWindowLogicTests.cs,sdílený,41,35,0,0,6,0.854,6,David Zeman 6
+EDISONMAIN2.Tests/LogoutWatcherTests.cs,sdílený,396,113,0,0,283,0.285,35,David Zeman 283
+EDISONMAIN2.Tests/ManualUpdateTests.cs,sdílený,355,334,2,0,21,0.941,20,David Zeman 21
+EDISONMAIN2.Tests/MiniAppAccessTests.cs,sdílený,109,36,0,0,73,0.330,7,David Zeman 65; Stanislav Kaška 8
+EDISONMAIN2.Tests/MiniAppCatalogTests.cs,autorův,76,76,0,0,0,1.000,7,
+EDISONMAIN2.Tests/MiniAppManagerTests.cs,sdílený,334,101,0,0,233,0.302,23,David Zeman 233
+EDISONMAIN2.Tests/MiniAppSessionControllerTests.cs,sdílený,372,208,7,0,164,0.559,29,David Zeman 164
+EDISONMAIN2.Tests/MiniAppTestDoubles.cs,sdílený,51,29,0,0,22,0.569,0,David Zeman 22
+EDISONMAIN2.Tests/MlineAccountTests.cs,autorův,13,13,0,0,0,1.000,1,
+EDISONMAIN2.Tests/ModuleIndexTests.cs,sdílený,90,81,0,0,9,0.900,9,David Zeman 9
+EDISONMAIN2.Tests/ModuleLaunchabilityCheckTests.cs,sdílený,163,132,0,0,31,0.810,12,Jan Miesbauer 22; David Zeman 9
+EDISONMAIN2.Tests/ModulePreferencesServiceTests.cs,autorův,547,537,0,0,10,0.982,30,David Zeman 10
+EDISONMAIN2.Tests/ModuleShortcutsServiceTests.cs,sdílený,662,558,0,0,104,0.843,58,David Zeman 104
+EDISONMAIN2.Tests/ModuleTreeStateCollectExpandedTests.cs,autorův,55,55,1,0,0,1.000,3,
+EDISONMAIN2.Tests/ModuleTreeStateExpansionTests.cs,autorův,65,65,1,0,0,1.000,5,
+EDISONMAIN2.Tests/ModuleTreeStateFilterTests.cs,sdílený,334,308,118,0,26,0.922,37,David Zeman 26
+EDISONMAIN2.Tests/ModuleTreeStateSearchTests.cs,sdílený,224,167,1,0,57,0.746,20,Stanislav Kaška 57
+EDISONMAIN2.Tests/ModuleTreeStateTests.cs,autorův,183,182,1,0,1,0.995,9,David Zeman 1
+EDISONMAIN2.Tests/NetworkAddressWatchTests.cs,cizí,89,0,0,0,89,0.000,7,David Zeman 89
+EDISONMAIN2.Tests/NetworkLaunchTests.cs,sdílený,180,142,0,0,38,0.789,25,David Zeman 38
+EDISONMAIN2.Tests/NetworkZoneHintTests.cs,sdílený,94,11,1,0,83,0.117,7,David Zeman 83
+EDISONMAIN2.Tests/NewsPromptServiceTests.cs,autorův,118,118,0,0,0,1.000,9,
+EDISONMAIN2.Tests/NewsRulesTests.cs,autorův,171,171,0,0,0,1.000,17,
+EDISONMAIN2.Tests/NewsWindowTests.cs,autorův,18,18,2,0,0,1.000,1,
+EDISONMAIN2.Tests/ObnovaRelaceRevize2Tests.cs,cizí,110,5,4,0,105,0.045,2,David Zeman 105
+EDISONMAIN2.Tests/ObnovaRelaceRevizeTests.cs,sdílený,85,6,3,0,79,0.071,3,David Zeman 79
+EDISONMAIN2.Tests/OtherCompanyPromptTests.cs,autorův,27,27,0,0,0,1.000,3,
+EDISONMAIN2.Tests/ParseTreeTests.cs,autorův,433,420,237,0,13,0.970,37,David Zeman 13
+EDISONMAIN2.Tests/PasswordChangeTests.cs,autorův,118,118,0,0,0,1.000,7,
+EDISONMAIN2.Tests/PasswordProtectorTests.cs,autorův,34,34,0,0,0,1.000,5,
+EDISONMAIN2.Tests/PeriodicRefreshMiniAppViewModelTests.cs,autorův,74,74,0,0,0,1.000,7,
+EDISONMAIN2.Tests/PreLoginConnectionTests.cs,autorův,12,12,0,0,0,1.000,1,
+EDISONMAIN2.Tests/ReadOnlySessionWritesDriftTests.cs,autorův,174,174,0,0,0,1.000,2,
+EDISONMAIN2.Tests/RunningModulesLabelTests.cs,autorův,233,233,1,0,0,1.000,19,
+EDISONMAIN2.Tests/ServerSessionEndRecoveryTests.cs,cizí,243,6,3,0,237,0.025,18,David Zeman 237
+EDISONMAIN2.Tests/ServerSessionEndTests.cs,sdílený,141,101,3,0,40,0.716,10,David Zeman 40
+EDISONMAIN2.Tests/SessionDataLoaderTests.cs,sdílený,224,161,0,0,63,0.719,9,David Zeman 63
+EDISONMAIN2.Tests/SessionEpochTests.cs,autorův,56,56,0,0,0,1.000,5,
+EDISONMAIN2.Tests/SessionFactoryTests.cs,autorův,110,110,4,0,0,1.000,9,
+EDISONMAIN2.Tests/SessionLicenceCoordinatorTests.cs,autorův,187,187,3,0,0,1.000,13,
+EDISONMAIN2.Tests/SessionLockModeTests.cs,autorův,82,82,0,0,0,1.000,8,
+EDISONMAIN2.Tests/SessionLogoutTests.cs,autorův,142,142,0,0,0,1.000,12,
+EDISONMAIN2.Tests/SessionOpenerTests.cs,autorův,303,302,2,0,1,0.997,22,David Zeman 1
+EDISONMAIN2.Tests/SessionOpenerUpdateTests.cs,sdílený,653,563,0,0,90,0.862,37,David Zeman 90
+EDISONMAIN2.Tests/SessionRecoveryTests.cs,cizí,229,0,0,0,229,0.000,21,David Zeman 229
+EDISONMAIN2.Tests/SessionSwitchTests.cs,autorův,117,117,0,0,0,1.000,8,
+EDISONMAIN2.Tests/SettingsLoaderTests.cs,autorův,127,127,0,0,0,1.000,8,
+EDISONMAIN2.Tests/SetupWindowTests.cs,autorův,75,75,2,0,0,1.000,2,
+EDISONMAIN2.Tests/SetupWizardLogicTests.cs,autorův,61,61,0,0,0,1.000,7,
+EDISONMAIN2.Tests/SetupWizardViewModelTests.cs,autorův,166,166,2,0,0,1.000,12,
+EDISONMAIN2.Tests/SharedStaticStateCollection.cs,autorův,11,11,0,0,0,1.000,0,
+EDISONMAIN2.Tests/SharedStaticStateGuardTests.cs,autorův,147,145,1,0,2,0.986,2,David Zeman 2
+EDISONMAIN2.Tests/ShellGlyphsTests.cs,sdílený,59,18,1,0,41,0.305,2,David Zeman 41
+EDISONMAIN2.Tests/ShellShutdownTests.cs,autorův,33,33,0,0,0,1.000,3,
+EDISONMAIN2.Tests/ShellSplitLimitsTests.cs,sdílený,331,262,2,0,69,0.792,15,David Zeman 69
+EDISONMAIN2.Tests/ShellWindowStateStoreTests.cs,autorův,71,71,0,0,0,1.000,7,
+EDISONMAIN2.Tests/ShortcutLaunchPayloadTests.cs,autorův,98,98,0,0,0,1.000,7,
+EDISONMAIN2.Tests/ShortcutsRowPanelTests.cs,cizí,44,0,0,0,44,0.000,2,Stanislav Kaška 42; David Zeman 2
+EDISONMAIN2.Tests/SimpleMiniAppViewModelTests.cs,autorův,32,32,0,0,0,1.000,2,
+EDISONMAIN2.Tests/SingleFileLegacyReferencesTests.cs,autorův,105,105,0,0,0,1.000,3,
+EDISONMAIN2.Tests/SingleFilePublishTargetsTests.cs,autorův,223,223,0,0,0,1.000,8,
+EDISONMAIN2.Tests/StartupOptionsTests.cs,autorův,132,132,1,0,0,1.000,10,
+EDISONMAIN2.Tests/SupportWidgetHostTests.cs,autorův,40,40,0,0,0,1.000,3,
+EDISONMAIN2.Tests/TestRunOptionsTests.cs,autorův,36,36,0,0,0,1.000,5,
+EDISONMAIN2.Tests/TestableSessionOpener.cs,autorův,73,71,3,0,2,0.973,0,David Zeman 2
+EDISONMAIN2.Tests/TileGridPanelLayoutTests.cs,sdílený,74,52,2,0,22,0.703,3,David Zeman 22
+EDISONMAIN2.Tests/TileGridPanelTests.cs,autorův,52,52,0,0,0,1.000,6,
+EDISONMAIN2.Tests/TileLookTests.cs,sdílený,75,4,0,0,71,0.053,6,David Zeman 71
+EDISONMAIN2.Tests/TreeCatalogTests.cs,cizí,50,0,0,0,50,0.000,4,David Zeman 50
+EDISONMAIN2.Tests/TreeGeneratorTests.cs,sdílený,262,233,0,0,29,0.889,16,David Zeman 29
+EDISONMAIN2.Tests/TreeSearchExpansionTests.cs,autorův,69,69,0,0,0,1.000,2,
+EDISONMAIN2.Tests/UdrzbaStatistikaMiniAppViewModelTests.cs,cizí,485,0,0,0,485,0.000,23,David Zeman 309; Miroslav Mráz 175; Stanislav Kaška 1
+EDISONMAIN2.Tests/UdrzbaStatistikaMiniAppViewTests.cs,sdílený,121,14,0,0,107,0.116,5,David Zeman 98; Miroslav Mráz 9
+EDISONMAIN2.Tests/UpdaterChoiceTests.cs,autorův,244,244,0,0,0,1.000,22,
+EDISONMAIN2.Tests/UpdaterFailureReportTests.cs,autorův,158,158,0,0,0,1.000,13,
+EDISONMAIN2.Tests/UpdaterHttpSeamTests.cs,autorův,95,95,0,0,0,1.000,7,
+EDISONMAIN2.Tests/UpdaterLogTests.cs,autorův,186,186,0,0,0,1.000,17,
+EDISONMAIN2.Tests/UpdaterProductionFilesTests.cs,autorův,50,50,0,0,0,1.000,4,
+EDISONMAIN2.Tests/UpdaterTests.cs,sdílený,1183,1037,0,0,146,0.877,93,David Zeman 146
+EDISONMAIN2.Tests/UsedListOrderingTests.cs,autorův,24,24,0,0,0,1.000,1,
+EDISONMAIN2.Tests/UserAuthenticatorTests.cs,autorův,185,185,0,0,0,1.000,15,
+EDISONMAIN2.Tests/UserProfileServiceTests.cs,autorův,79,79,0,0,0,1.000,7,
+EDISONMAIN2.Tests/UserProfileViewModelTests.cs,autorův,188,188,0,0,0,1.000,10,
+EDISONMAIN2.Tests/UserSwitcherTests.cs,autorův,357,356,11,0,1,0.997,21,David Zeman 1
+EDISONMAIN2.Tests/UtilitiesPasswordTests.cs,autorův,22,22,0,0,0,1.000,2,
+EDISONMAIN2.Tests/UtilitiesPasswordWindowTests.cs,autorův,50,50,0,0,0,1.000,2,
+EDISONMAIN2.Tests/VerzeInfTests.cs,autorův,84,84,0,0,0,1.000,11,
+EDISONMAIN2.Tests/WidgetUrlsTests.cs,sdílený,52,39,0,0,13,0.750,6,David Zeman 13
+EDISONMAIN2.Tests/WinFormsColorPickerTests.cs,autorův,24,24,0,0,0,1.000,2,
+EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/API/ClientUpdater.cls,autorův,24,24,0,0,0,1.000,0,
+EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/API/Desktop.cls,cizí,311,3,0,0,308,0.010,0,David Zeman 308
+EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/API/Impersonation.cls,autorův,89,89,0,0,0,1.000,0,
+EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/API/LocalInstall.cls,autorův,51,51,0,0,0,1.000,0,
+EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/API/SdileniDat.cls,cizí,24,0,0,0,24,0.000,0,David Zeman 24
+EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/API/Tree.cls,generovaný,1721,0,0,1721,0,0.000,0,
+EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/EDInputForm/UserProfile.cls,autorův,63,62,0,0,1,0.984,0,David Zeman 1
+EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/MLAPI.cls,autorův,20,20,0,0,0,1.000,0,
+EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/Tests/ClientUpdaterTest.cls,autorův,28,28,0,0,0,1.000,2,
+EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/Tests/DesktopTest.cls,sdílený,256,46,0,0,210,0.180,12,David Zeman 210
+EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/Tests/ImpersonationTest.cls,autorův,162,162,0,0,0,1.000,9,
+EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/Tests/LocalInstallTest.cls,autorův,124,124,0,0,0,1.000,7,
+EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/Tests/LogoutContractTest.cls,autorův,36,36,0,0,0,1.000,1,
+EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/Tests/NewShellSwitchContractTest.cls,autorův,113,113,0,0,0,1.000,3,
+EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/Tests/ReadOnlySessionTest.cls,autorův,91,91,0,0,0,1.000,6,
+EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/Tests/SessionLockTest.cls,autorův,79,79,0,0,0,1.000,3,
+EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/Tests/TelemetryContractTest.cls,sdílený,125,69,0,0,56,0.552,5,David Zeman 56
+EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/Tests/TreeTest.cls,sdílený,316,282,0,0,34,0.892,16,David Zeman 34
+EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/Tests/UserProfileTest.cls,autorův,122,122,0,0,0,1.000,9,
+EDISONMAIN2/CLAUDE.md,sdílený,134,74,0,0,60,0.552,0,David Zeman 60
+EDISONMAIN2/docs/zastupci-na-plose.md,sdílený,162,109,0,0,53,0.673,0,David Zeman 47; Stanislav Kaška 6
+EDISONMAIN2/dotnet/App.xaml,autorův,21,20,17,0,1,0.952,0,Jan Miesbauer 1
+EDISONMAIN2/dotnet/App.xaml.cs,autorův,89,89,17,0,0,1.000,0,
+EDISONMAIN2/dotnet/AssemblyInfo.cs,autorův,9,9,9,0,0,1.000,0,
+EDISONMAIN2/dotnet/Desktop/AgendaAccents.cs,cizí,145,1,0,0,144,0.007,0,David Zeman 144
+EDISONMAIN2/dotnet/Desktop/CLAUDE.md,sdílený,26,6,0,0,20,0.231,0,David Zeman 20
+EDISONMAIN2/dotnet/Desktop/DesktopDragFormats.cs,autorův,19,19,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Desktop/DesktopDragGesture.cs,autorův,55,55,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Desktop/DesktopShortcut.cs,sdílený,164,103,2,0,61,0.628,0,David Zeman 61
+EDISONMAIN2/dotnet/Desktop/DesktopView.xaml,sdílený,333,53,3,0,280,0.159,0,David Zeman 272; Jan Miesbauer 7; Stanislav Kaška 1
+EDISONMAIN2/dotnet/Desktop/DesktopView.xaml.cs,sdílený,258,73,1,0,185,0.283,0,David Zeman 185
+EDISONMAIN2/dotnet/Desktop/DesktopViewModel.cs,sdílený,134,33,0,0,101,0.246,0,David Zeman 101
+EDISONMAIN2/dotnet/Desktop/ModuleShortcutsService.cs,sdílený,290,226,0,0,64,0.779,0,David Zeman 64
+EDISONMAIN2/dotnet/Desktop/RetiredModules.cs,cizí,29,0,0,0,29,0.000,0,Stanislav Kaška 29
+EDISONMAIN2/dotnet/Desktop/ShortcutLaunchPayload.cs,autorův,88,88,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Desktop/TileGridPanel.cs,sdílený,64,52,0,0,12,0.812,0,David Zeman 12
+EDISONMAIN2/dotnet/Desktop/TileLook.cs,cizí,71,0,0,0,71,0.000,0,David Zeman 68; Stanislav Kaška 3
+EDISONMAIN2/dotnet/EDISONMAIN2.csproj,sdílený,62,58,32,0,4,0.935,0,Stanislav Kaška 4
+EDISONMAIN2/dotnet/Home/CardGridPanel.cs,sdílený,170,12,0,0,158,0.071,0,David Zeman 114; Stanislav Kaška 44
+EDISONMAIN2/dotnet/Home/CardShapeIcon.cs,cizí,70,1,0,0,69,0.014,0,David Zeman 69
+EDISONMAIN2/dotnet/Home/CardStatusLine.xaml,sdílený,57,5,2,0,52,0.088,0,Stanislav Kaška 42; David Zeman 10
+EDISONMAIN2/dotnet/Home/CardStatusLine.xaml.cs,cizí,6,0,0,0,6,0.000,0,Stanislav Kaška 6
+EDISONMAIN2/dotnet/Home/CompactFonts.cs,cizí,72,1,1,0,71,0.014,0,David Zeman 71
+EDISONMAIN2/dotnet/Home/CompanySchemeBrushConverter.cs,sdílený,38,36,0,0,2,0.947,0,David Zeman 2
+EDISONMAIN2/dotnet/Home/HomeView.xaml,sdílený,446,39,2,0,407,0.087,0,David Zeman 362; Stanislav Kaška 33; Jan Miesbauer 12
+EDISONMAIN2/dotnet/Home/HomeView.xaml.cs,sdílený,247,14,1,0,233,0.057,0,David Zeman 214; Stanislav Kaška 19
+EDISONMAIN2/dotnet/Home/HomeViewModel.cs,sdílený,114,15,0,0,99,0.132,0,David Zeman 99
+EDISONMAIN2/dotnet/Home/MiniAppWindow.xaml,sdílený,45,8,2,0,37,0.178,0,David Zeman 30; Stanislav Kaška 7
+EDISONMAIN2/dotnet/Home/MiniAppWindow.xaml.cs,cizí,37,1,0,0,36,0.027,0,David Zeman 36
+EDISONMAIN2/dotnet/Home/ShortcutsRowPanel.cs,cizí,73,0,0,0,73,0.000,0,Stanislav Kaška 73
+EDISONMAIN2/dotnet/MiniApps/CLAUDE.md,sdílený,61,14,0,0,47,0.230,0,David Zeman 39; Stanislav Kaška 8
+EDISONMAIN2/dotnet/MiniApps/CardShape.cs,cizí,29,0,0,0,29,0.000,0,David Zeman 29
+EDISONMAIN2/dotnet/MiniApps/CoreMiniApps.cs,autorův,16,16,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/MiniApps/DevCounterMiniAppView.xaml,autorův,11,11,1,0,0,1.000,0,
+EDISONMAIN2/dotnet/MiniApps/DevCounterMiniAppView.xaml.cs,autorův,7,7,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/MiniApps/DevCounterMiniAppViewModel.cs,autorův,22,22,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/MiniApps/DevMiniAppTemplates.xaml,autorův,12,12,1,0,0,1.000,0,
+EDISONMAIN2/dotnet/MiniApps/DevSampleMiniApps.cs,autorův,19,19,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/MiniApps/MiniAppAccess.cs,sdílený,21,5,0,0,16,0.238,0,David Zeman 13; Stanislav Kaška 3
+EDISONMAIN2/dotnet/MiniApps/MiniAppCard.cs,cizí,142,6,0,0,136,0.042,0,David Zeman 129; Stanislav Kaška 7
+EDISONMAIN2/dotnet/MiniApps/MiniAppGlyphs.cs,sdílený,13,10,0,0,3,0.769,0,David Zeman 3
+EDISONMAIN2/dotnet/MiniApps/MiniAppManager.cs,sdílený,255,44,0,0,211,0.173,0,David Zeman 208; Stanislav Kaška 3
+EDISONMAIN2/dotnet/MiniApps/PeriodicRefreshMiniAppView.xaml,autorův,16,16,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/MiniApps/PeriodicRefreshMiniAppView.xaml.cs,autorův,7,7,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/MiniApps/PeriodicRefreshMiniAppViewModel.cs,autorův,74,74,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Modules/AccessLoader.cs,autorův,55,55,43,0,0,1.000,0,
+EDISONMAIN2/dotnet/Modules/CloudModule.cs,cizí,27,1,0,0,26,0.037,0,David Zeman 26
+EDISONMAIN2/dotnet/Modules/CompanyScheme.cs,autorův,43,43,2,0,0,1.000,0,
+EDISONMAIN2/dotnet/Modules/DefaultWindowService.cs,autorův,26,26,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Modules/DesktopShortcutDto.cs,sdílený,54,47,0,0,7,0.870,0,David Zeman 7
+EDISONMAIN2/dotnet/Modules/ExecutableModule.cs,sdílený,160,136,20,0,24,0.850,0,David Zeman 24
+EDISONMAIN2/dotnet/Modules/IModule.cs,autorův,13,13,6,0,0,1.000,0,
+EDISONMAIN2/dotnet/Modules/IModuleTreeLoader.cs,sdílený,14,13,11,0,1,0.929,0,David Zeman 1
+EDISONMAIN2/dotnet/Modules/InternalDiagnostics.cs,sdílený,13,12,0,0,1,0.923,0,David Zeman 1
+EDISONMAIN2/dotnet/Modules/LegacyDerivedAccess.cs,autorův,18,18,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Modules/MlineDomainDetector.cs,autorův,14,14,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Modules/ModuleFamily.cs,autorův,76,75,6,0,1,0.987,0,David Zeman 1
+EDISONMAIN2/dotnet/Modules/ModuleIndex.cs,sdílený,58,51,0,0,7,0.879,0,David Zeman 7
+EDISONMAIN2/dotnet/Modules/ModuleLaunchabilityCheck.cs,sdílený,88,79,0,0,9,0.898,0,Jan Miesbauer 6; David Zeman 3
+EDISONMAIN2/dotnet/Modules/ModulePreferencesService.cs,sdílený,403,322,5,0,81,0.799,0,David Zeman 81
+EDISONMAIN2/dotnet/Modules/ModuleTreeLoader.cs,sdílený,80,71,51,0,9,0.887,0,David Zeman 9
+EDISONMAIN2/dotnet/Modules/ModuleTreeStation.cs,autorův,18,18,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Modules/NewsSeenState.cs,autorův,30,30,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Modules/SessionDataLoader.cs,sdílený,95,86,2,0,9,0.905,0,David Zeman 9
+EDISONMAIN2/dotnet/Modules/TreeCatalog.cs,cizí,61,2,2,0,59,0.033,0,David Zeman 59
+EDISONMAIN2/dotnet/Startup/AppBootstrapper.cs,sdílený,499,447,59,0,52,0.896,0,David Zeman 52
+EDISONMAIN2/dotnet/Startup/CLAUDE.md,sdílený,83,59,0,0,24,0.711,0,David Zeman 24
+EDISONMAIN2/dotnet/Startup/CompanySwitcher.cs,autorův,160,160,45,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/ConnectionOverride.cs,autorův,30,30,2,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/Edupdate2Attempt.cs,sdílený,53,50,0,0,3,0.943,0,David Zeman 3
+EDISONMAIN2/dotnet/Startup/Edupdate2FailureReport.cs,autorův,111,111,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/Impersonation.cs,autorův,65,65,2,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/LegacyApi.cs,sdílený,148,39,6,0,109,0.264,0,David Zeman 109
+EDISONMAIN2/dotnet/Startup/LegacyLastCompany.cs,autorův,49,49,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/LicenceService.cs,autorův,74,74,16,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/LicenceVerifier.cs,autorův,155,154,39,0,1,0.994,0,David Zeman 1
+EDISONMAIN2/dotnet/Startup/LocalInstall.cs,autorův,209,209,3,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/LocalInstallMarker.cs,autorův,66,66,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/LocalInstallShortcut.cs,autorův,116,116,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/LocalPrefs.cs,autorův,356,343,41,0,13,0.963,0,David Zeman 13
+EDISONMAIN2/dotnet/Startup/LoginGate.cs,autorův,53,53,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/LoginResult.cs,autorův,11,11,8,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/LogoutWatcher.cs,sdílený,226,65,0,0,161,0.288,0,David Zeman 161
+EDISONMAIN2/dotnet/Startup/ManualUpdate.cs,autorův,105,101,0,0,4,0.962,0,David Zeman 4
+EDISONMAIN2/dotnet/Startup/MlineAccount.cs,autorův,9,9,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/NetworkAddressWatch.cs,cizí,146,0,0,0,146,0.000,0,David Zeman 146
+EDISONMAIN2/dotnet/Startup/NetworkLaunch.cs,sdílený,216,135,0,0,81,0.625,0,David Zeman 81
+EDISONMAIN2/dotnet/Startup/NetworkZoneHint.cs,sdílený,54,4,2,0,50,0.074,0,David Zeman 50
+EDISONMAIN2/dotnet/Startup/OtherCompanyPrompt.cs,autorův,24,24,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/PasswordProtector.cs,autorův,39,39,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/PreLoginConnection.cs,autorův,33,33,3,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/ServerOs.cs,autorův,11,11,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/ServerSessionEnd.cs,sdílený,323,43,2,0,280,0.133,0,David Zeman 280
+EDISONMAIN2/dotnet/Startup/SessionFactory.cs,autorův,46,44,10,0,2,0.957,0,Jan Miesbauer 1; David Zeman 1
+EDISONMAIN2/dotnet/Startup/SessionLockMode.cs,sdílený,62,56,0,0,6,0.903,0,David Zeman 6
+EDISONMAIN2/dotnet/Startup/SessionLogout.cs,autorův,64,64,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/SessionOpener.cs,sdílený,211,199,2,0,12,0.943,0,David Zeman 12
+EDISONMAIN2/dotnet/Startup/SessionRecovery.cs,cizí,274,0,0,0,274,0.000,0,David Zeman 274
+EDISONMAIN2/dotnet/Startup/SettingsLoader.cs,autorův,130,130,16,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/ShellShutdown.cs,autorův,31,31,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/ShellWindowStateStore.cs,autorův,30,30,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/StartupHost.cs,autorův,128,127,5,0,1,0.992,0,David Zeman 1
+EDISONMAIN2/dotnet/Startup/StartupOptions.cs,autorův,75,74,3,0,1,0.987,0,David Zeman 1
+EDISONMAIN2/dotnet/Startup/StationUpdate.cs,sdílený,40,36,0,0,4,0.900,0,David Zeman 4
+EDISONMAIN2/dotnet/Startup/TestRunOptions.cs,autorův,47,47,2,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/TransientLocalPrefs.cs,sdílený,27,23,0,0,4,0.852,0,David Zeman 4
+EDISONMAIN2/dotnet/Startup/TransientWindowStateStore.cs,autorův,18,18,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/Updater.cs,sdílený,636,552,0,0,84,0.868,0,David Zeman 80; Jiří Krhánek 4
+EDISONMAIN2/dotnet/Startup/UpdaterFailureReport.cs,autorův,88,88,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/UpdaterLog.cs,autorův,134,134,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/UserSwitcher.cs,autorův,137,135,5,0,2,0.985,0,David Zeman 2
+EDISONMAIN2/dotnet/Startup/UtilitiesPassword.cs,autorův,15,15,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Startup/WinFormsColorPicker.cs,sdílený,49,45,0,0,4,0.918,0,Jan Miesbauer 4
+EDISONMAIN2/dotnet/SupportStrip/CLAUDE.md,sdílený,21,10,0,0,11,0.476,0,David Zeman 11
+EDISONMAIN2/dotnet/SupportStrip/FontZoomWebView.cs,autorův,62,61,0,0,1,0.984,0,David Zeman 1
+EDISONMAIN2/dotnet/SupportStrip/SupportWidgetHost.cs,autorův,52,51,1,0,1,0.981,0,David Zeman 1
+EDISONMAIN2/dotnet/SupportStrip/WidgetUrls.cs,sdílený,30,23,0,0,7,0.767,0,David Zeman 7
+EDISONMAIN2/dotnet/SupportStrip/WidgetWebView.cs,sdílený,105,99,0,0,6,0.943,0,David Zeman 6
+EDISONMAIN2/dotnet/WebHost/ShellWebView.cs,sdílený,115,75,0,0,40,0.652,0,David Zeman 40
+EDISONMAIN2/dotnet/Windows/CloudModuleWindow/CloudLogin.cs,cizí,50,0,0,0,50,0.000,0,David Zeman 50
+EDISONMAIN2/dotnet/Windows/CloudModuleWindow/CloudModuleLauncher.cs,cizí,43,0,0,0,43,0.000,0,David Zeman 43
+EDISONMAIN2/dotnet/Windows/CloudModuleWindow/CloudModuleViewModel.cs,cizí,35,0,0,0,35,0.000,0,David Zeman 35
+EDISONMAIN2/dotnet/Windows/CloudModuleWindow/CloudModuleWindow.xaml,cizí,23,0,0,0,23,0.000,0,David Zeman 22; Jan Miesbauer 1
+EDISONMAIN2/dotnet/Windows/CloudModuleWindow/CloudModuleWindow.xaml.cs,cizí,52,0,0,0,52,0.000,0,David Zeman 52
+EDISONMAIN2/dotnet/Windows/CloudModuleWindow/CloudTexts.cs,cizí,33,1,1,0,32,0.030,0,David Zeman 32
+EDISONMAIN2/dotnet/Windows/CloudModuleWindow/CloudWebView.cs,cizí,68,2,0,0,66,0.029,0,David Zeman 66
+EDISONMAIN2/dotnet/Windows/ConnectionSecurityWindow/ConnectionConfigFiles.cs,cizí,34,0,0,0,34,0.000,0,Jiří Krhánek 34
+EDISONMAIN2/dotnet/Windows/ConnectionSecurityWindow/ConnectionSecurityLogic.cs,cizí,208,0,0,0,208,0.000,0,Jiří Krhánek 208
+EDISONMAIN2/dotnet/Windows/ConnectionSecurityWindow/ConnectionSecurityServer.cs,cizí,206,0,0,0,206,0.000,0,Jiří Krhánek 206
+EDISONMAIN2/dotnet/Windows/ConnectionSecurityWindow/ConnectionSecurityViewModel.cs,cizí,561,4,3,0,557,0.007,0,Jiří Krhánek 557
+EDISONMAIN2/dotnet/Windows/ConnectionSecurityWindow/ConnectionSecurityWindow.xaml,cizí,149,7,2,0,142,0.047,0,Jiří Krhánek 139; David Zeman 3
+EDISONMAIN2/dotnet/Windows/ConnectionSecurityWindow/ConnectionSecurityWindow.xaml.cs,cizí,17,0,0,0,17,0.000,0,Jiří Krhánek 17
+EDISONMAIN2/dotnet/Windows/ConnectionWindow/ConnectionViewModel.cs,autorův,98,98,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/ConnectionWindow/ConnectionWindow.xaml,autorův,74,74,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/ConnectionWindow/ConnectionWindow.xaml.cs,autorův,20,20,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/EDComponentAndViewModelTestWindow/EDComponentAndViewModelTestViewModel.cs,autorův,41,41,37,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/EDComponentAndViewModelTestWindow/EDComponentAndViewModelTestWindow.xaml,autorův,33,33,33,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/EDComponentAndViewModelTestWindow/EDComponentAndViewModelTestWindow.xaml.cs,autorův,11,11,11,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/EDInputFormTestWindow/EDInputFormTestViewModel.cs,autorův,11,11,9,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/EDInputFormTestWindow/EDInputFormTestWindow.xaml,autorův,25,25,24,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/EDInputFormTestWindow/EDInputFormTestWindow.xaml.cs,autorův,42,42,36,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/EDListTestWindow/EDListTestWindow.xaml,sdílený,29,5,4,0,24,0.172,0,Jan Miesbauer 24
+EDISONMAIN2/dotnet/Windows/EDListTestWindow/EDListTestWindow.xaml.cs,sdílený,38,7,2,0,31,0.184,0,Jan Miesbauer 31
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/CzechNamedays.cs,autorův,111,111,108,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/DataSharingRegistration.cs,sdílený,27,2,2,0,25,0.074,0,David Zeman 25
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/DesignTimeData/EdisonMainWindowDesignTimeData.cs,autorův,82,81,46,0,1,0.988,0,David Zeman 1
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/EdisonMainViewModel.Menu.cs,autorův,252,241,49,0,11,0.956,0,David Zeman 11
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/EdisonMainViewModel.cs,sdílený,1261,1062,92,0,199,0.842,0,David Zeman 184; Stanislav Kaška 10; Jiří Krhánek 4; Jan Miesbauer 1
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/EdisonMainWindow.Converters.cs,autorův,34,34,1,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/EdisonMainWindow.SupportPanel.cs,cizí,88,2,0,0,86,0.023,0,David Zeman 86
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/EdisonMainWindow.TreePanel.cs,cizí,204,3,1,0,201,0.015,0,David Zeman 201
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/EdisonMainWindow.xaml,sdílený,970,653,78,0,317,0.673,0,David Zeman 298; Stanislav Kaška 10; Jan Miesbauer 8; Jiří Krhánek 1
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/EdisonMainWindow.xaml.cs,sdílený,354,260,29,0,94,0.734,0,David Zeman 70; Stanislav Kaška 24
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/LaunchOrigin.cs,cizí,33,0,0,0,33,0.000,0,David Zeman 33
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/LegacyHostCheck.cs,autorův,20,20,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/LicenceNotice.cs,autorův,155,155,6,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/MiniAppSessionController.cs,sdílený,174,93,4,0,81,0.534,0,David Zeman 81
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/Modules/AgendaSprites.cs,sdílený,62,57,2,0,5,0.919,0,David Zeman 5
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/Modules/DefaultWindowCoordinator.cs,autorův,66,66,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/Modules/DesktopCoordinator.cs,sdílený,162,110,0,0,52,0.679,0,David Zeman 52
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/Modules/FavoritesCoordinator.cs,sdílený,186,126,2,0,60,0.677,0,David Zeman 60
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/Modules/ModuleTreeState.cs,sdílený,539,478,25,0,61,0.887,0,Stanislav Kaška 51; David Zeman 10
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/Modules/TreeTab.cs,sdílený,46,36,2,0,10,0.783,0,David Zeman 10
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/Modules/UsageCoordinator.cs,autorův,60,60,3,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/SessionEpoch.cs,autorův,27,27,2,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/SessionLicenceCoordinator.cs,autorův,104,104,5,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/SessionSwitch.cs,autorův,75,75,2,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/ShellDialogs.cs,sdílený,81,65,6,0,16,0.802,0,David Zeman 12; Jiří Krhánek 4
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/ShellSplitLimits.cs,sdílený,84,40,2,0,44,0.476,0,David Zeman 44
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/TopBarPanel.cs,sdílený,49,7,0,0,42,0.143,0,David Zeman 42
+EDISONMAIN2/dotnet/Windows/EdisonMainWindow/VersionFileWatch.cs,autorův,49,49,2,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/ItemPickerWindow/ItemPickerViewModel.cs,autorův,34,34,2,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/ItemPickerWindow/ItemPickerWindow.xaml,autorův,20,20,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/ItemPickerWindow/ItemPickerWindow.xaml.cs,autorův,38,38,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/LoginWindow/ChangePasswordWindow.xaml,autorův,25,25,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/LoginWindow/ChangePasswordWindow.xaml.cs,autorův,35,35,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/LoginWindow/LoginViewModel.cs,autorův,187,182,2,0,5,0.973,0,David Zeman 5
+EDISONMAIN2/dotnet/Windows/LoginWindow/LoginWindow.xaml,sdílený,187,45,6,0,142,0.241,0,David Zeman 141; Jan Miesbauer 1
+EDISONMAIN2/dotnet/Windows/LoginWindow/LoginWindow.xaml.cs,sdílený,110,64,12,0,46,0.582,0,David Zeman 46
+EDISONMAIN2/dotnet/Windows/LoginWindow/LoginWindowLogic.cs,sdílený,28,22,0,0,6,0.786,0,David Zeman 6
+EDISONMAIN2/dotnet/Windows/LoginWindow/PasswordChange.cs,autorův,33,33,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/LoginWindow/UserAuthenticator.cs,autorův,88,88,33,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/LogoutCountdownWindow/CountdownState.cs,autorův,16,16,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/LogoutCountdownWindow/LogoutCountdownWindow.xaml,autorův,22,22,2,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/LogoutCountdownWindow/LogoutCountdownWindow.xaml.cs,autorův,54,54,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/MiniAppGalleryWindow/MiniAppGalleryViewModel.cs,sdílený,160,14,1,0,146,0.087,0,David Zeman 145; Stanislav Kaška 1
+EDISONMAIN2/dotnet/Windows/MiniAppGalleryWindow/MiniAppGalleryWindow.xaml,sdílený,188,32,3,0,156,0.170,0,David Zeman 156
+EDISONMAIN2/dotnet/Windows/MiniAppGalleryWindow/MiniAppGalleryWindow.xaml.cs,sdílený,19,2,0,0,17,0.105,0,David Zeman 17
+EDISONMAIN2/dotnet/Windows/NewsWindow/HelpNewsWebView.cs,autorův,20,20,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/NewsWindow/NewsIndexSource.cs,autorův,94,94,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/NewsWindow/NewsPromptService.cs,autorův,90,90,1,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/NewsWindow/NewsSeen.cs,autorův,58,58,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/NewsWindow/NewsWindow.xaml,autorův,15,15,2,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/NewsWindow/NewsWindow.xaml.cs,autorův,36,36,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/NewsWindow/NewsWindowViewModel.cs,autorův,18,18,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/SetupWindow/SetupWindow.xaml,autorův,63,63,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/SetupWindow/SetupWindow.xaml.cs,autorův,20,20,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/SetupWindow/SetupWizardLogic.cs,autorův,43,43,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/SetupWindow/SetupWizardViewModel.cs,autorův,165,165,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/UserProfileWindow/UserProfileService.cs,autorův,59,59,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/UserProfileWindow/UserProfileViewModel.cs,autorův,95,95,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/UserProfileWindow/UserProfileWindow.xaml,autorův,22,22,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/UserProfileWindow/UserProfileWindow.xaml.cs,autorův,37,37,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/UtilitiesPasswordWindow/UtilitiesPasswordWindow.xaml,autorův,21,21,0,0,0,1.000,0,
+EDISONMAIN2/dotnet/Windows/UtilitiesPasswordWindow/UtilitiesPasswordWindow.xaml.cs,autorův,26,26,0,0,0,1.000,0,
+EDTesting/CACHE/ALVA/EDTesting/Fixtures/MeniDataFixture.cls,autorův,8,8,0,0,0,1.000,0,
+EDTesting/CACHE/ALVA/EDTesting/Fixtures/TransakceBezMeniData.cls,autorův,9,9,0,0,0,1.000,0,
+EDTesting/CACHE/ALVA/EDTesting/Fixtures/TransakceVKomentari.cls,autorův,15,15,0,0,0,1.000,0,
+EDTesting/CACHE/ALVA/EDTesting/ITAccount.cls,autorův,20,20,0,0,0,1.000,0,
+EDTesting/CACHE/ALVA/EDTesting/ITDashboard.cls,autorův,52,52,0,0,0,1.000,0,
+EDTesting/CACHE/ALVA/EDTesting/ITSession.cls,autorův,83,83,0,0,0,1.000,0,
+EDTesting/CACHE/ALVA/EDTesting/ITTelemetry.cls,sdílený,49,46,0,0,3,0.939,0,David Zeman 3
+EDTesting/CACHE/ALVA/EDTesting/MLTestCase.cls,autorův,53,53,0,0,0,1.000,0,
+EDTesting/CACHE/ALVA/EDTesting/TestRunner.cls,sdílený,291,241,0,0,50,0.828,0,Jan Miesbauer 50
+EDTesting/CACHE/ALVA/EDTesting/Tests/ITAccountTest.cls,autorův,15,15,0,0,0,1.000,1,
+EDTesting/CACHE/ALVA/EDTesting/Tests/ITDashboardTest.cls,autorův,47,47,0,0,0,1.000,2,
+EDTesting/CACHE/ALVA/EDTesting/Tests/ITSessionTest.cls,autorův,91,91,0,0,0,1.000,3,
+EDTesting/CACHE/ALVA/EDTesting/Tests/ITTelemetryTest.cls,autorův,52,52,0,0,0,1.000,2,
+EDTesting/CACHE/ALVA/EDTesting/Tests/MLTestCaseTest.cls,autorův,67,67,0,0,0,1.000,3,
+EDTesting/CACHE/ALVA/EDTesting/Tests/TestRunnerTest.cls,autorův,204,204,0,0,0,1.000,11,
+EDTesting/dotnet/DevServerConnection.cs,autorův,56,56,0,0,0,1.000,0,
+EDTesting/dotnet/EDTesting.csproj,autorův,23,23,14,0,0,1.000,0,
+EDTesting/dotnet/IlCalls.cs,autorův,65,65,0,0,0,1.000,0,
+EDTesting/dotnet/LocalHttpServer.cs,autorův,118,118,0,0,0,1.000,0,
+EDTesting/dotnet/MLRestErrors.cs,autorův,38,38,0,0,0,1.000,0,
+EDTesting/dotnet/MLRestMocks.cs,autorův,55,55,3,0,0,1.000,0,
+EDTesting/dotnet/SleepGuard.cs,autorův,42,42,0,0,0,1.000,0,
+EDTesting/dotnet/Sta.cs,autorův,64,64,0,0,0,1.000,0,
+EDTesting/dotnet/TestAccount.cs,autorův,53,53,0,0,0,1.000,0,
+EDTesting/dotnet/Wait.cs,autorův,85,85,0,0,0,1.000,0,
+EDTesting/dotnet/WindowFactAttribute.cs,autorův,14,14,0,0,0,1.000,0,
+EDUPDATE2.TestStub/EDUPDATE2.TestStub.csproj,autorův,10,10,0,0,0,1.000,0,
+EDUPDATE2.TestStub/Program.cs,autorův,4,4,0,0,0,1.000,0,
+EDUPDATE2.Tests/AdminShareFactAttribute.cs,autorův,28,28,0,0,0,1.000,0,
+EDUPDATE2.Tests/CrcFileTests.cs,autorův,170,170,0,0,0,1.000,16,
+EDUPDATE2.Tests/DependencyTests.cs,autorův,27,27,0,0,0,1.000,2,
+EDUPDATE2.Tests/EDUPDATE2.Tests.csproj,autorův,30,30,0,0,0,1.000,0,
+EDUPDATE2.Tests/Edupdate2LogTests.cs,autorův,122,122,0,0,0,1.000,8,
+EDUPDATE2.Tests/Edupdate2SleepGuardTests.cs,autorův,13,13,0,0,0,1.000,1,
+EDUPDATE2.Tests/ForcedStampTests.cs,autorův,137,137,0,0,0,1.000,8,
+EDUPDATE2.Tests/HttpSourceSeamTests.cs,autorův,242,242,0,0,0,1.000,13,
+EDUPDATE2.Tests/LegacyHandoverTests.cs,autorův,114,114,0,0,0,1.000,11,
+EDUPDATE2.Tests/LegacyUpdaterDriftTests.cs,autorův,174,174,0,0,0,1.000,9,
+EDUPDATE2.Tests/ProductionFilesTests.cs,autorův,85,85,0,0,0,1.000,7,
+EDUPDATE2.Tests/RealFileSystemTests.cs,autorův,257,257,0,0,0,1.000,9,
+EDUPDATE2.Tests/RecordingEngineHarness.cs,autorův,116,116,0,0,0,1.000,0,
+EDUPDATE2.Tests/UpdateEngineEdgeTests.cs,autorův,716,716,0,0,0,1.000,54,
+EDUPDATE2.Tests/UpdateEngineHttpTests.cs,sdílený,418,396,0,0,22,0.947,28,Jiří Krhánek 22
+EDUPDATE2.Tests/UpdateEngineTests.cs,autorův,410,410,0,0,0,1.000,31,
+EDUPDATE2.Tests/UpdateLogTests.cs,autorův,59,59,0,0,0,1.000,6,
+EDUPDATE2.Tests/UpdatePhaseTests.cs,autorův,137,137,0,0,0,1.000,6,
+EDUPDATE2.Tests/UpdateScenarioTests.cs,sdílený,448,425,0,0,23,0.949,24,Jiří Krhánek 23
+EDUPDATE2.Tests/UpdateWindowLogicTests.cs,autorův,48,48,0,0,0,1.000,5,
+EDUPDATE2.Tests/UpdateWindowTests.cs,autorův,601,599,0,0,2,0.997,31,David Zeman 2
+EDUPDATE2.Tests/UpdaterArgsTests.cs,autorův,119,119,0,0,0,1.000,10,
+EDUPDATE2.Tests/UpdaterProcessHarness.cs,autorův,406,406,0,0,0,1.000,0,
+EDUPDATE2.Tests/UpdaterProcessTemp.cs,autorův,23,23,0,0,0,1.000,0,
+EDUPDATE2.Tests/UpdaterProcessTests.cs,autorův,250,250,0,0,0,1.000,9,
+EDUPDATE2/CLAUDE.md,sdílený,131,122,0,0,9,0.931,0,David Zeman 9
+EDUPDATE2/dotnet/App.xaml,autorův,5,5,0,0,0,1.000,0,
+EDUPDATE2/dotnet/App.xaml.cs,autorův,56,56,0,0,0,1.000,0,
+EDUPDATE2/dotnet/CrcFile.cs,autorův,118,118,0,0,0,1.000,0,
+EDUPDATE2/dotnet/EDUPDATE2.csproj,autorův,21,21,0,0,0,1.000,0,
+EDUPDATE2/dotnet/LegacyHandover.cs,autorův,77,77,0,0,0,1.000,0,
+EDUPDATE2/dotnet/UpdateEngine.cs,autorův,748,738,0,0,10,0.987,0,Jiří Krhánek 10
+EDUPDATE2/dotnet/UpdateLog.cs,autorův,30,30,0,0,0,1.000,0,
+EDUPDATE2/dotnet/UpdateWindow.xaml,autorův,101,101,0,0,0,1.000,0,
+EDUPDATE2/dotnet/UpdateWindow.xaml.cs,autorův,384,384,0,0,0,1.000,0,
+EDUPDATE2/dotnet/UpdateWindowSystem.cs,autorův,51,51,0,0,0,1.000,0,
+EDUpdateContract/dotnet/EDUpdateContract.csproj,autorův,14,14,0,0,0,1.000,0,
+EDUpdateContract/dotnet/Edupdate2Log.cs,autorův,75,75,0,0,0,1.000,0,
+EDUpdateContract/dotnet/ForcedStamp.cs,autorův,56,56,0,0,0,1.000,0,
+EDUpdateContract/dotnet/InstallProcesses.cs,autorův,119,119,0,0,0,1.000,0,
+EDUpdateContract/dotnet/UpdaterArgs.cs,autorův,61,61,0,0,0,1.000,0,
+EDUpdateContract/dotnet/UpdaterContract.cs,autorův,73,73,0,0,0,1.000,0,
+EDUpdateContract/dotnet/VerzeInf.cs,autorův,82,82,0,0,0,1.000,0,
+README.md,autorův,30,30,0,0,0,1.000,0,
+SingleFilePublish.targets,autorův,184,184,0,0,0,1.000,0,
+docs/deploy.md,sdílený,213,202,0,0,11,0.948,0,David Zeman 8; Jan Miesbauer 3
+docs/mlrest.md,autorův,586,586,586,0,0,1.000,0,
+tools/EdisonZurnalMcp/EdisonZurnalMcp.csproj,cizí,11,0,0,0,11,0.000,0,Jan Miesbauer 11
+tools/EdisonZurnalMcp/Program.cs,cizí,266,0,0,0,266,0.000,0,Jan Miesbauer 266
+tools/EdisonZurnalMcp/Zurnal.cs,cizí,162,0,0,0,162,0.000,0,Jan Miesbauer 162
+tools/GenerateTree/GenerateTree.csproj,autorův,12,12,2,0,0,1.000,0,
+tools/GenerateTree/Program.cs,autorův,69,69,0,0,0,1.000,0,
+tools/GenerateTree/TreeGenerator.cs,sdílený,464,416,0,0,48,0.897,0,David Zeman 48
+tools/ThemeRender/Program.cs,autorův,90,90,0,0,0,1.000,0,
+tools/ThemeRender/ThemeRender.csproj,autorův,20,20,0,0,0,1.000,0,
+tools/ThemeRender/samples/sample.xaml,autorův,15,15,0,0,0,1.000,0,
+tools/build-runtime-zip.ps1,autorův,77,77,0,0,0,1.000,0,
+tools/devkit-pause.ps1,autorův,114,114,0,0,0,1.000,0,
+tools/edloader-sandbox/edupdate2/CrcGen/CrcGen.csproj,autorův,8,8,0,0,0,1.000,0,
+tools/edloader-sandbox/edupdate2/CrcGen/Program.cs,autorův,25,24,0,0,1,0.960,0,Jiří Krhánek 1
+tools/edloader-sandbox/edupdate2/Stub.cs,autorův,21,21,0,0,0,1.000,0,
+tools/edloader-sandbox/prepare-edupdate2.ps1,autorův,85,85,0,0,0,1.000,0,
+tools/edloader-sandbox/prepare-host.ps1,autorův,326,326,0,0,0,1.000,0,
+tools/edloader-sandbox/test-edloader.ps1,autorův,295,294,0,0,1,0.997,0,David Zeman 1
+tools/edloader-sandbox/test-edupdate2.ps1,autorův,442,442,0,0,0,1.000,0,
+tools/measure-shell-processes.ps1,autorův,43,43,0,0,0,1.000,0,
+tools/nasazeni/co-nasadit.ps1,autorův,507,507,0,0,0,1.000,0,
+tools/nasazeni/nahraj-na-dev.ps1,autorův,122,122,0,0,0,1.000,0,
+tools/nasazeni/over-test-verzi.ps1,autorův,170,170,0,0,0,1.000,0,
+tools/nasazeni/sestav-a-otestuj.ps1,autorův,263,263,0,0,0,1.000,0,
+tools/nasazeni/spolecne.psm1,autorův,455,455,0,0,0,1.000,0,
+tools/nasazeni/tests/spust.ps1,autorův,547,538,0,0,9,0.984,0,David Zeman 9
+tools/run-cache-tests.ps1,autorův,265,264,0,0,1,0.996,0,Jan Miesbauer 1
+tools/run-on-hidden-desktop.ps1,cizí,229,0,0,0,229,0.000,0,David Zeman 229
+tools/sync-tree.ps1,autorův,91,91,0,0,0,1.000,0,
+tools/test-history.ps1,autorův,44,44,0,0,0,1.000,0,
+tools/test-history.psm1,autorův,130,130,0,0,0,1.000,0,
+tools/test-report.ps1,autorův,37,37,0,0,0,1.000,0,
+tools/tests/devkit-pause.tests.ps1,autorův,119,119,0,0,0,1.000,0,
+tools/tests/run-on-hidden-desktop.tests.ps1,cizí,85,0,0,0,85,0.000,0,David Zeman 85
+tools/tests/test-history.tests.ps1,sdílený,155,146,0,0,9,0.942,0,David Zeman 9
+tools/tree-diff-summary.py,autorův,89,89,0,0,0,1.000,0,
+tools/tree-sync-task.ps1,autorův,262,262,0,0,0,1.000,0,
+tools/updater-coverage.ps1,autorův,174,171,0,0,3,0.983,0,Jan Miesbauer 3
+tools/updater-mutation.ps1,autorův,55,55,0,0,0,1.000,0,
+tools/zverejneni-jr/nahraj.ps1,cizí,84,0,0,0,84,0.000,0,Jan Miesbauer 84
+tools/zverejneni-jr/spust.ps1,cizí,76,0,0,0,76,0.000,0,Jan Miesbauer 76
