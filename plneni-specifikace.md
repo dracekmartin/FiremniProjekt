@@ -66,7 +66,7 @@ Co chybí:
 | M4 | Nabídka jen pro licencovanou agendu a s právem | chybí | částečně | Zeman, Kaška, autor |
 | M5 | Demonstrační mini-app nad daty agendy | splněno (MHD Dispečink) | splněno | autor |
 | M6 | Trvalý panel novinek z portálu | splněno | splněno (pruh podpory, nejde odebrat) | autor, Zeman (umístění vpravo) |
-| M7 | Legacy přehledy jako mini-apps | splněno | částečně | autor, Kaška a Mráz (karty s filtrem) |
+| M7 | Legacy přehledy jako mini-apps | splněno | částečně | autor, Kaška, Mráz a Zeman (karty s filtrem) |
 | M8 | Obnova podle intervalu | částečně | částečně | autor |
 | M9 | Funkční omezení uživatele | částečně | částečně | autor (`fo=1`) |
 | M10 | Přepnutí uživatele nebo firmy, poškozený layout | splněno | splněno | autor, Zeman |
