@@ -8,7 +8,7 @@ Akademické dokumenty k firemnímu projektu (NPRG071, MFF UK, program SDE): mode
 - `project-specification.tex` — specifikace (šablona fakulty, vyplňuje se).
 - `notes-for-specification.md` — body záměrně vyňaté ze záměru, které patří do specifikace.
 - `plneni-specifikace.md`: stav plnění specifikace v repu EDISON2. Při změně stavu aktualizovat i datum kontroly.
-- `odevzdani/`: zmrazená verze miniaplikací k odevzdání (zip zdrojáků, patche M4), postup v `plneni-specifikace.md`.
+- `odevzdani/`: zip zdrojáků zmrazené verze `8f7b18fd` a podklady o autorství (`autorstvi/`, generuje `tools/autorstvi.py`). Odevzdává se stav `main` EDISON2, viz `plneni-specifikace.md`.
 
 ## Pravidla pro text
 
