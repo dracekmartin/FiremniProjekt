@@ -340,7 +340,6 @@ EDISON2.IntegrationTests/LoginContractTests.cs,autorův,70,70,0,0,0,1.000,2,
 EDISON2.IntegrationTests/LoginLogTests.cs,autorův,16,16,0,0,0,1.000,1,
 EDISON2.IntegrationTests/LogoutWatcherTests.cs,sdílený,74,53,0,0,21,0.716,3,David Zeman 21
 EDISON2.IntegrationTests/ModuleTreeTests.cs,autorův,64,64,0,0,0,1.000,2,
-EDISON2.IntegrationTests/MzdyPrehledyTests.cs,cizí,135,3,0,0,132,0.022,6,Stanislav Kaška 132
 EDISON2.IntegrationTests/PreLoginTests.cs,autorův,97,97,0,0,0,1.000,5,
 EDISON2.IntegrationTests/ReadOnlySessionTests.cs,autorův,134,134,0,0,0,1.000,5,
 EDISON2.IntegrationTests/RestCallRunnerTests.cs,autorův,53,53,0,0,0,1.000,1,
@@ -352,16 +351,13 @@ EDISON2.IntegrationTests/SessionLogoutTests.cs,autorův,49,49,0,0,0,1.000,2,
 EDISON2.IntegrationTests/StromSablonTests.cs,cizí,45,0,0,0,45,0.000,2,Jan Miesbauer 45
 EDISON2.IntegrationTests/TelemetryTests.cs,sdílený,73,55,0,0,18,0.753,2,David Zeman 18
 EDISON2.IntegrationTests/TestAccountTests.cs,autorův,85,85,0,0,0,1.000,9,
-EDISON2.IntegrationTests/UdrzbaStatistikaTests.cs,cizí,158,0,0,0,158,0.000,5,David Zeman 121; Miroslav Mráz 37
 EDISON2.IntegrationTests/UserAndLicenceEndpointTests.cs,autorův,115,115,0,0,0,1.000,5,
 EDISON2.IntegrationTests/UserPrefsTests.cs,sdílený,246,209,0,0,37,0.850,8,David Zeman 37
 EDISON2.IntegrationTests/UserProfileSaveTests.cs,autorův,35,35,0,0,0,1.000,1,
-EDISON2.IntegrationTests/VozidlaPrehledyTests.cs,cizí,149,3,0,0,146,0.020,7,Miroslav Mráz 143; Stanislav Kaška 3
 EDISON2.IntegrationTests/WindowStateTests.cs,autorův,56,56,0,0,0,1.000,2,
 EDISON2.IntegrationTests/WireRows.cs,autorův,15,15,0,0,0,1.000,0,
 EDISONMAIN2.LegacyMiniApps/CLAUDE.md,sdílený,64,12,0,0,52,0.188,0,David Zeman 21; Stanislav Kaška 18; Miroslav Mráz 13
 EDISONMAIN2.LegacyMiniApps/dotnet/DashboardData.cs,autorův,167,159,0,0,8,0.952,0,David Zeman 6; Miroslav Mráz 2
-EDISONMAIN2.LegacyMiniApps/dotnet/DashboardFilterSpec.cs,cizí,66,0,0,0,66,0.000,0,Stanislav Kaška 53; Miroslav Mráz 13
 EDISONMAIN2.LegacyMiniApps/dotnet/DashboardListMapper.cs,sdílený,48,42,0,0,6,0.875,0,David Zeman 6
 EDISONMAIN2.LegacyMiniApps/dotnet/DashboardListSource.cs,autorův,23,23,0,0,0,1.000,0,
 EDISONMAIN2.LegacyMiniApps/dotnet/DashboardTableWindow.cs,cizí,168,2,0,0,166,0.012,0,Stanislav Kaška 166
@@ -370,9 +366,6 @@ EDISONMAIN2.LegacyMiniApps/dotnet/DispecinkMiniAppView.xaml,autorův,29,29,0,0,0
 EDISONMAIN2.LegacyMiniApps/dotnet/DispecinkMiniAppView.xaml.cs,autorův,6,6,0,0,0,1.000,0,
 EDISONMAIN2.LegacyMiniApps/dotnet/DispecinkMiniAppViewModel.cs,autorův,81,81,0,0,0,1.000,0,
 EDISONMAIN2.LegacyMiniApps/dotnet/EDISONMAIN2.LegacyMiniApps.csproj,autorův,17,17,6,0,0,1.000,0,
-EDISONMAIN2.LegacyMiniApps/dotnet/FilteredDashboardMiniAppView.xaml,sdílený,67,5,1,0,62,0.075,0,Stanislav Kaška 62
-EDISONMAIN2.LegacyMiniApps/dotnet/FilteredDashboardMiniAppView.xaml.cs,cizí,31,0,0,0,31,0.000,0,Stanislav Kaška 31
-EDISONMAIN2.LegacyMiniApps/dotnet/FilteredDashboardMiniAppViewModel.cs,cizí,225,3,0,0,222,0.013,0,Stanislav Kaška 221; David Zeman 1
 EDISONMAIN2.LegacyMiniApps/dotnet/LegacyAgendas.cs,autorův,18,18,0,0,0,1.000,0,
 EDISONMAIN2.LegacyMiniApps/dotnet/LegacyDashboardLoader.cs,autorův,98,98,0,0,0,1.000,0,
 EDISONMAIN2.LegacyMiniApps/dotnet/LegacyDashboardMiniAppProvider.cs,sdílený,64,41,0,0,23,0.641,0,Stanislav Kaška 14; Miroslav Mráz 8; David Zeman 1
@@ -384,14 +377,9 @@ EDISONMAIN2.LegacyMiniApps/dotnet/LegacyMiniAppProvider.cs,autorův,23,23,0,0,0,
 EDISONMAIN2.LegacyMiniApps/dotnet/LegacyMiniAppTemplates.xaml,sdílený,19,13,1,0,6,0.684,0,David Zeman 3; Stanislav Kaška 3
 EDISONMAIN2.LegacyMiniApps/dotnet/LoadingBadge.xaml,sdílený,16,1,1,0,15,0.062,0,Stanislav Kaška 14; David Zeman 1
 EDISONMAIN2.LegacyMiniApps/dotnet/LoadingBadge.xaml.cs,cizí,15,0,0,0,15,0.000,0,Stanislav Kaška 13; Jan Miesbauer 2
-EDISONMAIN2.LegacyMiniApps/dotnet/MasonryPanel.cs,cizí,61,2,0,0,59,0.033,0,David Zeman 59
 EDISONMAIN2.LegacyMiniApps/dotnet/MhdSampleMiniAppView.xaml,autorův,5,5,1,0,0,1.000,0,
 EDISONMAIN2.LegacyMiniApps/dotnet/MhdSampleMiniAppView.xaml.cs,autorův,6,6,0,0,0,1.000,0,
 EDISONMAIN2.LegacyMiniApps/dotnet/MhdSampleMiniAppViewModel.cs,autorův,13,13,0,0,0,1.000,0,
-EDISONMAIN2.LegacyMiniApps/dotnet/UdrzbaStatistikaData.cs,cizí,116,0,0,0,116,0.000,0,David Zeman 80; Miroslav Mráz 32; Stanislav Kaška 4
-EDISONMAIN2.LegacyMiniApps/dotnet/UdrzbaStatistikaMiniAppView.xaml,cizí,211,1,1,0,210,0.005,0,David Zeman 194; Miroslav Mráz 14; Stanislav Kaška 2
-EDISONMAIN2.LegacyMiniApps/dotnet/UdrzbaStatistikaMiniAppView.xaml.cs,cizí,9,0,0,0,9,0.000,0,David Zeman 9
-EDISONMAIN2.LegacyMiniApps/dotnet/UdrzbaStatistikaMiniAppViewModel.cs,cizí,326,1,0,0,325,0.003,0,David Zeman 262; Miroslav Mráz 60; Stanislav Kaška 3
 EDISONMAIN2.MiniApps/dotnet/EDISONMAIN2.MiniApps.csproj,autorův,13,13,7,0,0,1.000,0,
 EDISONMAIN2.MiniApps/dotnet/EDMiniAppBar.xaml,autorův,51,51,1,0,0,1.000,0,
 EDISONMAIN2.MiniApps/dotnet/EDMiniAppBar.xaml.cs,autorův,86,84,0,0,2,0.977,0,Jan Miesbauer 2
@@ -466,8 +454,6 @@ EDISONMAIN2.Tests/FakeRecoveryServer.cs,cizí,54,0,0,0,54,0.000,0,David Zeman 54
 EDISONMAIN2.Tests/FakeStartupHost.cs,autorův,85,85,2,0,0,1.000,0,
 EDISONMAIN2.Tests/FavoritesAndUsageTests.cs,sdílený,343,324,4,0,19,0.945,26,David Zeman 19
 EDISONMAIN2.Tests/FavoritesCoordinatorTests.cs,sdílený,223,149,1,0,74,0.668,16,David Zeman 74
-EDISONMAIN2.Tests/FilteredDashboardMiniAppViewModelTests.cs,cizí,215,4,0,0,211,0.019,10,Stanislav Kaška 211
-EDISONMAIN2.Tests/FilteredDashboardMiniAppViewTests.cs,cizí,165,4,0,0,161,0.024,6,Stanislav Kaška 148; Miroslav Mráz 13
 EDISONMAIN2.Tests/FontZoomWebViewTests.cs,sdílený,133,126,0,0,7,0.947,9,David Zeman 7
 EDISONMAIN2.Tests/HomePageTests.cs,cizí,516,16,0,0,500,0.031,30,David Zeman 410; Stanislav Kaška 90
 EDISONMAIN2.Tests/ImpersonationKeysDriftTests.cs,autorův,33,33,0,0,0,1.000,1,
@@ -563,8 +549,6 @@ EDISONMAIN2.Tests/TileLookTests.cs,sdílený,75,4,0,0,71,0.053,6,David Zeman 71
 EDISONMAIN2.Tests/TreeCatalogTests.cs,cizí,50,0,0,0,50,0.000,4,David Zeman 50
 EDISONMAIN2.Tests/TreeGeneratorTests.cs,sdílený,262,233,0,0,29,0.889,16,David Zeman 29
 EDISONMAIN2.Tests/TreeSearchExpansionTests.cs,autorův,69,69,0,0,0,1.000,2,
-EDISONMAIN2.Tests/UdrzbaStatistikaMiniAppViewModelTests.cs,cizí,485,0,0,0,485,0.000,23,David Zeman 309; Miroslav Mráz 175; Stanislav Kaška 1
-EDISONMAIN2.Tests/UdrzbaStatistikaMiniAppViewTests.cs,sdílený,121,14,0,0,107,0.116,5,David Zeman 98; Miroslav Mráz 9
 EDISONMAIN2.Tests/UpdaterChoiceTests.cs,autorův,244,244,0,0,0,1.000,22,
 EDISONMAIN2.Tests/UpdaterFailureReportTests.cs,autorův,158,158,0,0,0,1.000,13,
 EDISONMAIN2.Tests/UpdaterHttpSeamTests.cs,autorův,95,95,0,0,0,1.000,7,

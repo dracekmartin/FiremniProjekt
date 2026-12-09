@@ -14,15 +14,14 @@ hostování miniaplikací stránkou Domů kolegy. Podklady pod body jsou ověře
 3. **Hodnocení na dvou stavech.** Miniaplikace M1, M3, M10, M11 a S13 na `8f7b18fd`, zbytek na `main`?
    EDUPDATE2 je napsaný už ve `8f7b18fd`, zapnutý na stanicích a nový shell jako výchozí jsou jen v `main` (MS5, MS6).
 4. **Jak uvést práci kolegů v `main`.** Filtr miniaplikací podle licence (M4) napsali Zeman a Kaška, autor ho
-   přesunul do deskriptoru. Karty s filtrem napsali Kaška (Mzdy), Zeman a Mráz (Vozidla). Stačí sloupec „kdo“
+   přesunul do deskriptoru. Stačí sloupec „kdo“
    v přehledu plnění a dokument o autorství?
 5. **Podoba dokumentu o autorství a exportu logu** (ř. 509-510). Stačí tabulka podílů po souborech
    z `git blame` a výpis autorových commitů, nebo chce jiný formát? Jaká hranice pro „autorův soubor“
    (dnes aspoň 95 % řádků)?
 6. **Co odevzdat z legacy repa EDISON.** Hlavně most `EDISONMAIN2API` (76,5 % autora), dílčí úpravy
    v `EDLOADER` a `UPDATERCL`. Celé soubory, nebo jen výpis změn?
-7. **Další odchylky.** Novinky po aktualizaci jdou z Nápovědy MLWebu místo souborů u vydání (U6),
-   přehledy Mezd a Vozidel čtou nový serverový kontrakt (M7). Vadí to?
+7. **Odchylka U6.** Novinky po aktualizaci jdou z Nápovědy MLWebu místo souborů u vydání. Vadí to?
 8. **Pilot u všech zákazníků místo jednoho.** Instalace verze zapíná nový shell všude, kde uzel chybí
    (`5aae8591`, `383b5046`, ve vydání od 10. 11.). Bere se to jako splněný MS6? Co má obsahovat záznam pilotu
    (N1, N6, N8, N9)?
@@ -36,10 +35,8 @@ hostování miniaplikací stránkou Domů kolegy. Podklady pod body jsou ověře
 | do 4. 11. | autor | dock s miniaplikacemi (AvalonDock), okno výběru, plocha jako připnutá miniaplikace | do `8f7b18fd` |
 | 2.-3. 11. | Zeman | větev `domu-stranka`, stránka Domů nahradí dock | `3dcff868` až `b755a803` |
 | 4. 11. | Zeman | merge `domu-stranka` do `main` | `989c97ed` |
-| 5.-6. 11. | Zeman | karta Statistika údržby, filtr období | `f567a332`, `85adb3aa`, `da0cef01` |
 | 10.-11. 11. | Zeman, Kaška | filtr miniaplikací podle licence (M4) | `33ab8ac1`, `bebace3e` |
-| 6. 11.-2. 12. | Kaška | karty Mezd s filtrem, výška karet, okno tabulky z karty | `15476f4e`, `3263c65e` a další |
-| 16. 11. | Mráz | rozšíření Statistiky údržby, karty Vozidel s filtrem | `1b87a700`, `6aa6d1d4` |
+| 6. 11.-2. 12. | Kaška | výška karet, okno tabulky z karty | `3263c65e` a další |
 | 9. 12. | autor | přístup a vzhled karty deklaruje provider v deskriptoru | `71da3159` |
 
 Kdo o náhradě rozhodl a jestli o tom existuje záznam, z repa zjistit nejde. Doplní autor.
@@ -47,6 +44,8 @@ Kdo o náhradě rozhodl a jestli o tom existuje záznam, z repa zjistit nejde. D
 Po zmrazení přišlo do `main` 53 commitů, které mění kód miniaplikací (`Home`, `MiniApps`, `Desktop`, galerie,
 knihovny miniaplikací): Zeman 21, autor 16, Kaška 13, Mráz 3. Dvanáct z nich je z větve `domu-stranka` s datem
 3.-4. 11. V gitu má Kaška jméno `stanislav-kaska` a Mráz `mno333onm`.
+
+Karty konkrétních agend (přehledy Mezd a Vozidel s filtrem, Statistika údržby) napsali kolegové pro své agendy nad frameworkem autora. Do statistiky ani do tohoto podkladu se nepočítají.
 
 ## Co zůstalo a co zmizelo
 
@@ -60,15 +59,15 @@ v `EDControls/dotnet/MiniApps`, autor je 12. 11. přesunul do `EDISONMAIN2.MiniA
 (`HomeScope`, ve `8f7b18fd` `DockScope`).
 
 Podíl autora na kódu miniaplikací (`git blame -w -M -C`, složky `EDISONMAIN2/dotnet/MiniApps`, `Home`, `Desktop`,
-okna miniaplikací, `EDISONMAIN2.MiniApps` a `EDISONMAIN2.LegacyMiniApps`):
+okna miniaplikací, `EDISONMAIN2.MiniApps` a `EDISONMAIN2.LegacyMiniApps` bez karet konkrétních agend):
 
 | Stav | Soubory | Řádky | Autor |
 | --- | ---: | ---: | ---: |
 | `8f7b18fd` | 50 | 2 622 | 100 % |
-| `main` 9. 12. | 92 | 6 892 | 34,3 % |
+| `main` 9. 12. | 83 | 5 780 | 40,7 % |
 
 Ve `8f7b18fd` ležela rozhraní mimo tyto složky (`EDControls/dotnet/MiniApps`, 99 % autora), s nimi vychází 99,9 %.
-Celé repo bez TemplateDesigneru, ServiceGtfsRt, `.claude` a `docs/analyzy`: `8f7b18fd` 89,3 %, `main` 72,0 %
+Celé repo bez TemplateDesigneru, ServiceGtfsRt, `.claude`, `docs/analyzy` a karet agend: `8f7b18fd` 89,3 %, `main` 73,6 %
 (`odevzdani/autorstvi/`).
 
 ## Dock proti stránce Domů

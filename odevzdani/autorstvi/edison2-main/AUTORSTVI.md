@@ -1,15 +1,15 @@
 # Autorství: EDISON2 `71da3159`
 
 Revize `71da3159b78e64f42cbdf54716e3b5b47138224b`, metoda `git blame -w -M -C`, počítají se neprázdné řádky souborů s příponou .cls, .cs, .csproj, .inc, .mac, .md, .props, .ps1, .psm1, .py, .sh, .targets, .vb, .vbproj, .xaml.
-Rozsah: celé repo. Vynecháno: TemplateDesigner, TemplateDesigner.Tests, ServiceGtfsRt, .claude, docs/analyzy. Generované soubory: EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/API/Tree.cls. Ignorované commity: žádné.
+Rozsah: celé repo. Vynecháno: TemplateDesigner, TemplateDesigner.Tests, ServiceGtfsRt, .claude, docs/analyzy, EDISONMAIN2.LegacyMiniApps/dotnet/UdrzbaStatistikaData.cs, EDISONMAIN2.LegacyMiniApps/dotnet/UdrzbaStatistikaMiniAppView.xaml, EDISONMAIN2.LegacyMiniApps/dotnet/UdrzbaStatistikaMiniAppView.xaml.cs, EDISONMAIN2.LegacyMiniApps/dotnet/UdrzbaStatistikaMiniAppViewModel.cs, EDISONMAIN2.LegacyMiniApps/dotnet/MasonryPanel.cs, EDISONMAIN2.LegacyMiniApps/dotnet/FilteredDashboardMiniAppView.xaml, EDISONMAIN2.LegacyMiniApps/dotnet/FilteredDashboardMiniAppView.xaml.cs, EDISONMAIN2.LegacyMiniApps/dotnet/FilteredDashboardMiniAppViewModel.cs, EDISONMAIN2.LegacyMiniApps/dotnet/DashboardFilterSpec.cs, EDISONMAIN2.Tests/UdrzbaStatistikaMiniAppViewModelTests.cs, EDISONMAIN2.Tests/UdrzbaStatistikaMiniAppViewTests.cs, EDISONMAIN2.Tests/FilteredDashboardMiniAppViewModelTests.cs, EDISONMAIN2.Tests/FilteredDashboardMiniAppViewTests.cs, EDISON2.IntegrationTests/UdrzbaStatistikaTests.cs, EDISON2.IntegrationTests/MzdyPrehledyTests.cs, EDISON2.IntegrationTests/VozidlaPrehledyTests.cs. Generované soubory: EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/API/Tree.cls. Ignorované commity: žádné.
 Autorův soubor má aspoň 95% řádků autora, cizí méně než 5%, generovaný je soubor generátoru nebo má víc než polovinu řádků od úlohy tree-sync.
 Řádky se počítají za celou historii, export logu jen za období projektu. Blame nevidí kód přenesený z jiného repa: přepsaný kód se počítá tomu, kdo ho zapsal.
 Manifest uvádí hash git blobu (ne SHA-1 souboru), ověřuje se proti `git ls-tree -r <revize>`.
 
-- Soubory: 922 (autorův 530, sdílený 280, cizí 111, generovaný 1)
-- Řádky: 115491, autor 83158 (72.0 %), generováno 1721 (1.5 %)
-- Z autorových řádků vzniklo před 2026-06-01: 7375 (8.9 %)
-- Ostatní: David Zeman 18805, Jan Miesbauer 6229, Stanislav Kaška 3062, Jiří Krhánek 1949, Miroslav Mráz 567
+- Soubory: 906 (autorův 530, sdílený 278, cizí 97, generovaný 1)
+- Řádky: 112951, autor 83118 (73.6 %), generováno 1721 (1.5 %)
+- Z autorových řádků vzniklo před 2026-06-01: 7373 (8.9 %)
+- Ostatní: David Zeman 17672, Jan Miesbauer 6229, Stanislav Kaška 2191, Jiří Krhánek 1949, Miroslav Mráz 71
 - Autorovy commity v exportu logu od 2026-06-01 (bez merge a bez tree-sync): 750
 - Testy v autorových souborech: 1820
 
@@ -17,16 +17,16 @@ Manifest uvádí hash git blobu (ne SHA-1 souboru), ověřuje se proti `git ls-t
 
 | Složka | Soubory | Řádky | Autor | Generováno | Testy autora |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| `EDISONMAIN2.Tests` | 173 | 29915 | 75.5 % | 0 | 950 |
+| `EDISONMAIN2.Tests` | 169 | 28929 | 78.0 % | 0 | 950 |
 | `EDISONMAIN2` | 225 | 24767 | 59.1 % | 1721 | 40 |
 | `EDControls` | 192 | 20938 | 63.9 % | 0 | 45 |
 | `EDControls.Tests` | 115 | 16730 | 77.7 % | 0 | 466 |
 | `tools` | 40 | 6504 | 84.9 % | 0 | 0 |
 | `EDUPDATE2.Tests` | 25 | 5150 | 99.1 % | 0 | 236 |
-| `EDISON2.IntegrationTests` | 40 | 2819 | 70.3 % | 0 | 56 |
-| `EDISONMAIN2.LegacyMiniApps` | 33 | 2382 | 36.6 % | 0 | 0 |
+| `EDISON2.IntegrationTests` | 37 | 2377 | 83.2 % | 0 | 56 |
 | `EDUPDATE2` | 11 | 1722 | 98.9 % | 0 | 0 |
 | `EDTesting` | 26 | 1669 | 96.8 % | 0 | 22 |
+| `EDISONMAIN2.LegacyMiniApps` | 24 | 1270 | 67.6 % | 0 | 0 |
 | `EDISON2.E2ETests` | 12 | 875 | 92.1 % | 0 | 5 |
 | `docs` | 2 | 799 | 98.6 % | 0 | 0 |
 | `EDUpdateContract` | 7 | 480 | 100.0 % | 0 | 0 |
@@ -81,7 +81,6 @@ Manifest uvádí hash git blobu (ne SHA-1 souboru), ověřuje se proti `git ls-t
 | `EDControls/dotnet/EDTheme/EDThemeDark.xaml` | 182 | 39.0 % | David Zeman 80; Jan Miesbauer 31 |
 | `EDISONMAIN2/dotnet/Startup/LegacyApi.cs` | 148 | 26.4 % | David Zeman 109 |
 | `EDISONMAIN2.Tests/DesktopTileMenuWindowTests.cs` | 144 | 25.0 % | David Zeman 108 |
-| `EDISONMAIN2.Tests/UdrzbaStatistikaMiniAppViewTests.cs` | 121 | 11.6 % | David Zeman 98; Miroslav Mráz 9 |
 | `EDISONMAIN2.Tests/DesktopViewModelTests.cs` | 193 | 45.1 % | David Zeman 106 |
 | `EDControls.Tests/ColumnLayoutTests.cs` | 119 | 11.8 % | Jan Miesbauer 105 |
 | `EDControls.Tests/EDInputFormParsingTests.cs` | 960 | 89.2 % | Jan Miesbauer 104 |
@@ -116,7 +115,6 @@ Manifest uvádí hash git blobu (ne SHA-1 souboru), ověřuje se proti `git ls-t
 | `EDISONMAIN2/dotnet/Desktop/ModuleShortcutsService.cs` | 290 | 77.9 % | David Zeman 64 |
 | `EDControls/dotnet/EDList/ColumnLayout.cs` | 71 | 11.3 % | Jan Miesbauer 63 |
 | `EDISONMAIN2.Tests/SessionDataLoaderTests.cs` | 224 | 71.9 % | David Zeman 63 |
-| `EDISONMAIN2.LegacyMiniApps/dotnet/FilteredDashboardMiniAppView.xaml` | 67 | 7.5 % | Stanislav Kaška 62 |
 | `EDControls/CACHE/ALVA/EDControls/EDList/List.cls` | 82 | 25.6 % | Jan Miesbauer 61 |
 | `EDISONMAIN2/dotnet/Desktop/DesktopShortcut.cs` | 164 | 62.8 % | David Zeman 61 |
 | `EDISONMAIN2/dotnet/Windows/EdisonMainWindow/Modules/ModuleTreeState.cs` | 539 | 88.7 % | Stanislav Kaška 51; David Zeman 10 |
@@ -326,8 +324,6 @@ Manifest uvádí hash git blobu (ne SHA-1 souboru), ověřuje se proti `git ls-t
 | `EDISONMAIN2.Tests/ConnectionSecurityTests.cs` | 706 | 0.3 % | Jiří Krhánek 704 |
 | `EDISONMAIN2/dotnet/Windows/ConnectionSecurityWindow/ConnectionSecurityViewModel.cs` | 561 | 0.7 % | Jiří Krhánek 557 |
 | `EDISONMAIN2.Tests/HomePageTests.cs` | 516 | 3.1 % | David Zeman 410; Stanislav Kaška 90 |
-| `EDISONMAIN2.Tests/UdrzbaStatistikaMiniAppViewModelTests.cs` | 485 | 0.0 % | David Zeman 309; Miroslav Mráz 175; Stanislav Kaška 1 |
-| `EDISONMAIN2.LegacyMiniApps/dotnet/UdrzbaStatistikaMiniAppViewModel.cs` | 326 | 0.3 % | David Zeman 262; Miroslav Mráz 60; Stanislav Kaška 3 |
 | `EDISONMAIN2/CACHE/ALVA/EDISONMAIN2/API/Desktop.cls` | 311 | 1.0 % | David Zeman 308 |
 | `EDISONMAIN2/dotnet/Startup/SessionRecovery.cs` | 274 | 0.0 % | David Zeman 274 |
 | `EDISONMAIN2.Tests/CloudLoginTests.cs` | 272 | 1.1 % | David Zeman 269 |
@@ -337,10 +333,7 @@ Manifest uvádí hash git blobu (ne SHA-1 souboru), ověřuje se proti `git ls-t
 | `EDISONMAIN2.Tests/ServerSessionEndRecoveryTests.cs` | 243 | 2.5 % | David Zeman 237 |
 | `EDISONMAIN2.Tests/SessionRecoveryTests.cs` | 229 | 0.0 % | David Zeman 229 |
 | `tools/run-on-hidden-desktop.ps1` | 229 | 0.0 % | David Zeman 229 |
-| `EDISONMAIN2.LegacyMiniApps/dotnet/FilteredDashboardMiniAppViewModel.cs` | 225 | 1.3 % | Stanislav Kaška 221; David Zeman 1 |
-| `EDISONMAIN2.Tests/FilteredDashboardMiniAppViewModelTests.cs` | 215 | 1.9 % | Stanislav Kaška 211 |
 | `EDControls/dotnet/EDFilter/EDFilterMultiCombo.xaml.cs` | 211 | 0.5 % | David Zeman 204; Jan Miesbauer 5; Stanislav Kaška 1 |
-| `EDISONMAIN2.LegacyMiniApps/dotnet/UdrzbaStatistikaMiniAppView.xaml` | 211 | 0.5 % | David Zeman 194; Miroslav Mráz 14; Stanislav Kaška 2 |
 | `EDISONMAIN2/dotnet/Windows/ConnectionSecurityWindow/ConnectionSecurityLogic.cs` | 208 | 0.0 % | Jiří Krhánek 208 |
 | `EDISONMAIN2/dotnet/Windows/ConnectionSecurityWindow/ConnectionSecurityServer.cs` | 206 | 0.0 % | Jiří Krhánek 206 |
 | `EDISONMAIN2.Tests/CloudModuleTests.cs` | 212 | 3.8 % | David Zeman 204 |
@@ -349,23 +342,18 @@ Manifest uvádí hash git blobu (ne SHA-1 souboru), ověřuje se proti `git ls-t
 | `EDControls.Tests/CubeAssemblyTests.cs` | 174 | 0.0 % | David Zeman 174 |
 | `EDISONMAIN2.LegacyMiniApps/dotnet/DashboardTableWindow.cs` | 168 | 1.2 % | Stanislav Kaška 166 |
 | `tools/EdisonZurnalMcp/Zurnal.cs` | 162 | 0.0 % | Jan Miesbauer 162 |
-| `EDISONMAIN2.Tests/FilteredDashboardMiniAppViewTests.cs` | 165 | 2.4 % | Stanislav Kaška 148; Miroslav Mráz 13 |
-| `EDISON2.IntegrationTests/UdrzbaStatistikaTests.cs` | 158 | 0.0 % | David Zeman 121; Miroslav Mráz 37 |
 | `EDISONMAIN2.Tests/AgendaAccentsTests.cs` | 166 | 4.8 % | David Zeman 154; Stanislav Kaška 4 |
-| `EDISON2.IntegrationTests/VozidlaPrehledyTests.cs` | 149 | 2.0 % | Miroslav Mráz 143; Stanislav Kaška 3 |
 | `EDISONMAIN2/dotnet/Startup/NetworkAddressWatch.cs` | 146 | 0.0 % | David Zeman 146 |
 | `EDISONMAIN2/dotnet/Desktop/AgendaAccents.cs` | 145 | 0.7 % | David Zeman 144 |
 | `EDISONMAIN2/dotnet/Windows/ConnectionSecurityWindow/ConnectionSecurityWindow.xaml` | 149 | 4.7 % | Jiří Krhánek 139; David Zeman 3 |
 | `EDISONMAIN2/dotnet/MiniApps/MiniAppCard.cs` | 142 | 4.2 % | David Zeman 129; Stanislav Kaška 7 |
 | `EDControls.Tests/GlyphIconTests.cs` | 135 | 0.7 % | David Zeman 134 |
 | `EDControls/dotnet/EDIcons/GlyphIcon.cs` | 134 | 0.0 % | David Zeman 134 |
-| `EDISON2.IntegrationTests/MzdyPrehledyTests.cs` | 135 | 2.2 % | Stanislav Kaška 132 |
 | `EDISONMAIN2.Tests/EdisonMainWindowCloseTests.cs` | 130 | 0.0 % | David Zeman 130 |
 | `EDControls.Tests/GlyphResourceTests.cs` | 127 | 1.6 % | David Zeman 125 |
 | `EDControls.Tests/EDInputFormSearchSynonymsTests.cs` | 129 | 3.9 % | Jan Miesbauer 124 |
 | `EDControls/dotnet/EDFilter/EDFilterPeriod.xaml.cs` | 124 | 0.0 % | David Zeman 123; Stanislav Kaška 1 |
 | `EDISON2.IntegrationTests/KontraktDatAgendTests.cs` | 123 | 0.0 % | Jan Miesbauer 123 |
-| `EDISONMAIN2.LegacyMiniApps/dotnet/UdrzbaStatistikaData.cs` | 116 | 0.0 % | David Zeman 80; Miroslav Mráz 32; Stanislav Kaška 4 |
 | `EDControls.Tests/TabStripPanelTests.cs` | 113 | 0.0 % | David Zeman 113 |
 | `EDISONMAIN2.Tests/ObnovaRelaceRevize2Tests.cs` | 110 | 4.5 % | David Zeman 105 |
 | `EDControls/dotnet/ErrorReporting/WindowsCrashEvents.cs` | 102 | 0.0 % | Stanislav Kaška 102 |
@@ -383,11 +371,9 @@ Manifest uvádí hash git blobu (ne SHA-1 souboru), ověřuje se proti `git ls-t
 | `EDISONMAIN2/dotnet/Home/CompactFonts.cs` | 72 | 1.4 % | David Zeman 71 |
 | `EDISONMAIN2/dotnet/Home/CardShapeIcon.cs` | 70 | 1.4 % | David Zeman 69 |
 | `EDISONMAIN2.Tests/CardStatusLineTests.cs` | 69 | 1.4 % | Stanislav Kaška 67; David Zeman 1 |
-| `EDISONMAIN2.LegacyMiniApps/dotnet/DashboardFilterSpec.cs` | 66 | 0.0 % | Stanislav Kaška 53; Miroslav Mráz 13 |
 | `EDISONMAIN2/dotnet/Windows/CloudModuleWindow/CloudWebView.cs` | 68 | 2.9 % | David Zeman 66 |
 | `EDControls/dotnet/EDControlStyles/TabStripPanel.cs` | 62 | 0.0 % | David Zeman 62 |
 | `EDControls/dotnet/EDIcons/GlyphImage.cs` | 62 | 0.0 % | David Zeman 62 |
-| `EDISONMAIN2.LegacyMiniApps/dotnet/MasonryPanel.cs` | 61 | 3.3 % | David Zeman 59 |
 | `EDISONMAIN2/dotnet/Modules/TreeCatalog.cs` | 61 | 3.3 % | David Zeman 59 |
 | `EDISON2.IntegrationTests/SablonaProTiskTests.cs` | 57 | 0.0 % | Jan Miesbauer 57 |
 | `EDControls.Tests/WindowsCrashEventsTests.cs` | 57 | 3.5 % | Stanislav Kaška 55 |
@@ -412,7 +398,6 @@ Manifest uvádí hash git blobu (ne SHA-1 souboru), ověřuje se proti `git ls-t
 | `EDControls/dotnet/EDFilter/EDFilterDate.xaml.cs` | 32 | 0.0 % | David Zeman 31; Stanislav Kaška 1 |
 | `EDISONMAIN2/dotnet/Windows/CloudModuleWindow/CloudTexts.cs` | 33 | 3.0 % | David Zeman 32 |
 | `EDControls.Tests/EDPopupMessageTests.cs` | 31 | 0.0 % | Stanislav Kaška 31 |
-| `EDISONMAIN2.LegacyMiniApps/dotnet/FilteredDashboardMiniAppView.xaml.cs` | 31 | 0.0 % | Stanislav Kaška 31 |
 | `EDISONMAIN2/dotnet/Desktop/RetiredModules.cs` | 29 | 0.0 % | Stanislav Kaška 29 |
 | `EDISONMAIN2/dotnet/MiniApps/CardShape.cs` | 29 | 0.0 % | David Zeman 29 |
 | `EDControls.Tests/PopupDisplayerSessionEndTests.cs` | 28 | 0.0 % | David Zeman 28 |
@@ -432,5 +417,4 @@ Manifest uvádí hash git blobu (ne SHA-1 souboru), ověřuje se proti `git ls-t
 | `EDControls/dotnet/EDLogo/EDLogoAnimationMode.cs` | 11 | 0.0 % | David Zeman 11 |
 | `EDISONMAIN2.MiniApps/dotnet/ITableWindowMiniApp.cs` | 11 | 0.0 % | Stanislav Kaška 11 |
 | `tools/EdisonZurnalMcp/EdisonZurnalMcp.csproj` | 11 | 0.0 % | Jan Miesbauer 11 |
-| `EDISONMAIN2.LegacyMiniApps/dotnet/UdrzbaStatistikaMiniAppView.xaml.cs` | 9 | 0.0 % | David Zeman 9 |
 | `EDISONMAIN2/dotnet/Home/CardStatusLine.xaml.cs` | 6 | 0.0 % | Stanislav Kaška 6 |

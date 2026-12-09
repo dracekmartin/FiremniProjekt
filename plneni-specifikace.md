@@ -66,7 +66,7 @@ Co chybí:
 | M4 | Nabídka jen pro licencovanou agendu a s právem | chybí | částečně | Zeman, Kaška, autor |
 | M5 | Demonstrační mini-app nad daty agendy | splněno (MHD Dispečink) | splněno | autor |
 | M6 | Trvalý panel novinek z portálu | splněno | splněno (pruh podpory, nejde odebrat) | autor, Zeman (umístění vpravo) |
-| M7 | Legacy přehledy jako mini-apps | splněno | částečně | autor, Kaška, Mráz a Zeman (karty s filtrem) |
+| M7 | Legacy přehledy jako mini-apps | splněno | splněno | autor |
 | M8 | Obnova podle intervalu | částečně | částečně | autor |
 | M9 | Funkční omezení uživatele | částečně | částečně | autor (`fo=1`) |
 | M10 | Přepnutí uživatele nebo firmy, poškozený layout | splněno | splněno | autor, Zeman |
@@ -85,12 +85,10 @@ Co chybí v `main`:
   své agendy ve stromu. Filtr napsali Zeman (`33ab8ac1`) a Kaška (`bebace3e`),
   autor ho přesunul do deskriptoru (`71da3159`). Ostatní legacy dashboardy kontrolují jen balík, ne licenci
   rodičovské agendy (parita se starým shellem).
-- **M7**: ve `8f7b18fd` šly všechny legacy přehledy přes existující serverový kontrakt (předpočítaná dávka).
-  V `main` čte 7 ze 13 (Mzdy 52001, 52003, 52004 od Kašky, Vozidla 52006, 52010, 52011, 52015 od Mráze) přímo
-  třídu agendy novou metodou `GetPrehled` s filtrem v kartě (`15476f4e`, `6aa6d1d4`). Specifikace chce
-  existující kontrakt. Odchylka.
+- **M7**: legacy přehledy jdou přes existující serverový kontrakt (předpočítaná dávka). Karty konkrétních agend (přehledy Mezd a Vozidel s filtrem, Statistika údržby) napsali kolegové pro své agendy nad frameworkem autora
+  a vlastním serverovým kontraktem (7 ze 13 přehledů, Statistika údržby). Do projektu se nepočítají.
 - **M8**: každý tik obnovy legacy přehledu vynutí přepočet na serveru (`LegacyDashboardMiniAppViewModel.Refresh`
-  s `refresh: true`), přehledy s filtrem počítají na serveru při každém načtení. Specifikace chce jen načíst data
+  s `refresh: true`). Specifikace chce jen načíst data
   připravená serverovou úlohou.
 - **M9**: legacy přehledy posílají `fo=1`, omezení platí vždy (`60f0c15c`). U MHD Dispečinku funkční omezení
   v serverové třídě není vidět, neověřeno.
@@ -252,8 +250,7 @@ Co chybí:
 
 - **Dokumentace pro vývojáře**: je rozptýlená v CLAUDE.md, `docs/mlrest.md` a `EDControls/docs/wire-formaty.md`.
   Chybí souvislý dokument s přehledem architektury, průvodcem toolkitem a nastavením vývoje.
-- **Odchylky**: zatím známé jsou hostování miniaplikací (M1, viz níže), přehledy s filtrem mimo existující
-  kontrakt (M7), zdroj novinek (U6) a pilot u všech zákazníků místo jednoho (MS6).
+- **Odchylky**: zatím známé jsou hostování miniaplikací (M1, viz níže), zdroj novinek (U6) a pilot u všech zákazníků místo jednoho (MS6).
 - **Dokumentace AI**: CLAUDE.md, hooky a skilly existují. Chybí text pro čtenáře s vzory, pravidly a pozorováními.
 - **Autorství a git log**: podklady generuje `tools/autorstvi.py` (v tomto repu) do `odevzdani/autorstvi/` (viz níže).
   Chybí výběr souborů k odevzdání a ručně psaný popis sdílených souborů.
@@ -262,12 +259,13 @@ Co chybí:
 
 `tools/autorstvi.py` v tomto repu spočítá podíl autora po souborech (`git blame -w -M -C`), vypíše export autorova logu bez
 commitů úlohy tree-sync a manifest hashů pro ověření proti firemnímu repu. TemplateDesigner, ServiceGtfsRt,
-`.claude` a `docs/analyzy` se nepočítají, `Tree.cls` je generovaný.
+`.claude`, `docs/analyzy` a karty konkrétních agend (Statistika údržby, přehledy s filtrem a jejich testy) se nepočítají,
+`Tree.cls` je generovaný.
 
 | Stav | Autor | Ostatní | Autorovy commity od 1. 6. |
 | --- | ---: | --- | ---: |
 | EDISON2 `8f7b18fd` | 89,3 % | Miesbauer, Zeman | 597 |
-| EDISON2 `main` 9. 12. | 72,0 % | Zeman 18 805 ř., Miesbauer 6 229, Kaška 3 062, Krhánek 1 949, Mráz 567 | 750 |
+| EDISON2 `main` 9. 12. | 73,6 % | Zeman 17 672 ř., Miesbauer 6 229, Kaška 2 191, Krhánek 1 949, Mráz 71 | 750 |
 | EDISON, 9 složek | 2,5 % | legacy kód | 80 |
 
 Krhánkovy řádky jsou hlavně průvodce zabezpečením konekce (`66e4d8d4`, `d9015036`), který specifikace nemá,

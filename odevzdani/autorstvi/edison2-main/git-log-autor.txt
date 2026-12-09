@@ -922,7 +922,6 @@ b396fd1c 2026-11-12 10:02:14 +0100 Martin Hubata
  .../dotnet/LegacyDashboardMiniAppViewModel.cs      |  2 +-
  .../dotnet/LegacyMiniAppProvider.cs                |  2 +-
  .../dotnet/MhdSampleMiniAppViewModel.cs            |  2 +-
- .../dotnet/UdrzbaStatistikaMiniAppViewModel.cs     |  2 +-
  .../dotnet/EDISONMAIN2.MiniApps.csproj             | 16 ++++
  .../dotnet}/EDMiniAppBar.xaml                      |  4 +-
  .../dotnet}/EDMiniAppBar.xaml.cs                   |  2 +-
@@ -974,7 +973,7 @@ b396fd1c 2026-11-12 10:02:14 +0100 Martin Hubata
  .../MiniAppGalleryViewModel.cs                     |  1 -
  .../MiniAppGalleryWindow.xaml.cs                   |  2 +-
  tools/nasazeni/nastaveni.json                      |  4 +-
- 64 files changed, 165 insertions(+), 85 deletions(-)
+ 63 files changed, 164 insertions(+), 84 deletions(-)
 9d32fa3d 2026-11-12 09:56:46 +0100 Martin Hubata
     EDISONMAIN2 - desktop shortcuts of reports and views are hidden when their host form or package is not allowed
 
